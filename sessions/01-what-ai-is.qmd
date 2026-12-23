@@ -1,0 +1,63 @@
+---
+title: "1. What AI is, and where it helps in natural science"
+subtitle: "Tuesday 7 September 2027 · online · 3.5 hours"
+---
+
+::: {.lesson-meta}
+**Prepare:** bring one paper from your field that uses AI · **Computer work:** none · **Builds on:** [AI workshop, module 1]({{< var w1 >}}/modules/01-what-is-ai.html)
+:::
+
+A model learns a pattern from examples and repeats it on new cases. Most questions in this course follow from that: which examples, which pattern, and how new are the cases?
+
+## Session plan
+
+| Minutes | Part |
+|---|---|
+| 0–30 | Welcome. Each student names one problem from their own project |
+| 30–75 | Lecture: the words we need, and three kinds of system |
+| 75–90 | Break |
+| 90–150 | Exercise 1.1 in groups of three |
+| 150–190 | Groups report one strong and one weak claim |
+| 190–210 | Set up for next week and questions |
+
+## Three kinds of system
+
+| System | What it learns from | Example in our fields | How it usually fails |
+|---|---|---|---|
+| Predictive model | Your labelled data | Yield from soil and weather | Works at the training sites only |
+| Pretrained model | Very large general data, then a little of yours | Leaf disease from photos | Uses the wrong clue, such as the background |
+| Language model | Very large amounts of text | Pulling trait values out of papers | Writes a fluent answer that is wrong |
+
+An agent is a language model that can also use tools, such as a database search. We reach agents in [session 8](08-what-an-agent-is.qmd).
+
+## When not to use AI
+
+Choose a simpler method when one of these is true:
+
+- A known equation or a standard statistical test answers the question.
+- You have few independent samples. Many images of five plants are still five plants.
+- You need to know the cause, and you only have observations.
+- Nobody can check whether the output is right.
+
+## Exercises
+
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 1.1: Judge an AI claim (60 min)
+Use the paper you brought and the [claim checklist]({{< var w1 >}}/resources/checklist.html).
+
+1. Write the main claim in one sentence, with its number.
+2. Find out how the test data were separated from the training data.
+3. Look for a simple baseline. If there is none, suggest one.
+4. Decide whether the claim holds for a new site, year or species.
+5. Write one sentence that states the claim as strongly as the evidence allows.
+:::
+
+**Hand in:** the claim, your rewritten claim and the reason for the change (half a page).
+
+::: {.callout-note collapse="true"}
+## Teacher notes
+- Keep the lecture to 45 minutes. The paper exercise teaches more than the definitions.
+- Have three open-access papers ready for students who bring none.
+- Save the list of student problems. It is the starting point for the project groups in session 10.
+- A good answer to step 4 names what changes between sites or years. "More data is needed" is not enough.
+:::

@@ -1,0 +1,60 @@
+---
+title: "Project presentations"
+subtitle: "Tuesday 30 November 2027 · online · 3.5 hours"
+---
+
+::: {.lesson-meta}
+**Prepare:** hand in the app, code, user guide, test results and report one week before · **Computer work:** live demonstration
+:::
+
+Each group shows its app, where it fails and what it would take to use it in real research.
+
+## Session plan
+
+| Minutes | Part |
+|---|---|
+| 0–10 | Order of the day |
+| 10–95 | Presentations, 15 minutes per group |
+| 95–110 | Break |
+| 110–185 | Presentations continue |
+| 185–210 | Course evaluation and closing |
+
+This fits ten groups. With more groups, use two parallel rooms.
+
+## Each presentation
+
+| Minutes | Content |
+|---|---|
+| 2 | The question and who would use the tool |
+| 4 | Live demonstration, including one question that fails |
+| 3 | Test results per type of question, compared with the baseline |
+| 6 | Questions. Every student explains a part of the work |
+
+## Pass or fail
+
+| Part | Pass | Not yet |
+|---|---|---|
+| App | Someone else can start it from the instructions | Runs only for the authors |
+| Test | At least 20 cases, results per type, errors described | One total number, or no failures reported |
+| Data | Source, licence and limits are stated | Origin unclear |
+| Safety | The most harmful wrong answer is named and handled | Risks are only general |
+| AI use | Tools, purpose and checks are reported | Not mentioned |
+| Oral part | The student can explain their own part and change it on request | Cannot explain the code or the choices |
+
+A failing tool can pass the course when the group measured the failure and explains it well. A student with a "not yet" gets one chance to complete that part within four weeks.
+
+## Questions for the oral part
+
+- What happens if I ask your tool about something that is not in the data?
+- Show me one test case that failed. Why did it fail?
+- Which part was written with AI, and how did you check it?
+- What would you change first if you had one more week?
+- Would you let a farmer, a student or a reviewer use this today?
+
+::: {.callout-note collapse="true"}
+## Teacher notes
+- The teacher decides the grade. SLU does not allow AI tools to grade examinations.
+- Ask each student at least one question about a part they did not present.
+- Use SLU's evaluation system Evald for the course evaluation.
+- Ask groups whether their project may be used as an example next year.
+:::

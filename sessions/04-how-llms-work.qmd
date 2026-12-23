@@ -1,0 +1,61 @@
+---
+title: "4. How language models work"
+subtitle: "Tuesday 28 September 2027 · online · 3.5 hours"
+---
+
+::: {.lesson-meta}
+**Prepare:** sign in to Copilot Chat with your SLU account · **Computer work:** browser, then a short script · **Builds on:** [AI workshop, module 8]({{< var w1 >}}/modules/08-llms.html) and [agent workshop, lesson 2]({{< var w2 >}}/lessons/02-talking-to-llms.qmd)
+:::
+
+A language model predicts the next piece of text, again and again. It is trained to continue text in a likely way, and likely is not the same as true.
+
+## Session plan
+
+| Minutes | Part |
+|---|---|
+| 0–50 | Lecture: tokens, training and limits |
+| 50–100 | Exercise 4.1: same question, many answers |
+| 100–115 | Break |
+| 115–165 | [Lab 08]({{< var w1 >}}/modules/08-llms.html): find the errors in code written by a language model |
+| 165–200 | Groups compare their error logs |
+| 200–210 | Summary |
+
+## From text to answer
+
+1. The text is cut into **tokens**, which are words or parts of words. A gene name such as `HvPHT1;6` becomes several tokens.
+2. The model gives every possible next token a probability.
+3. One token is drawn and added to the text. **Temperature** sets how often a less likely token is chosen.
+4. Steps 2 and 3 repeat until the answer is complete.
+
+The model only sees the text in its **context window**: the instructions, your question, any pasted text and the answer so far.
+
+## What follows from this
+
+| You see | Reason | What to do |
+|---|---|---|
+| Different answers to the same question | Tokens are drawn at random | Ask several times before you trust a pattern |
+| References that do not exist | A likely-looking reference is easy to write | Open every reference |
+| Wrong arithmetic | Digits are predicted, not calculated | Let code do the calculation |
+| Nothing about a recent paper | Training stopped at a certain date | Give the model the paper |
+| Agreement when you push back | Training rewards pleasing answers | Ask for evidence, and do not hint at the answer |
+
+## Exercises
+
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 4.1: Same question, many answers (50 min)
+Choose a question from your field where you know the answer well.
+
+1. Ask it five times, each time in a new chat.
+2. Ask it twice more with a wrong assumption built in, such as "Why does drought increase stomatal conductance?"
+3. Log each answer in a table: correct, partly correct or wrong, and the type of error.
+4. Ask for three references and look each one up.
+:::
+
+**Hand in:** your error log with at least seven rows, and the most convincing wrong answer you received.
+
+::: {.callout-note collapse="true"}
+## Teacher notes
+- Copilot Chat is SLU's shared AI tool. Remind students not to enter confidential, personal or unpublished data.
+- Collect the wrong answers on a shared page. They are good test questions for session 9.
+- Copilot Chat may search the web, so references can be real. The check is then whether the paper supports the claim.
+:::

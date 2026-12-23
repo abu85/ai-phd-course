@@ -1,0 +1,55 @@
+---
+title: "6. Models for biological sequences"
+subtitle: "Tuesday 12 October 2027 · online · 3.5 hours"
+---
+
+::: {.lesson-meta}
+**Prepare:** read the report [MOL-02](../data/docs/MOL-02.md) in the course data · **Computer work:** notebook, no GPU needed · **Builds on:** [module 7, track B]({{< var w1 >}}/modules/07-track-lab.html)
+:::
+
+A protein language model reads amino acids the way a text model reads words. It turns each protein into a list of numbers, called an embedding, and similar proteins get similar numbers.
+
+## Session plan
+
+| Minutes | Part |
+|---|---|
+| 0–40 | Lecture: from sequence to embedding |
+| 40–100 | [Lab 07C]({{< var w1 >}}/modules/07-track-lab.html), sections 1 to 3: group plant proteins |
+| 100–115 | Break |
+| 115–145 | Lab 07C, section 4: read the confidence of a predicted structure |
+| 145–195 | Exercise 6.1 |
+| 195–210 | Discussion: what may we claim? |
+
+## What an embedding can and cannot tell you
+
+| Useful for | Not enough for |
+|---|---|
+| Finding proteins that resemble a known family | Proving what a protein does |
+| Input to a small classifier with few labels | Replacing a simple baseline without a test |
+| Sorting many unknown sequences for follow-up | Deciding without laboratory or literature evidence |
+
+The lab uses the smallest ESM-2 model, which runs on a normal laptop. Always compare with a cheap baseline. Lab 07C uses amino-acid composition, which needs no AI at all.
+
+## Similar sequences must stay together
+
+Proteins in one family are related, so a random split puts near copies in both parts. The simulated report MOL-02 shows the effect: 91 percent accuracy with a random split and 74 percent when similar sequences were kept together. This is the rule from [session 2](02-data-and-fair-testing.qmd) for a new kind of data.
+
+## Exercises
+
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 6.1: Does the large model earn its place? (50 min)
+1. Note the lab's score for embeddings and for amino-acid composition.
+2. Add a fifth plant protein family of your choice from UniProt.
+3. Run both methods again.
+4. Look at the proteins that end up in the wrong group. Are they short, incomplete or badly labelled?
+5. Write what you would claim in a paper, and what you would not.
+:::
+
+**Hand in:** the two scores before and after, and your claim in two sentences.
+
+::: {.callout-note collapse="true"}
+## Teacher notes
+- The lab downloads from UniProt, the AlphaFold Database and Hugging Face. Test all three the day before, and keep a saved copy of the results.
+- Families in the lab are easy to separate, so the baseline does well. That is a useful result and not a failure of the lab.
+- Ecologists without sequence data can do track B part 1 on read classification instead.
+:::

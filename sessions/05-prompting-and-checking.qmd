@@ -1,0 +1,70 @@
+---
+title: "5. Prompting and checking the output"
+subtitle: "Tuesday 5 October 2027 · online · 3.5 hours"
+---
+
+::: {.lesson-meta}
+**Prepare:** choose five open-access abstracts that report a measured trait · **Computer work:** Copilot Chat and a spreadsheet, code optional · **Builds on:** [agent workshop, lesson 2]({{< var w2 >}}/lessons/02-talking-to-llms.qmd)
+:::
+
+A prompt is good when you have measured that it works. In this session you pull data out of abstracts, score the result by hand and improve the prompt.
+
+## Session plan
+
+| Minutes | Part |
+|---|---|
+| 0–35 | Lecture: parts of a useful prompt |
+| 35–70 | Live example with field notes from the agent workshop |
+| 70–85 | Break |
+| 85–175 | Exercise 5.1 |
+| 175–210 | Groups compare scores and typical errors |
+
+## Parts of a useful prompt
+
+| Part | Example |
+|---|---|
+| Task | Extract the trait values reported in this abstract. |
+| Format | Give a table with the columns species, trait, value, unit, treatment. |
+| Rule for gaps | Write "not stated" if the abstract does not give the value. |
+| Evidence | Add the sentence that each value comes from. |
+| Text | The abstract, clearly separated from the instructions |
+
+The rule for gaps matters most. Without it, the model tends to fill empty cells. The evidence column makes checking fast, because you can search for the sentence.
+
+## Scoring by hand
+
+Make your own answer table before you look at the model's table. Then compare cell by cell.
+
+| Result | Meaning |
+|---|---|
+| Correct | Same value and same unit |
+| Missed | You found a value, the model did not |
+| Invented | The model gives a value that is not in the text |
+| Changed | The value is in the text, but the unit, treatment or species is wrong |
+
+Report these as counts, for example "31 of 40 cells correct, 2 invented". Invented values are worse than missed ones, because nobody notices them later.
+
+## Exercises
+
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 5.1: Extract and score (90 min)
+1. Fill in the answer table by hand for your five abstracts.
+2. Write a first prompt and run it on all five.
+3. Score every cell with the table above.
+4. Change **one** part of the prompt and run it again.
+5. Test the better prompt on two new abstracts that you did not use while improving it.
+:::
+
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 5.2: The same task in code (optional)
+Run [`02_structured_extraction`]({{< var w2 >}}/code/python/02_structured_extraction.py) from the agent workshop. It has an offline mode and compares the result with a known answer.
+:::
+
+**Hand in:** both prompts, both score tables and the score on the two new abstracts.
+
+::: {.callout-note collapse="true"}
+## Teacher notes
+- Step 5 is session 2 again: the first five abstracts are training data, the two new ones are test data.
+- Students often improve three things at once and cannot say which one helped. Hold them to one change.
+- Check the licence before students share whole papers. Abstracts from open-access papers are enough here.
+:::

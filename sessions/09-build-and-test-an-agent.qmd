@@ -1,0 +1,90 @@
+---
+title: "9. Building and testing a small agent"
+subtitle: "Tuesday 2 November 2027 · online · 3.5 hours"
+---
+
+::: {.lesson-meta}
+**Prepare:** finish exercise 8.1 · **Computer work:** `09_evaluate` and your own tool · **Builds on:** [lesson 3]({{< var w2 >}}/lessons/03-tools-and-the-loop.qmd) and [lesson 9]({{< var w2 >}}/lessons/09-safety-and-evaluation.qmd) of the agent workshop
+:::
+
+An agent is ready to use when it has passed a test that you wrote before you built it. Today you add one tool and write ten test questions.
+
+## Session plan
+
+| Minutes | Part |
+|---|---|
+| 0–30 | Lecture: how to write a good tool |
+| 30–95 | Exercise 9.1: add a tool |
+| 95–110 | Break |
+| 110–135 | Lecture: what to measure |
+| 135–190 | Exercise 9.2: write ten test questions |
+| 190–210 | Groups share their most useful failure |
+
+## A good tool
+
+- **One job, clear name.** `records_per_year` is better than `get_data`.
+- **A description for a stranger.** The model knows only the name, the description and the arguments.
+- **Helpful errors.** "No match for this name. Check the spelling." lets the model try again.
+- **Small results.** Return a summary and not 10,000 rows.
+- **A warning with the numbers.** If a result is easy to misread, say so in the result itself.
+
+Test the tool without a model first. If the function is wrong, the agent will be wrong too.
+
+## What to measure
+
+`09_evaluate` asks 17 questions with known answers and checks three things:
+
+| Check | Question it answers |
+|---|---|
+| Retrieved | Did the agent see the right passage? |
+| Correct | Does the answer contain the right value, or say that there is none? |
+| Cited | Was every source in the answer really retrieved? |
+
+Looking at them separately shows where to repair. If the passage was not retrieved, a better prompt will not help.
+
+::: {.panel-tabset group="language"}
+## Python
+```{.bash}
+python code/python/09_evaluate.py --backend mock
+```
+## R
+```{.bash}
+Rscript code/R/09_evaluate.R --backend mock
+```
+:::
+
+With a real model, add `--repeats 3`, because the answers vary between runs.
+
+## Exercises
+
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 9.1: Add a tool (65 min)
+Choose one:
+
+- **Documents:** `list_documents()` returns the label and title of every report.
+- **Species:** `compare_periods(accepted_name, split_year)` returns the mean records per 1,000 before and after a year.
+- **Your own:** one function from your project that reads public or simulated data.
+
+Call it directly with a normal, an unusual and a wrong input. Then add it to the tool list and run the agent.
+:::
+
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 9.2: Ten test questions (55 min)
+Copy `data/docs/questions.csv` and write ten questions of your own:
+
+- five that use the same words as the text
+- three in other words
+- two that the documents cannot answer
+
+Exchange files with another group and run their questions with `--questions`. Report the result per type and not only as one number.
+:::
+
+**Hand in:** your tool with its three direct tests, your ten questions and the result table.
+
+::: {.callout-note collapse="true"}
+## Teacher notes
+- **Expected result without a language model:** direct 10 of 10, paraphrase 0 of 4, unanswerable 3 of 3. Q17 passes because the quoted passage itself says that carbon could not be assessed.
+- "Correct" is checked with a search pattern. It can accept a wrong sentence that contains the right number, so read a sample of answers.
+- If local models are not allowed, show a saved run with a real model that you made beforehand. Then let students score it.
+- Groups that finish early can try the harmful-text test in lesson 9 of the agent workshop.
+:::

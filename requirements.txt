@@ -1,0 +1,9 @@
+# The exercises for sessions 7 to 9 need only Python itself.
+streamlit        # example app in the workshop
+
+# Real language models (optional; ollama uses the openai package)
+openai
+
+# For teachers: tests and simulated data
+pytest
+numpy

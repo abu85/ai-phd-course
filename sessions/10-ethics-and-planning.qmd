@@ -1,0 +1,75 @@
+---
+title: "10. Ethics, data protection and project planning"
+subtitle: "Tuesday 9 November 2027 · online · 3.5 hours"
+---
+
+::: {.lesson-meta}
+**Prepare:** read SLU's [AI guidance for PhD students](https://internt.slu.se/en/support-services/education/Pedagogy/ai-in-higher-education/ai-support-for-phd-students/) · **Computer work:** none · **Builds on:** [module 9]({{< var w1 >}}/modules/09-responsible-ai.html) and the [project canvas]({{< var w1 >}}/resources/project-canvas.html)
+:::
+
+You are responsible for everything you submit, whatever tool helped you. This session turns that into a plan for your project.
+
+## Session plan
+
+| Minutes | Part |
+|---|---|
+| 0–30 | Lecture: the rules that apply to you |
+| 30–75 | Exercise 10.1: case cards |
+| 75–90 | Break |
+| 90–110 | Form project groups of two or three |
+| 110–175 | Exercise 10.2: one-page project plan |
+| 175–210 | Two minutes per group, with questions |
+
+## Can I put this in an AI tool?
+
+| Data | Copilot Chat at SLU | Other online AI service |
+|---|---|---|
+| Published, open-access text | Yes, check the licence | Needs a specific agreement at SLU |
+| Your own unpublished data or ideas | Advised against | No |
+| Manuscripts you are reviewing | No | No |
+| Data shared by collaborators | Ask them first | No |
+| Personal or confidential data | No | No |
+
+This table is a summary for teaching. The rules can change, so check SLU's pages on [AI tools](https://internt.slu.se/en/support-services/administrative-support/ai/ai-verktyg/) and [using AI services](https://internt.slu.se/en/support-services/administrative-support/legal-affairs-data-protection-info-management/legal-affairs/using-ai-services/). In doubt, ask dataskydd@slu.se or juridik@slu.se.
+
+Farm locations, finds of protected species and data from local communities can be sensitive even when no person is named.
+
+## Reporting AI use
+
+Write down, while you work:
+
+- the tool, the version and the date
+- what you used it for
+- how you checked the result
+- where prompts and outputs are saved
+
+## Exercises
+
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 10.1: Case cards (45 min)
+Each group takes one case from [module 9]({{< var w1 >}}/modules/09-responsible-ai.html). Name the main risk, who carries it and one thing that would reduce it.
+:::
+
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 10.2: One-page project plan (65 min)
+Write one or two sentences for each point:
+
+1. The question, and who will use the tool
+2. The data, with source and licence
+3. Why this needs a language model or agent, and not a fixed program
+4. The tools the agent gets, and what it must never do
+5. Ten of the 20 test cases you will use
+6. The baseline you will compare with
+7. The most harmful wrong answer, and how you will catch it
+8. Who does what before the workshop
+:::
+
+**Hand in:** the project plan. Bring data and test cases to Uppsala.
+
+::: {.callout-note collapse="true"}
+## Teacher notes
+- Mix research fields in the groups, and make sure each group has someone who can code.
+- Approve each plan within a week. The usual problem is a project that is too large. Ask for one question and one dataset.
+- Reject plans that need personal or confidential data.
+- Point 5 is the best sign of a clear plan. A group that cannot write test cases has not decided what the tool should do.
+:::

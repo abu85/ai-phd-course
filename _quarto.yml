@@ -1,0 +1,73 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - schedule.qmd
+    - setup.qmd
+    - teachers.qmd
+    - sessions/*.qmd
+  resources:
+    - data/**
+    - code/**
+    - "!code/**/__pycache__/**"
+
+website:
+  title: "AI, LLMs and Agents for Natural Scientists"
+  description: "Session material for a PhD course at SLU: from AI basics to language models, agents and a small app, in Python and R."
+  page-navigation: true
+  back-to-top-navigation: true
+  search: true
+  navbar:
+    background: primary
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Schedule
+        href: schedule.qmd
+      - text: Setup
+        href: setup.qmd
+      - text: Teachers
+        href: teachers.qmd
+  sidebar:
+    style: docked
+    contents:
+      - section: "Start here"
+        contents: [index.qmd, schedule.qmd, setup.qmd]
+      - section: "Models and data"
+        contents:
+          - sessions/01-what-ai-is.qmd
+          - sessions/02-data-and-fair-testing.qmd
+          - sessions/03-neural-networks-and-images.qmd
+      - section: "Language models"
+        contents:
+          - sessions/04-how-llms-work.qmd
+          - sessions/05-prompting-and-checking.qmd
+          - sessions/06-sequence-models.qmd
+          - sessions/07-answers-from-documents.qmd
+      - section: "Agents"
+        contents:
+          - sessions/08-what-an-agent-is.qmd
+          - sessions/09-build-and-test-an-agent.qmd
+          - sessions/10-ethics-and-planning.qmd
+      - section: "Project"
+        contents:
+          - sessions/11-workshop.qmd
+          - sessions/12-presentations.qmd
+      - section: "For teachers"
+        contents: [teachers.qmd]
+  page-footer:
+    left: "Content CC BY 4.0 · Code MIT · Data in this repository are simulated"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, assets/custom.scss]
+      dark: [darkly, assets/custom.scss]
+    toc: true
+    toc-depth: 2
+    code-copy: true
+    code-overflow: wrap
+    link-external-newwindow: true
+    callout-appearance: simple

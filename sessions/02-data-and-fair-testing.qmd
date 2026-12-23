@@ -1,0 +1,61 @@
+---
+title: "2. Data, models and fair testing"
+subtitle: "Tuesday 14 September 2027 · online · 3.5 hours"
+---
+
+::: {.lesson-meta}
+**Prepare:** finish the [setup](../setup.qmd) and open lab 03 once · **Computer work:** Python or R · **Builds on:** [modules 2]({{< var w1 >}}/modules/02-data.html), [3]({{< var w1 >}}/modules/03-first-models.html) and [4]({{< var w1 >}}/modules/04-evaluation.html)
+:::
+
+A test is fair when the test data are as new to the model as the cases it will meet later. Most inflated results in biology come from breaking this rule without noticing.
+
+## Session plan
+
+| Minutes | Part |
+|---|---|
+| 0–15 | Two student claims from session 1 |
+| 15–45 | Lecture: training data, test data and leakage |
+| 45–100 | [Lab 03, part A]({{< var w1 >}}/modules/03-first-models.html): predict yield and disease |
+| 100–115 | Break |
+| 115–175 | [Lab 04, part A]({{< var w1 >}}/modules/04-evaluation.html): find the leak |
+| 175–210 | Exercise 2.1 and discussion |
+
+## Decide what must stay together
+
+Data points that share a source are not independent. Put the whole source either in training or in testing.
+
+| Your data | Keep together | A random split would test |
+|---|---|---|
+| Field trials at several sites | All plots from one site | A site the model has already seen |
+| Several photos per plant | All photos of one plant | The same leaf twice |
+| Related breeding lines | Whole families | Close relatives |
+| Protein sequences | Similar sequences | Near copies |
+| Samples run in batches | Whole batches | The machine, and not the biology |
+
+Two more rules help:
+
+- **Compare with a baseline.** For yield, the baseline can be last year's mean at that site.
+- **Do every choice inside the training data.** Choosing genes on all samples and testing afterwards is also a leak.
+
+## Exercises
+
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 2.1: Design your own split (30 min)
+Describe a dataset from your project in five lines. Then write down:
+
+1. what one independent unit is
+2. how many independent units you have
+3. which units you would hold back for testing
+4. which baseline you would compare with
+
+Swap with a partner. The partner tries to find a leak.
+:::
+
+**Hand in:** your split plan with your partner's comment, and the two scores from lab 04 part A (random split and split by site).
+
+::: {.callout-note collapse="true"}
+## Teacher notes
+- Students who know machine learning can do lab 04 parts B and C.
+- The common mistake is counting measurements as independent units. Ask "how many fields?" or "how many plants?"
+- This session is short on purpose. Refer students who need more to SLU's doctoral machine learning courses.
+:::

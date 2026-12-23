@@ -1,0 +1,51 @@
+---
+title: "3. Neural networks and image models"
+subtitle: "Tuesday 21 September 2027 · online · 3.5 hours"
+---
+
+::: {.lesson-meta}
+**Prepare:** take ten photos of leaves against different backgrounds · **Computer work:** a notebook with a GPU, or the teacher's saved results · **Builds on:** [module 6]({{< var w1 >}}/modules/06-deep-learning.html) and [module 7, track A]({{< var w1 >}}/modules/07-track-lab.html)
+:::
+
+An image model finds any pattern that separates the classes in the training photos. That pattern may be the disease, or it may be the table the leaf was lying on.
+
+## Session plan
+
+| Minutes | Part |
+|---|---|
+| 0–40 | Lecture: from one neuron to a pretrained image model |
+| 40–75 | [Lab 06]({{< var w1 >}}/modules/06-deep-learning.html), sections 1 and 3 |
+| 75–90 | Break |
+| 90–155 | [Lab 07A]({{< var w1 >}}/modules/07-track-lab.html): leaf diseases with a pretrained model |
+| 155–200 | Exercise 3.1 with your own photos |
+| 200–210 | Summary |
+
+## Why we start from a pretrained model
+
+A pretrained network has already learned edges, textures and shapes from millions of photos. We keep those layers and train only a small new part on our own classes. This works with hundreds of images per class, where training from zero would need far more.
+
+## A warning from a well-known dataset
+
+PlantVillage holds about 54,000 leaf photos taken on plain backgrounds. One study trained a model on only eight background pixels per photo. It reached 49.0% accuracy, against 2.6% for guessing ([Noyan 2022](https://arxiv.org/abs/2206.04374)).
+
+The backgrounds alone revealed much of the answer. High accuracy on such a dataset therefore says little about a photo taken in a field.
+
+## Exercises
+
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 3.1: Break the image model (45 min)
+1. Photograph or crop the same leaf on three backgrounds, such as soil, paper and grass.
+2. Run the lab 07A model on all of them.
+3. Record the predicted class and the confidence in a table.
+4. Does the prediction change when only the background changes?
+5. Suggest one change to the training photos that would help.
+:::
+
+**Hand in:** your table and a three-sentence conclusion.
+
+::: {.callout-note collapse="true"}
+## Teacher notes
+- Lab 07A downloads data and needs a GPU. Run it the week before and save the outputs for students who cannot.
+- The lab suggests Google Colab. Check with SLU IT first whether students may use it, and use only public images there.
+- Confidence is not the chance of being right. A model can be 99% confident about a photo of a shoe.
+:::

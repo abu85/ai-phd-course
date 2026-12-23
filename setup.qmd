@@ -1,0 +1,74 @@
+---
+title: "Setup"
+subtitle: "Do this before session 2. It takes about 30 minutes"
+---
+
+You need Python **or** R, not both. All exercises that are new in this course also run without a language model and without internet.
+
+## 1. Get the material
+
+Download this repository as a ZIP file, or clone it with Git. Open a terminal in the course folder.
+
+## 2. Install
+
+::: {.panel-tabset group="language"}
+## Python
+You need Python 3.10 or newer.
+
+```{.bash}
+python -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+## R
+You need R 4.1 or newer.
+
+```{.r}
+install.packages(c("httr2", "jsonlite", "shiny"))
+```
+:::
+
+## 3. Check
+
+::: {.panel-tabset group="language"}
+## Python
+```{.bash}
+python code/python/07_ask_documents.py --backend mock
+```
+## R
+```{.bash}
+Rscript code/R/07_ask_documents.R --backend mock
+```
+:::
+
+You should see an answer about oilseed radish that ends with `[AGR-01:2]`.
+
+## 4. The two workshops
+
+Sessions 2 to 6 use labs from [AI for Agriculturists & Biologists]({{< var w1repo >}}). Sessions 5, 8 and 9 also use [Agentic AI for Agriculture & Biology]({{< var w2repo >}}). Follow the setup page of each.
+
+## 5. A language model for the agent sessions
+
+::: {.callout-important}
+## Wait for the teacher's message
+It is not yet confirmed that students may run open language models on their own laptops in SLU teaching. Do not install a model for the course until the teacher says so. Everything can be done in the offline mode (`--backend mock`).
+:::
+
+If it is approved, install [Ollama](https://ollama.com/download) and download a model that can use tools:
+
+```{.bash}
+ollama pull qwen3:8b
+python code/python/07_ask_documents.py --backend ollama
+```
+
+A smaller model may suit laptops with little memory. Choose it with `--model`, and set `AGENT_MODEL` for the app.
+
+## If something fails
+
+| Message | Try this |
+|---|---|
+| `No module named streamlit` | Activate the environment, then install again |
+| `Could not find the repository root` (R) | Start R in the course folder |
+| `Connection refused` with `--backend ollama` | Start Ollama first |
+| Names look wrong in Excel | Import the file as UTF-8 |

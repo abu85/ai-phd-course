@@ -1,0 +1,110 @@
+---
+title: "7. Answering from your own documents"
+subtitle: "Tuesday 19 October 2027 · online · 3.5 hours"
+---
+
+::: {.lesson-meta}
+**Prepare:** run the check in the [setup](../setup.qmd) · **Computer work:** `07_ask_documents` in Python or R · **New in this course:** `retrieval.py`, `retrieval.R` and 12 simulated reports
+:::
+
+Retrieval means that the program first finds relevant passages and then asks the model to answer from them. The answer can carry a source label, so a reader can check it.
+
+## Session plan
+
+| Minutes | Part |
+|---|---|
+| 0–40 | Lecture: the five steps of retrieval |
+| 40–80 | Exercise 7.1: follow one question |
+| 80–95 | Break |
+| 95–130 | Exercise 7.2: find questions that fail |
+| 130–165 | Exercise 7.3: set the cut-off |
+| 165–200 | Exercise 7.4: use your own documents |
+| 200–210 | Summary |
+
+## The five steps
+
+```{mermaid}
+flowchart LR
+    D[Documents] --> P[Paragraphs] --> W[Weighted terms]
+    Q([Question]) --> S{{Compare}}
+    W --> S
+    S --> B[Best passages] --> A([Answer with sources])
+```
+
+1. **Split.** Each report is cut into paragraphs. `AGR-01:2` means report AGR-01, paragraph 2.
+2. **Find terms.** Words are put in lower case, and very common words are removed.
+3. **Weight.** A word found in few paragraphs counts more than a word found in many. This is called TF-IDF.
+4. **Compare.** Each paragraph gets a score from 0 to 1 for how well it matches the question.
+5. **Answer.** The best passages go to the model with the rule "use only these and give the source".
+
+All five steps are written out in about 100 lines. Nothing is hidden in a library.
+
+::: {.panel-tabset group="language"}
+## Python
+```{.bash}
+python code/python/07_ask_documents.py --backend mock
+```
+## R
+```{.bash}
+Rscript code/R/07_ask_documents.R --backend mock
+```
+:::
+
+With `--backend mock` no language model is used. The program quotes the best passage. This is a real baseline, and a language model should do better than it.
+
+## Words are not meanings
+
+Our search matches words. It finds "fungicide sprays" but not "chemical treatments". Many systems use embeddings instead, which place texts with similar meaning close together. They find more paraphrases, but it is harder to see why a passage was chosen. The test in exercise 7.3 works for both.
+
+## Exercises
+
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 7.1: Follow one question (40 min)
+1. Run the default question and read the three scores.
+2. Open `data/docs/AGR-01.md`. Is the quoted passage the right one?
+3. Find the function that does each of the five steps.
+4. Ask a question about another report, using `-q` in Python or `--question` in R.
+:::
+
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 7.2: Find questions that fail (35 min)
+1. Ask "Why did the blight warnings fail on two occasions?" The answer is in PAT-01, paragraph 3.
+2. Why does the program say that the answer is not in the documents?
+3. Reword the question until it works. Which word made the difference?
+4. Write two more questions that fail although the answer is there.
+:::
+
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 7.3: Set the cut-off (35 min)
+A passage with a score below `MIN_SCORE` is treated as not relevant. The value is 0.15.
+
+1. Change it to 0.05 and run `09_evaluate`. Then try 0.30.
+2. Look at the retrieval of paraphrased questions and at the answers to unanswerable ones.
+3. Which value would you choose for a tool that advises farmers? Which for a tool that helps you find papers?
+:::
+
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 7.4: Use your own documents (35 min)
+Copy the course folder. Replace the files in `data/docs/` with three to five open-access texts from your field. Keep the format: a title line, then paragraphs with an empty line between them. Name the files like `ABC-01.md`.
+
+Ask five questions. Note which ones the program answers correctly.
+:::
+
+**Hand in:** your two failing questions with the reason, and your chosen cut-off with an argument.
+
+::: {.callout-note collapse="true"}
+## Teacher notes
+**Results for exercise 7.3** with the 17 supplied questions. "Found" means the right paragraph was among the three passages. "Rejected" means that no passage passed the cut-off.
+
+| Cut-off | Direct questions found | Paraphrases found | Unanswerable rejected |
+|---|---|---|---|
+| 0.05 | 10 of 10 | 3 of 4 | 0 of 3 |
+| 0.10 | 10 of 10 | 1 of 4 | 1 of 3 |
+| 0.15 | 10 of 10 | 0 of 4 | 2 of 3 |
+| 0.30 | 9 of 10 | 0 of 4 | 2 of 3 |
+
+- There is no value that is good at everything. That is the point of the exercise.
+- Q17 always finds a passage, because the report says that soil carbon could not be assessed. A language model can answer this well; a cut-off cannot.
+- The direct questions share words with the reports, so 10 of 10 is an easy result. Say this openly.
+- In exercise 7.2, adding "forecast", "missed" or "outbreaks" makes the question work.
+:::

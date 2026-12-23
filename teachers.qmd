@@ -1,0 +1,44 @@
+---
+title: "For teachers"
+subtitle: "Preparation, and how to change the material"
+---
+
+## Before the course
+
+| When | What |
+|---|---|
+| Spring 2027 | Get the answer on local language models from juridik@slu.se |
+| Spring 2027 | Ask SLU IT which notebook service students may use for sessions 3 and 6 |
+| June 2027 | Book rooms in Uppsala and find helpers for Python and R |
+| Two weeks before the start | Send the setup page and a short survey on coding experience |
+| One week before each session | Run that session's exercises on a clean computer |
+| October 2027 | Save a run with a real model for sessions 8 and 9, if students cannot run one |
+
+## Run without a language model
+
+All new exercises have an offline mode. The program then follows a fixed script and quotes the best passage. Students still learn how search, tools, traces and tests work. They miss how a real model chooses tools and words its answers, so show at least one saved run.
+
+## Change the material
+
+```
+sessions/              one page per meeting
+schedule.qmd           dates and hand-ins
+_variables.yml         links to the two workshops
+data/docs/             12 simulated reports and 17 test questions
+data/species/          simulated species records
+code/python/, code/R/  the same exercises in both languages
+tests/                 checks for both languages
+```
+
+- **Other reports:** replace the files in `data/docs/` and rewrite `questions.csv`. Keep the title line and the empty lines between paragraphs.
+- **Other species data:** edit and run `tools/simulate_species.py`. It needs NumPy.
+- **After every change:** run `pytest tests`. One test checks that Python and R give the same scores.
+- **See the site:** install [Quarto](https://quarto.org) and run `quarto preview`.
+
+`core.py`, `cli.py`, `evaluation.py` and `agent_core.R` are copies from the agent workshop. Make corrections there first and copy them here.
+
+## Checks to do by hand
+
+- The live GBIF mode in session 8 needs internet and has only been tested with stored answers.
+- The exercises have not been run with a real language model yet.
+- Try every timing on colleagues. The times are estimates.

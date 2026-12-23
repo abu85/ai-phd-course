@@ -1,0 +1,96 @@
+---
+title: "Workshop: from notebook to small app"
+subtitle: "Tuesday 16 and Wednesday 17 November 2027 · Uppsala · two days"
+---
+
+::: {.lesson-meta}
+**Prepare:** approved project plan, data and test cases · **Computer work:** `11_app` in Python (Streamlit) or R (Shiny) · **New in this course:** the example app
+:::
+
+Your tool is deployed when someone outside your group can use it without your help. In two days each group turns its project into a small web app and tests it on another group.
+
+## Day 1: build
+
+| Time | Part |
+|---|---|
+| 09:00–09:30 | Goals, groups and helpers |
+| 09:30–10:30 | Exercise 11.1: run and read the example app |
+| 10:45–12:00 | Connect your own data or tool |
+| 13:00–15:00 | Build, with helpers. First version works at 15:00 |
+| 15:15–16:30 | Run your test cases and repair the worst failure |
+
+## Day 2: test
+
+| Time | Part |
+|---|---|
+| 09:00–09:30 | Short talk: hosting, cost and upkeep |
+| 09:30–11:00 | Finish the app and write the user guide |
+| 11:00–12:00 | Exercise 11.2: another group uses your app |
+| 13:00–14:30 | Repair what the test showed |
+| 14:30–15:30 | Clean start: does it run from the instructions alone? |
+| 15:30–16:00 | Plan the report and the presentation |
+
+## The example app
+
+::: {.panel-tabset group="language"}
+## Python
+```{.bash}
+streamlit run code/python/11_app.py
+```
+## R
+```{.bash}
+Rscript code/R/11_app.R
+```
+:::
+
+The app answers questions about the 12 simulated reports from [session 7](07-answers-from-documents.qmd). It has five features that your app should have too:
+
+1. It says what the data are and what the limits are.
+2. It shows the passages behind every answer.
+3. It warns when a source in the answer was not retrieved.
+4. It says so when it finds nothing.
+5. It lets the user mark an answer as right or wrong, and saves that.
+
+The function `ask()` holds all the logic, and the page only shows the result. You can therefore test `ask()` without opening a browser.
+
+## Where can it run?
+
+| Place | Good for | Keep in mind |
+|---|---|---|
+| Your laptop | The workshop and the presentation | Runs only while your laptop is on |
+| An SLU server | Colleagues at SLU | Ask IT support first. Plan login, updates and an end date |
+| A public hosting service | Open demonstrations with public data | Check cost, SLU's rules and what the service stores |
+
+The example app has no login. Do not open it to a network without help from IT. The feedback file stores the questions people type, so tell your users and do not collect personal data.
+
+## Exercises
+
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 11.1: Read the example app (60 min)
+1. Run the app. Ask one question it can answer and one it cannot.
+2. Find the lines that produce each of the five features.
+3. Press "No, wrong" and find the saved row in `outputs/`.
+4. Change the title and the description to fit your project.
+:::
+
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 11.2: Test on another group (60 min)
+Give your laptop and your user guide to another group. Stay silent for 20 minutes and take notes.
+
+- Where did they stop or hesitate?
+- Did they notice when an answer was wrong?
+- Did they open the passages?
+
+Choose the two most important problems and repair those.
+:::
+
+**Bring to the presentation:** the app, the code, a one-page user guide and the results of at least 20 test cases.
+
+::: {.callout-note collapse="true"}
+## Teacher notes
+- Plan one helper for every eight students. Both Python and R should be covered.
+- At 15:00 on day 1 every group shows something that runs, even if it is ugly. Cut the scope of groups that are behind.
+- Have the example app ready on a spare laptop.
+- Without an approved language model, groups can finish with the quoting mode. Finding and showing the right passage is a complete tool.
+- Order rooms, power sockets and food early. Ask about travel costs for students from Alnarp and Umeå.
+:::

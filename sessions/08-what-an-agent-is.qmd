@@ -1,0 +1,96 @@
+---
+title: "8. What an agent is"
+subtitle: "Tuesday 26 October 2027 · online · 3.5 hours"
+---
+
+::: {.lesson-meta}
+**Prepare:** read [lesson 1]({{< var w2 >}}/lessons/01-what-is-an-agent.qmd) of the agent workshop · **Computer work:** `08_species_agent` in Python or R · **New in this course:** species-record tools
+:::
+
+An agent is a language model in a loop with tools. The model asks for a tool, your program runs it, and the model reads the result and decides what to do next.
+
+## Session plan
+
+| Minutes | Part |
+|---|---|
+| 0–35 | Lecture: model, instructions, tools and loop |
+| 35–60 | Role play "Be the agent" from [lesson 1]({{< var w2 >}}/lessons/01-what-is-an-agent.qmd) |
+| 60–100 | Exercise 8.1: read a trace |
+| 100–115 | Break |
+| 115–160 | Exercise 8.2: is the newt more common? |
+| 160–200 | [Lesson 3]({{< var w2 >}}/lessons/03-tools-and-the-loop.qmd), sections 1 to 4: the loop in code |
+| 200–210 | Summary |
+
+## The loop
+
+```{mermaid}
+flowchart LR
+    Q([Question]) --> M{{Model decides}}
+    M -- "asks for a tool" --> T[Your program runs it]
+    T -- "result" --> M
+    M -- "has enough" --> A([Answer])
+```
+
+Three things keep the loop under control:
+
+- **Few tools.** The species agent can look up a name and count records. It cannot write files or send anything.
+- **A step limit.** The course code stops after a fixed number of steps.
+- **A trace.** Every request and every result is saved, so you can see where an answer came from.
+
+## Agent, fixed program or neither?
+
+If you can write down the steps in advance, write a fixed program. It is cheaper, faster and gives the same result every time. An agent is useful when the next step depends on what the last step showed.
+
+## The species agent
+
+::: {.panel-tabset group="language"}
+## Python
+```{.bash}
+python code/python/08_species_agent.py --backend mock
+```
+## R
+```{.bash}
+Rscript code/R/08_species_agent.R --backend mock
+```
+:::
+
+The agent has two tools:
+
+| Tool | What it does |
+|---|---|
+| `match_species` | Turns an old or accepted scientific name into the accepted one |
+| `records_per_year` | Counts records per year, and gives the total for the whole group |
+
+The supplied records are **simulated**. Set `SPECIES_SOURCE=gbif` to use live record counts for Sweden from GBIF. GBIF asks users to [credit the data](https://www.gbif.org/citation-guidelines), and searches through its API do not give a DOI. Make a download on the website for anything you publish.
+
+## Exercises
+
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 8.1: Read a trace (40 min)
+Run the agent with `--backend mock --trace outputs/newt.json` and open the file.
+
+1. Mark who did each step: the model or your program.
+2. Why does the agent look up the name first? Try a misspelt name in `match_species`.
+3. In this mode the "model" follows a fixed script. Which steps would a real model have to decide by itself?
+:::
+
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 8.2: Is the newt more common? (45 min)
+1. Plot `records` per year for the great crested newt.
+2. Plot `per_1000_records` in the same way.
+3. The two plots point in opposite directions. Explain why.
+4. Write the answer you would accept from an agent. Which sentence must it contain?
+5. Repeat for *Bombus terrestris*.
+:::
+
+**Hand in:** the two plots, and your model answer in at most four sentences.
+
+::: {.callout-note collapse="true"}
+## Teacher notes
+- Simulated newt data, 2015 to 2024: records rise from 224 to 513, while records per 1,000 amphibian records fall from 106.2 to 60.3.
+- Simulated *Bombus terrestris*: records rise from 256 to 961, while the rate goes from 20.2 to 18.7. The planted rate is constant, so this difference is only chance.
+- Total recording jumps in 2019, when a reporting app was introduced in the simulation.
+- An acceptable answer says that effort changed and that records are not population size.
+- Say more than once that these numbers are invented. Real newt trends must come from real monitoring.
+- Test the live GBIF mode before class. It needs internet access.
+:::

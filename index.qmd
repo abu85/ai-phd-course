@@ -1,0 +1,24 @@
+---
+title: "AI, LLMs and Agents for Natural Scientists"
+subtitle: "Session material for a PhD course at SLU"
+toc: false
+---
+
+This site holds the material for twelve course meetings: ten online sessions, a workshop in Uppsala and the project presentations. Each page has a plan with times, short notes, exercises, a hand-in and teacher notes.
+
+The dates are proposals for autumn 2027. The syllabus, with credits, learning outcomes and entry requirements, is written separately by the course leader.
+
+- [Schedule](schedule.qmd): all dates on one page
+- [Setup](setup.qmd): what to install before session 2
+- [Teachers](teachers.qmd): preparation and how to change the material
+
+## Built on two workshops
+
+The course reuses material from two existing workshops and links to it, so nothing is copied twice.
+
+| Workshop | Used in |
+|---|---|
+| [AI for Agriculturists & Biologists]({{< var w1repo >}}) | Sessions 1 to 6 and 10 |
+| [Agentic AI for Agriculture & Biology]({{< var w2repo >}}) | Sessions 4, 5, 8 and 9 |
+
+New in this course are the document search, the species-record agent, the test script and the example app.

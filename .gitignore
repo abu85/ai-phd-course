@@ -1,0 +1,25 @@
+# secrets
+.env
+.Renviron
+# outputs produced by the scripts
+outputs/*
+!outputs/.gitkeep
+# Quarto
+/_site/
+/.quarto/
+*_files/
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# R
+.Rproj.user/
+.Rhistory
+.RData
+# OS
+.DS_Store
+Thumbs.db
+
+**/*.quarto_ipynb
+
