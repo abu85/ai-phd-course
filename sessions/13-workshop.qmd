@@ -1,6 +1,6 @@
 ---
 title: "Workshop: from notebook to small app"
-subtitle: "Tuesday 23 and Wednesday 24 November 2027 · Uppsala · two days"
+subtitle: "Tuesday 23 and Wednesday 24 November 2027 · two days, in person or online"
 ---
 
 ::: {.lesson-meta}
@@ -58,8 +58,8 @@ The function `ask()` holds all the logic, and the page only shows the result. Yo
 | Place | Good for | Keep in mind |
 |---|---|---|
 | Your laptop | The workshop and the presentation | Runs only while your laptop is on |
-| An SLU server | Colleagues at SLU | Ask IT support first. Plan login, updates and an end date |
-| A public hosting service | Open demonstrations with public data | Check cost, SLU's rules and what the service stores |
+| A server your group controls | Colleagues and collaborators | Ask whoever runs it first. Plan login, updates and an end date |
+| A public hosting service | Open demonstrations with public data | Check the cost, what the service stores, and the data rules that apply to you |
 
 The example app has no login. Do not open it to a network without help from IT. The feedback file stores the questions people type, so tell your users and do not collect personal data.
 

@@ -25,7 +25,9 @@ subtitle: "Checked in December 2026"
 - Yoon and others (2026). [Autonomous AI agents discover reverse transcriptases with tandem repeat arrays](https://www.biorxiv.org/content/10.64898/2026.10.05.755809v1). The preprint behind case 2 in session 12.
 - MIT Technology Review (2026). [When can we say AI made a scientific discovery?](https://www.technologyreview.com/2026/09/28/1145230/when-can-we-say-ai-made-a-scientific-discovery/)
 
-## Rules and practice at SLU
+## Institutional AI rules, an example
+
+The course sets no institutional rules of its own. These pages are one university's, kept here because they are public, readable and concrete, and because session 11 compares them with the ones your own organisation has.
 
 - SLU. [AI support for PhD students](https://internt.slu.se/en/support-services/education/Pedagogy/ai-in-higher-education/ai-support-for-phd-students/).
 - SLU. [AI tools and what may be entered](https://internt.slu.se/en/support-services/administrative-support/ai/ai-verktyg/).

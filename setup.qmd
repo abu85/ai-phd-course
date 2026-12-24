@@ -66,8 +66,8 @@ Sessions 2 to 6 and 12 use labs and pages from [AI for Agriculturists & Biologis
 ## 5. A language model for the agent sessions
 
 ::: {.callout-important}
-## Wait for the teacher's message
-It is not yet confirmed that students may run open language models on their own laptops in SLU teaching. Do not install a model for the course until the teacher says so. Everything can be done in the offline mode (`--backend mock`).
+## Check before you install
+A model you download runs on your own machine and sends nothing away, which is usually the safest option. Even so, a laptop owned by your employer may not allow software you install yourself, and the model's licence may rule out some uses. Check both before session 9, and ask the course organiser if you are unsure. Everything can be done in the offline mode (`--backend mock`).
 :::
 
 If it is approved, install [Ollama](https://ollama.com/download) and download a model that can use tools:

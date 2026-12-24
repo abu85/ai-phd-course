@@ -46,6 +46,6 @@ The backgrounds alone revealed much of the answer. High accuracy on such a datas
 ::: {.callout-note collapse="true"}
 ## Teacher notes
 - Lab 07A downloads data and needs a GPU. Run it the week before and save the outputs for students who cannot.
-- The lab suggests Google Colab. Check with SLU IT first whether students may use it, and use only public images there.
+- The lab suggests Google Colab. Check first that students are allowed to use it with the data they hold, and use only public images there.
 - Confidence is not the chance of being right. A model can be 99% confident about a photo of a shoe.
 :::

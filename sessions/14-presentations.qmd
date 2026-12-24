@@ -53,8 +53,8 @@ A failing tool can pass the course when the group measured the failure and expla
 
 ::: {.callout-note collapse="true"}
 ## Teacher notes
-- The teacher decides the grade. SLU does not allow AI tools to grade examinations.
+- The teacher decides the grade. Do not let an AI tool grade an examination, and check whether whoever awards the credits forbids it outright.
 - Ask each student at least one question about a part they did not present.
-- Use SLU's evaluation system Evald for the course evaluation.
+- Run a course evaluation, in whatever system you use, and ask separately about the offline exercises.
 - Ask groups whether their project may be used as an example next year.
 :::

@@ -1,16 +1,17 @@
 ---
 title: "AI, LLMs and Agents for Natural Scientists"
-subtitle: "Session material for a PhD course at SLU"
+subtitle: "Session material for a PhD-level course for natural scientists"
 toc: false
 ---
 
-This site holds the material for fourteen course meetings: twelve online sessions, a workshop in Uppsala and the project presentations. Each page has a plan with times, short notes, exercises, a hand-in and teacher notes.
+This site holds the material for fourteen course meetings: twelve online sessions, a two-day workshop and the project presentations. Each page has a plan with times, short notes, exercises, a hand-in and teacher notes.
 
-The dates are proposals for autumn 2027. The syllabus, with credits, learning outcomes and entry requirements, is written separately by the course leader.
+The dates are proposals for autumn 2027. The course is not tied to any one university. Credits, learning outcomes and entry requirements depend on whoever awards them, and the rules on AI tools and data depend on where the students work, so the organiser fills those in; see [Running this course](running-the-course.qmd).
 
 - [Schedule](schedule.qmd): all dates on one page
 - [Setup](setup.qmd): what to install before session 2
 - [Teachers](teachers.qmd): preparation and how to change the material
+- [Running this course](running-the-course.qmd): what to fill in before you teach it, and how to publish the site
 - [Reading list](reading.qmd): the sources behind the sessions
 
 ## Built on two workshops

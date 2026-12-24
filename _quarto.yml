@@ -6,6 +6,7 @@ project:
     - schedule.qmd
     - setup.qmd
     - teachers.qmd
+    - running-the-course.qmd
     - reading.qmd
     - sessions/*.qmd
   resources:
@@ -15,7 +16,7 @@ project:
 
 website:
   title: "AI, LLMs and Agents for Natural Scientists"
-  description: "Session material for a PhD course at SLU: from AI basics to language models, agents and a small app, in Python and R."
+  description: "Session material for a PhD-level course: from AI basics to language models, agents and a small app, in Python and R."
   page-navigation: true
   back-to-top-navigation: true
   search: true
@@ -30,6 +31,8 @@ website:
         href: setup.qmd
       - text: Teachers
         href: teachers.qmd
+      - text: Run it
+        href: running-the-course.qmd
   sidebar:
     style: docked
     contents:
@@ -58,7 +61,7 @@ website:
           - sessions/13-workshop.qmd
           - sessions/14-presentations.qmd
       - section: "Reference"
-        contents: [reading.qmd, teachers.qmd]
+        contents: [reading.qmd, teachers.qmd, running-the-course.qmd]
   page-footer:
     left: "Content CC BY 4.0 · Code MIT · Data in this repository are simulated"
     right: "Built with [Quarto](https://quarto.org)"

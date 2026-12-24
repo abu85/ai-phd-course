@@ -4,7 +4,7 @@ subtitle: "Tuesday 9 November 2027 · online · 3.5 hours"
 ---
 
 ::: {.lesson-meta}
-**Prepare:** read SLU's [AI guidance for PhD students](https://internt.slu.se/en/support-services/education/Pedagogy/ai-in-higher-education/ai-support-for-phd-students/) · **Computer work:** none · **Builds on:** [module 9]({{< var w1 >}}/modules/09-responsible-ai.html) and the [project canvas]({{< var w1 >}}/resources/project-canvas.html)
+**Prepare:** read the AI and data rules of the organisation you work for, and the course's own rules on the [setup page](../setup.qmd) · **Computer work:** none · **Builds on:** [module 9]({{< var w1 >}}/modules/09-responsible-ai.html) and the [project canvas]({{< var w1 >}}/resources/project-canvas.html)
 :::
 
 You are responsible for everything you submit, whatever tool helped you. This session turns that into a plan for your project.
@@ -22,15 +22,22 @@ You are responsible for everything you submit, whatever tool helped you. This se
 
 ## Can I put this in an AI tool?
 
-| Data | Copilot Chat at SLU | Other online AI service |
+| Data | A tool your employer has an agreement for | Any other online AI service |
 |---|---|---|
-| Published, open-access text | Yes, check the licence | Needs a specific agreement at SLU |
-| Your own unpublished data or ideas | Advised against | No |
+| Published, open-access text | Yes, check the licence | Usually yes, check the licence and the service's terms |
+| Your own unpublished data or ideas | Only if the agreement covers it, and your supervisor agrees | No |
 | Manuscripts you are reviewing | No | No |
 | Data shared by collaborators | Ask them first | No |
-| Personal or confidential data | No | No |
+| Personal or confidential data | No, unless there is a data processing agreement | No |
 
-This table is a summary for teaching. The rules can change, so check SLU's pages on [AI tools](https://internt.slu.se/en/support-services/administrative-support/ai/ai-verktyg/) and [using AI services](https://internt.slu.se/en/support-services/administrative-support/legal-affairs-data-protection-info-management/legal-affairs/using-ai-services/). In doubt, ask dataskydd@slu.se or juridik@slu.se.
+This table is a summary for teaching, and it is not legal advice. Your students sit in different organisations, so the rule is simple: whatever the course allows, the rules of the employer whose data you hold come first, and those rules change. Ask students to bring their own organisation's AI policy to this session and compare them in the first exercise.
+
+A worked example of such a policy, used by one Swedish university, is in the [reading list](../reading.qmd#institutional-ai-rules-an-example).
+
+::: {.callout-important}
+## For the organiser
+Before you teach this session, write down on the setup page which AI tool the course provides, who holds the agreement for it, and who students should ask when they are unsure. Without those three answers the exercises have nothing concrete to argue about.
+:::
 
 Farm locations, finds of protected species and data from local communities can be sensitive even when no person is named.
 
@@ -64,7 +71,7 @@ Write one or two sentences for each point:
 8. Who does what before the workshop
 :::
 
-**Hand in:** the project plan. Bring data and test cases to Uppsala.
+**Hand in:** the project plan. Bring data and test cases to the workshop.
 
 ::: {.callout-note collapse="true"}
 ## Teacher notes

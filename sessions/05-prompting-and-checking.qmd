@@ -4,7 +4,7 @@ subtitle: "Tuesday 28 September 2027 · online · 3.5 hours"
 ---
 
 ::: {.lesson-meta}
-**Prepare:** choose five open-access abstracts that report a measured trait · **Computer work:** Copilot Chat and a spreadsheet, code optional · **Builds on:** [agent workshop, lesson 2]({{< var w2 >}}/lessons/02-talking-to-llms.qmd)
+**Prepare:** choose five open-access abstracts that report a measured trait · **Computer work:** the course's chat assistant and a spreadsheet, code optional · **Builds on:** [agent workshop, lesson 2]({{< var w2 >}}/lessons/02-talking-to-llms.qmd)
 :::
 
 A prompt is good when you have measured that it works. In this session you pull data out of abstracts, score the result by hand and improve the prompt.

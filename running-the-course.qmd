@@ -1,0 +1,71 @@
+---
+title: "Running this course"
+subtitle: "What to decide before you teach it, and how to publish the site"
+---
+
+The material does not belong to any one university. It assumes only that participants are doing research, or are about to, and that they have a laptop. Everything a host has to supply is listed here.
+
+## Decide these before you announce dates
+
+| What | Why it cannot wait | Where it shows up |
+|---|---|---|
+| What participants get at the end | It changes who signs up | The announcement, [session 14](sessions/14-presentations.qmd) |
+| Learning outcomes and entry requirements | They decide how much of session 2 you can skip | The announcement, [session 1](sessions/01-what-ai-is.qmd) |
+| Which chat assistant the course uses | Sessions 4 and 5 compare answers, so everyone needs the same one | [Setup](setup.qmd), sessions [4](sessions/04-how-llms-work.qmd) and [5](sessions/05-prompting-and-checking.qmd) |
+| Whose data rules apply, and who answers questions about them | [Session 11](sessions/11-ethics-and-planning.qmd) has nothing concrete without it | Setup, session 11 |
+| Whether participants may install a model on their laptop | Sessions 9, 10 and the workshop change shape | [Setup](setup.qmd), [session 9](sessions/09-what-an-agent-is.qmd) |
+| Where the two workshop days happen | Three months of lead time if it is in person | [Session 13](sessions/13-workshop.qmd) |
+| Who marks the hand-ins | Twelve hand-ins is real work for one person | [Teachers](teachers.qmd) |
+
+## What participants get at the end
+
+Only a university can award credits in a degree system such as ECTS. If you are running this outside one, say in the announcement exactly what people receive, in plain words: a certificate of attendance, a statement of hours, or nothing but the work they made. People plan their year around this, and a vague promise is the one thing that will be held against you afterwards.
+
+Three ways round it are worth considering.
+
+- **Partner with a department.** A university colleague puts the course through their own doctoral committee and awards the credits; you teach it. The course is then bound by that university's rules, including its AI and examination rules.
+- **Certificate plus a public artefact.** Each participant finishes with a working app and a tested agent in their own repository. For many purposes that is worth more than a line on a transcript, and it is yours to give.
+- **Ask the funder.** Graduate schools, research councils and doctoral networks sometimes recognise external courses for their own training requirements. Ask before the course runs, not after.
+
+## Rules on AI tools and data
+
+Session 11 is built around a comparison: what the course allows against what each participant's own organisation allows. It needs three answers from you.
+
+1. Which assistant the course provides, and who holds the agreement with the vendor.
+2. What participants may type into it. The safe default is published text and simulated data only, which is all the course's own exercises need.
+3. Who answers a question such as "may I paste my unpublished results into this?" If the answer is nobody, the course's rule must be no.
+
+Then tell participants, in writing before session 1, that their employer's rules come first for their own data, and ask them to bring their own policy to session 11. Those policies differ, and the differences are the best teaching material in the session.
+
+If you take registrations yourself, you are also holding personal data: names, addresses, sometimes dietary notes for the workshop. Decide where that list lives, who can see it, and when you delete it. If the participants are in the EU, that is a legal duty and not a matter of taste. This page is not legal advice.
+
+## Recording the sessions
+
+Twelve online sessions are easy to record and hard to un-record. Ask at the start of each one, keep the recording only for the people on the course, and stop recording for the parts where participants discuss their own unpublished work, which is most of sessions 11 and 13. The exercises survive without a recording; the discussion does not happen if people think it is being filmed.
+
+## Publishing the site
+
+The site is a Quarto website. `quarto render` writes `_site/`, which is a folder of plain files and will run anywhere.
+
+| Where | What it costs | Keep in mind |
+|---|---|---|
+| GitHub Pages | Free for a public repository | A private repository needs a paid plan. The workflow below is ready |
+| Netlify or Cloudflare Pages | Free tier is enough | Point it at the repository, build command `quarto render`, publish directory `_site` |
+| A server you control | Whatever the server costs | Copy `_site/` over. No build step on the server |
+| Your own platform | — | If it serves static files, it serves this |
+
+A workflow for GitHub Pages is in `.github/workflows/publish.yml`. It does nothing until you turn it on: in the repository, open **Settings → Pages** and set the source to **GitHub Actions**. The repository must be public, or on a plan that allows Pages for private repositories.
+
+The site is static, so nothing on it can keep a secret. Hand-ins, participant lists and any model API key belong somewhere else.
+
+## Teaching without a language model
+
+Every exercise runs with `--backend mock`, offline, and the tests cover that path. A course with no model access at all is still a real course: participants build the retrieval, the agent loop, the traces, the tests and the app, and the only thing missing is watching a model decide. Save one recorded run and show it in sessions 8 and 9.
+
+If you do want live models, the cheapest honest option is one shared API key held by you, used only in the two agent sessions, with a spending cap set in the vendor's console.
+
+## Reuse and licence
+
+The code is MIT, the text is CC BY 4.0 and the simulated data are CC0, so you may change all of it and teach it for a fee, as long as you keep the attribution for the parts you did not write. Two things in the material are not covered by that: the papers in the [reading list](reading.qmd), which keep their own licences, and anything you add from a participant's own research.
+
+If you adapt the course, say which version you started from. The git history is the record.

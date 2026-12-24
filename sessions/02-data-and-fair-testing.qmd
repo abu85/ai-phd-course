@@ -57,5 +57,5 @@ Swap with a partner. The partner tries to find a leak.
 ## Teacher notes
 - Students who know machine learning can do lab 04 parts B and C.
 - The common mistake is counting measurements as independent units. Ask "how many fields?" or "how many plants?"
-- This session is short on purpose. Refer students who need more to SLU's doctoral machine learning courses.
+- This session is short on purpose. Keep a list of two or three statistics or machine learning courses you can refer students to, since this one cannot replace them.
 :::

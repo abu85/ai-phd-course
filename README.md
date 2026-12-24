@@ -1,6 +1,6 @@
 # AI, LLMs and Agents for Natural Scientists
 
-Session material for a PhD course at SLU, for students in agriculture, ecology, molecular biology, plant pathology and plant physiology. Every new exercise is in **Python and R** and runs offline.
+Session material for a PhD-level course for students in agriculture, ecology, molecular biology, plant pathology and plant physiology. It is not tied to any one university: you can run it on your own platform, and `running-the-course.qmd` lists what to fill in first. Every new exercise is in **Python and R** and runs offline.
 
 | Meetings | Topic |
 |---|---|
@@ -11,7 +11,7 @@ Session material for a PhD course at SLU, for students in agriculture, ecology, 
 | 12 | AI in genetics research, and where it is heading |
 | Workshop and presentations | A small app, tested by other people |
 
-The dates in the material are proposals for autumn 2027. The formal syllabus is kept separately.
+The dates in the material are proposals for autumn 2027. Credits, learning outcomes, entry requirements and the rules on AI tools and data are set by whoever runs the course.
 
 ## Try it
 

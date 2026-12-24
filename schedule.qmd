@@ -17,7 +17,7 @@ subtitle: "Proposed dates, autumn 2027"
 | 2 Nov | [10. Building and testing a small agent](sessions/10-build-and-test-an-agent.qmd) | A tool and ten test questions |
 | 9 Nov | [11. Ethics and project planning](sessions/11-ethics-and-planning.qmd) | Project plan |
 | 16 Nov | [12. AI in genetics research, and where it is heading](sessions/12-where-this-is-heading.qmd) | Checklist for one conjecture |
-| 23–24 Nov | [Workshop in Uppsala](sessions/13-workshop.qmd) | App and user guide |
+| 23–24 Nov | [Two-day workshop](sessions/13-workshop.qmd) | App and user guide |
 | 7 Dec | [Project presentations](sessions/14-presentations.qmd) | Demonstration and report |
 
 Online sessions are on Tuesdays and last 3.5 hours with a break. Hand-ins are due before the next session.

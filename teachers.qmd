@@ -7,12 +7,13 @@ subtitle: "Preparation, and how to change the material"
 
 | When | What |
 |---|---|
-| Spring 2027 | Get the answer on local language models from juridik@slu.se |
-| Spring 2027 | Ask SLU IT which notebook service students may use for sessions 3 and 6 |
-| June 2027 | Book rooms in Uppsala and find helpers for Python and R |
+| Six months before | Decide the things on [Running this course](running-the-course.qmd): credits, the AI tool, the data rules, the venue |
+| Six months before | Check that students may install a model on their laptops, or plan to use the offline mode throughout |
+| Five months before | Find a notebook service students may use for sessions 3 and 6, or move those labs to their own machines |
+| Three months before | Book the workshop room and find helpers for Python and R, or set up the online rooms |
 | Two weeks before the start | Send the setup page and a short survey on coding experience |
 | One week before each session | Run that session's exercises on a clean computer |
-| October 2027 | Save a run with a real model for sessions 8 and 9, if students cannot run one |
+| Before session 8 | Save a run with a real model for sessions 8 and 9, in case students cannot run one |
 
 ## Run without a language model
 
