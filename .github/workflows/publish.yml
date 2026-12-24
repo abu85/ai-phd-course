@@ -1,11 +1,20 @@
 # Publishes the website to GitHub Pages.
-# Off until you set Settings -> Pages -> Source to "GitHub Actions".
-# The repository must be public, or on a plan that allows Pages for private repositories.
+#
+# Turn it on in two steps:
+#   1. Settings -> Pages -> Source: GitHub Actions. The repository must be
+#      public, or on a plan that allows Pages for private repositories.
+#   2. Add the push trigger below, so every change to main is published:
+#        on:
+#          push:
+#            branches: [main]
+#          workflow_dispatch:
+#
+# Until then it runs only when you start it by hand, from the Actions tab,
+# and the deploy step will fail with "Get Pages site failed" if step 1 is
+# not done. That failure costs nothing and changes nothing.
 name: Publish website
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:

@@ -54,7 +54,7 @@ The site is a Quarto website. `quarto render` writes `_site/`, which is a folder
 | A server you control | Whatever the server costs | Copy `_site/` over. No build step on the server |
 | Your own platform | — | If it serves static files, it serves this |
 
-A workflow for GitHub Pages is in `.github/workflows/publish.yml`. It does nothing until you turn it on: in the repository, open **Settings → Pages** and set the source to **GitHub Actions**. The repository must be public, or on a plan that allows Pages for private repositories.
+A workflow for GitHub Pages is in `.github/workflows/publish.yml`. It runs only when you start it by hand, so that nothing fails while the site has nowhere to go. To publish for real, open **Settings → Pages** in the repository and set the source to **GitHub Actions**, then add the push trigger written in the comment at the top of the workflow. The repository must be public, or on a plan that allows Pages for private repositories.
 
 The site is static, so nothing on it can keep a secret. Hand-ins, participant lists and any model API key belong somewhere else.
 
