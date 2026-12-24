@@ -1,0 +1,132 @@
+---
+title: "7. AI in genetics"
+subtitle: "Tuesday 12 October 2027 · online · 3.5 hours"
+---
+
+::: {.lesson-meta}
+**Prepare:** bring one gene you work on · **Computer work:** `07_variant_scores` in Python or R · **New in this course:** `genetics.py`, `genetics.R` and a simulated gene family
+:::
+
+A genomic language model is trained to predict the next base of DNA. A variant is then scored by how much it lowers the likelihood of the sequence. Today you build such a model, score 150 variants with it, and find out whether it beats a method from the 1980s.
+
+## Session plan
+
+| Minutes | Part |
+|---|---|
+| 0–35 | Lecture: the three jobs AI does in genetics |
+| 35–85 | Exercise 7.1: build the model and score the variants |
+| 85–100 | Break |
+| 100–135 | Exercise 7.2: the sites nothing finds |
+| 135–170 | Exercise 7.3: what memorising does |
+| 170–200 | Exercise 7.4: read the real numbers |
+| 200–210 | Summary |
+
+## Three jobs
+
+| Job | Question | Typical method | What it replaces |
+|---|---|---|---|
+| Variant effects | Does this base change matter? | Genomic or protein language model | Conservation across species |
+| Genomic prediction | What will this plant's trait be? | Ridge regression, GBLUP, sometimes deep learning | Nothing: this already was statistics |
+| Annotation and discovery | What is this piece of DNA for? | Sequence models, structure prediction, agents | Alignment and manual curation |
+
+The first and third have changed most. For the second, the honest summary is that deep learning has not displaced the linear methods, which is covered below.
+
+## The model you build today
+
+```{mermaid}
+flowchart LR
+    S[59 relatives] --> M[Count what follows<br/>each 4-base context]
+    M --> R[log P of the reference]
+    M --> V[log P with the variant]
+    R --> D([Difference = the score])
+    V --> D
+```
+
+A real model such as Evo 2 or PlantCAD2 uses a neural network and millions of sequences, and reads thousands of bases of context. The arithmetic at the end is the same subtraction.
+
+::: {.panel-tabset group="language"}
+## Python
+```{.bash}
+python code/python/07_variant_scores.py
+```
+## R
+```{.bash}
+Rscript code/R/07_variant_scores.R
+```
+:::
+
+## The data
+
+One gene of 200 codons in 60 simulated species. Two things are planted in it:
+
+- **Conserved codons**, which keep their amino acid in most species. Changing them is deleterious.
+- **Hidden functional sites**, which matter for the protein but look ordinary across species. Changing them is also deleterious, and conservation cannot see it.
+
+Real genomes contain both. The simulation lets you measure what each method finds.
+
+## Exercises
+
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 7.1: Build the model and score the variants (50 min)
+1. Run the script. Note the two AUC values.
+2. Open `genetics.py` or `genetics.R`. Find where the model counts contexts, and where the score is a subtraction.
+3. Run again with `--order 3`, `--order 6` and `--window 20`. Which setting is best, and by how much?
+4. Look at the ten most surprising variants. How many are deleterious in the simulation?
+:::
+
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 7.2: The sites nothing finds (35 min)
+The script prints a second comparison for the hidden functional sites.
+
+1. Both methods are near 0.5 there. What does that mean?
+2. Why can conservation not find these sites, by construction?
+3. Name one experiment that would find them in your own system.
+4. A colleague ranks candidate genes with a genomic model alone. What do they miss?
+:::
+
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 7.3: What memorising does (35 min)
+Run these two commands and compare them:
+
+```{.bash}
+python code/python/07_variant_scores.py --order 8 --training-species 5
+python code/python/07_variant_scores.py --order 8 --training-species 5 --include-focal
+```
+
+1. The second one trains on the very sequence it scores. Does the AUC go up or down?
+2. Explain the direction of the change. What does the model think of every reference base it has already read?
+3. This is the leak from [session 2](02-data-and-fair-testing.qmd) in a genetic form. How would you check for it in a published variant-effect model?
+:::
+
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 7.4: Read the real numbers (30 min)
+Pick one row of the table below, open the paper and answer: which species, which task, and compared with what?
+:::
+
+## What the real models do
+
+| Model | Trained on | Reported result | What it does not cover |
+|---|---|---|---|
+| [PlantCaduceus](https://par.nsf.gov/biblio/10618170) (PNAS 2025) | 16 flowering-plant genomes | 7.23-fold better than the previous plant DNA model at finding translation start sites in maize; its predicted deleterious mutations sit at about threefold lower allele frequency than alignment-based ones | Trained on 16 genomes; transfer to distant crops is the open question |
+| [PlantCAD2](https://www.biorxiv.org/content/10.1101/2025.08.27.672609) (preprint 2025) | 65 flowering-plant genomes | Beats the 7-billion-parameter Evo 2 in 10 of 12 zero-shot tasks | 8,192-base window, so long-range enhancers such as *Vgt1* are out of reach |
+| [Evo 2](https://doi.org/10.1038/s41586-026-10176-5) (Nature 2026) | 9.3 trillion bases, all domains of life | Context of 1 million bases; state of the art on non-coding *BRCA1* variants | Ranked fourth and fifth on coding variants, behind AlphaMissense, ESM-1b and GPN-MSA |
+| [AlphaGenome](https://doi.org/10.1038/s41586-025-10014-0) (Nature 2026) | Human and mouse genomes | Matched or beat the strongest other model on 25 of 26 variant-effect tests | Human and mouse only. There is no plant version |
+
+Two findings on genomic prediction are worth knowing before anyone proposes deep learning for breeding values. [Kusmec and colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC12958802/) (G3, 2025) report that deep learning "consistently fails to significantly improve prediction accuracy over gold standard genomic BLUP". [Montesinos-López and colleagues](https://research.slu.se/en/publications/artificial-intelligence-meets-genomic-selection-comparing-deep-le/) (Frontiers in Genetics, 2025, with Rodomiro Ortiz at SLU) compared both across 14 plant datasets and found deep learning often better on small datasets, but neither method consistently ahead.
+
+::: {.callout-note collapse="true"}
+## Teacher notes
+**Results with the supplied data**, order 4, window 60, trained on 59 relatives:
+
+| Comparison | DNA language model | Conservation |
+|---|---|---|
+| All 150 variants | 0.648 | 0.785 |
+| Hidden functional sites only | 0.367 | 0.481 |
+
+- The cheap baseline wins, and that is the point of the session. Say it plainly, and connect it to the published result that foundation models often fail to beat simple baselines.
+- Exercise 7.1 step 3: order 4 is the best of the three. Order 3 has too little context, order 6 has too many contexts for 35,000 training bases.
+- Exercise 7.3: with 5 relatives at order 8, the AUC falls from about 0.58 to about 0.51 when the focal sequence is in the training data. The model has seen every reference base in context, so nothing surprises it and the ranking collapses. Students usually predict the opposite, which is what makes the exercise work.
+- The model in exercise 7.2 scores below 0.5 on hidden sites. With 10 variants that is noise, not a finding. Use it to talk about sample size.
+- Students with sequence data of their own can put a FASTA of orthologues in `data/genetics/` and score their own variants. Twenty or more related sequences are needed.
+- Regenerate the data with `python tools/simulate_genetics.py`, which needs NumPy.
+:::

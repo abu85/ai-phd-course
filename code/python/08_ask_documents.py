@@ -1,8 +1,8 @@
 """
-Session 7: ask questions about a folder of documents, with sources.
+Session 8: ask questions about a folder of documents, with sources.
 
-    python code/python/07_ask_documents.py --backend mock
-    python code/python/07_ask_documents.py --backend ollama -q "Why did the blight forecast miss outbreaks?"
+    python code/python/08_ask_documents.py --backend mock
+    python code/python/08_ask_documents.py --backend ollama -q "Why did the blight forecast miss outbreaks?"
 
 With --backend mock no language model is used: the script quotes the best passage.
 """

@@ -1,0 +1,124 @@
+---
+title: "12. AI in genetics research, and where it is heading"
+subtitle: "Tuesday 16 November 2027 · online · 3.5 hours"
+---
+
+::: {.lesson-meta}
+**Prepare:** pick one entry from the [Claude Conjectures catalogue](https://conjectures.claude.com/genome-gazing) near your field · **Computer work:** none · **Builds on:** [session 1](01-what-ai-is.qmd) and [session 7](07-ai-in-genetics.qmd)
+:::
+
+In 2026 an AI company published hundreds of untested biological hypotheses and offered money to test them. You will meet claims like these for the rest of your career. This session is about judging them.
+
+## Session plan
+
+| Minutes | Part |
+|---|---|
+| 0–40 | Lecture: what changed in 2026 |
+| 40–80 | Exercise 12.1: take a conjecture apart |
+| 80–95 | Break |
+| 95–150 | Exercise 12.2: the credit argument, in two roles |
+| 150–195 | Exercise 12.3: what would change your mind |
+| 195–210 | Where this is heading, and what to watch |
+
+::: {.callout-important}
+## Check before you teach this
+Everything below was checked in December 2026 and much of it is in preprints, not peer-reviewed papers. Open the sources before the session and say what has changed since. Claude is made by Anthropic, which also funds the grants described here.
+:::
+
+## Case 1: a catalogue of untested hypotheses
+
+In December 2026 Anthropic published [Claude Conjectures](https://www.anthropic.com/conjectures): hypotheses that teams of AI agents produced by reading public genome data. The company's own [technical paper](https://assets.claude.com/2f8597c2309bb90e3d0ff585508583bc4a045f3b.pdf) gives the funnel.
+
+| Stage | Count |
+|---|---|
+| Leads produced | about 2,300,000 |
+| Flagged as promising | about 331,000 |
+| Reviewed by a scientist | about 2,000 |
+| Published as conjectures | 270 |
+| With preliminary laboratory support | 4 |
+
+Three of those four came from older models, all the laboratory work was done in-house, and none has been replicated by an outside group. Each accepted grant is $120,000 plus $100,000 in credits, and results must be made public within six months, including negative ones.
+
+Several conjectures concern plants and their pests:
+
+| Conjecture | Organism |
+|---|---|
+| [An L1 retrotransposon may copy host mRNAs into ribosomal DNA](https://conjectures.claude.com/genome-gazing/18) | Sesame |
+| [Imprinting may silence the maternal allele of dozens of genes in adult leaves](https://conjectures.claude.com/genome-gazing/232) | Peanut |
+| [A deaminase secreted by *Colletotrichum* fungi may edit host mRNA](https://conjectures.claude.com/genome-gazing/157) | Walnut and other hosts |
+| [Aphid chromosomal cassettes whose RNA may enter root cells](https://conjectures.claude.com/genome-gazing/324) | *Tetraneura* aphids and foxtail millet |
+| [An RNA-editing enzyme may have caused heritable mitochondrial mutations](https://conjectures.claude.com/genome-gazing/87) | Abaca and related bananas |
+| [An inflammasome-like module in which an NLR-fused caspase cleaves gasdermin](https://conjectures.claude.com/genome-gazing/166) | Most mosses, some hornworts |
+
+A conjecture is a hypothesis with a literature search attached. It is the cheap half of science. Your experiment is the expensive half, and it is the half that decides.
+
+## Case 2: a claimed discovery, and the argument about it
+
+In September 2026 the same company reported that its agents had found a new enzyme system, array-associated reverse transcriptases, in bacteriophages ([preprint](https://www.biorxiv.org/content/10.64898/2026.10.05.755809v1), [company post](https://www.anthropic.com/research/claude-discovers-novel-enzyme-system)). About 950 agents ran for 21 hours. The system has repeats that resemble CRISPR arrays, and its function is unknown.
+
+What the preprint itself reports: no *cas* genes near the arrays, a predicted protein interaction of moderate confidence, no demonstration that the enzyme acts on those RNAs, and ten repeat runs of the same search that never found it again.
+
+What others said:
+
+- Aaron Engelhart (Minnesota) called the results "very interesting preliminary results" that do not demonstrate gene editing.
+- Mario Rodríguez Mestre (Copenhagen) said his group had worked on the same enzymes for four years and called it "essentially the same finding".
+- Seth Shipman (Gladstone and UCSF) said "many of us know about these systems".
+- Lucas Harrington said "finding a weird cluster of genes and repeats is often the easy part".
+- Feng Zhang (MIT and Broad) called the RNA arrays "genuinely intriguing" and worth investigating.
+
+Reported in [MIT Technology Review](https://www.technologyreview.com/2026/09/28/1145230/when-can-we-say-ai-made-a-scientific-discovery/) and other coverage. Anthropic said it knew of no published work describing the system.
+
+Three lessons for your own work: unpublished work does not protect priority; "found by AI" and "verified" are different claims; and a result that a rerun cannot reproduce is a lead, not a finding.
+
+## Exercises
+
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 12.1: Take a conjecture apart (40 min)
+Use the conjecture you chose, and the [claim checklist]({{< var w1 >}}/resources/checklist.html).
+
+1. State the claim in one sentence, and say what evidence supports it.
+2. Which part comes from data, and which from reasoning about data?
+3. Search for two papers that bear on it. Is it already known?
+4. Design the cheapest experiment that could show it is wrong.
+5. Would you apply for the grant? Give the reason either way.
+:::
+
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 12.2: The credit argument, in two roles (55 min)
+In groups of four. Two of you argue for the company: the work was done, the report is public, the function is new. Two argue for the researcher who had the same finding unpublished.
+
+After 20 minutes, swap sides and argue the other case for 15 minutes. Then agree on three rules your own group would follow when an AI tool contributes to a finding.
+:::
+
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 12.3: What would change your mind (45 min)
+Take the claim "AI will find the genes we have been missing".
+
+1. Write the result that would convince you it is true.
+2. Write the result that would convince you it is false.
+3. Say which published evidence is closest to each today.
+4. If neither is close, say what that means for how you should talk about AI in your own introduction section.
+:::
+
+**Hand in:** your filled-in checklist for one conjecture, and your three rules from exercise 12.2.
+
+## Where this is heading
+
+Three directions, with what would show each is working:
+
+| Direction | What is happening now | What would show it works |
+|---|---|---|
+| Longer context | Models read 1 million bases ([AlphaGenome](https://doi.org/10.1038/s41586-025-10014-0)), but plant models read 8,000 | A plant model that predicts a known long-range enhancer effect correctly |
+| Agents that search data | Hundreds of hypotheses, four with early support | Outside laboratories confirming conjectures they did not write |
+| Models in breeding | Deep learning still does not beat GBLUP reliably | A sustained accuracy gain in a real breeding programme, across years |
+
+The bottleneck has moved. Generating hypotheses is now cheap, and testing them is not. That is where the people in this room come in.
+
+::: {.callout-note collapse="true"}
+## Teacher notes
+- Update every number and quotation before the session. The 2026 figures are the state of a fast-moving story, not settled facts.
+- Say clearly that four of 270 conjectures have in-house preliminary support, and that this is the part that students will be asked about.
+- Exercise 12.2 works best with mixed fields in each group. Insist on the role swap, because it stops the discussion from becoming a complaint about companies.
+- Several students will want to apply for a grant. Point them to their supervisor and to the department's rules on external funding before they write anything.
+- An alternative case, if the conjectures catalogue is gone by 2027: take any paper from the previous year whose main claim rests on a model prediction, and run the same three exercises on it.
+:::

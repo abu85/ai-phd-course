@@ -1,10 +1,10 @@
 ---
-title: "8. What an agent is"
+title: "9. What an agent is"
 subtitle: "Tuesday 26 October 2027 · online · 3.5 hours"
 ---
 
 ::: {.lesson-meta}
-**Prepare:** read [lesson 1]({{< var w2 >}}/lessons/01-what-is-an-agent.qmd) of the agent workshop · **Computer work:** `08_species_agent` in Python or R · **New in this course:** species-record tools
+**Prepare:** read [lesson 1]({{< var w2 >}}/lessons/01-what-is-an-agent.qmd) of the agent workshop · **Computer work:** `09_species_agent` in Python or R · **New in this course:** species-record tools
 :::
 
 An agent is a language model in a loop with tools. The model asks for a tool, your program runs it, and the model reads the result and decides what to do next.
@@ -46,11 +46,11 @@ If you can write down the steps in advance, write a fixed program. It is cheaper
 ::: {.panel-tabset group="language"}
 ## Python
 ```{.bash}
-python code/python/08_species_agent.py --backend mock
+python code/python/09_species_agent.py --backend mock
 ```
 ## R
 ```{.bash}
-Rscript code/R/08_species_agent.R --backend mock
+Rscript code/R/09_species_agent.R --backend mock
 ```
 :::
 
@@ -66,7 +66,7 @@ The supplied records are **simulated**. Set `SPECIES_SOURCE=gbif` to use live re
 ## Exercises
 
 ::: {.callout-tip collapse="false" .exercise}
-## Exercise 8.1: Read a trace (40 min)
+## Exercise 9.1: Read a trace (40 min)
 Run the agent with `--backend mock --trace outputs/newt.json` and open the file.
 
 1. Mark who did each step: the model or your program.
@@ -75,7 +75,7 @@ Run the agent with `--backend mock --trace outputs/newt.json` and open the file.
 :::
 
 ::: {.callout-tip collapse="false" .exercise}
-## Exercise 8.2: Is the newt more common? (45 min)
+## Exercise 9.2: Is the newt more common? (45 min)
 1. Plot `records` per year for the great crested newt.
 2. Plot `per_1000_records` in the same way.
 3. The two plots point in opposite directions. Explain why.

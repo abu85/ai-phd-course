@@ -1,5 +1,5 @@
 ---
-title: "10. Ethics, data protection and project planning"
+title: "11. Ethics, data protection and project planning"
 subtitle: "Tuesday 9 November 2027 · online · 3.5 hours"
 ---
 
@@ -46,12 +46,12 @@ Write down, while you work:
 ## Exercises
 
 ::: {.callout-tip collapse="false" .exercise}
-## Exercise 10.1: Case cards (45 min)
+## Exercise 11.1: Case cards (45 min)
 Each group takes one case from [module 9]({{< var w1 >}}/modules/09-responsible-ai.html). Name the main risk, who carries it and one thing that would reduce it.
 :::
 
 ::: {.callout-tip collapse="false" .exercise}
-## Exercise 10.2: One-page project plan (65 min)
+## Exercise 11.2: One-page project plan (65 min)
 Write one or two sentences for each point:
 
 1. The question, and who will use the tool

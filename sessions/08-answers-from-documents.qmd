@@ -1,10 +1,10 @@
 ---
-title: "7. Answering from your own documents"
+title: "8. Answering from your own documents"
 subtitle: "Tuesday 19 October 2027 · online · 3.5 hours"
 ---
 
 ::: {.lesson-meta}
-**Prepare:** run the check in the [setup](../setup.qmd) · **Computer work:** `07_ask_documents` in Python or R · **New in this course:** `retrieval.py`, `retrieval.R` and 12 simulated reports
+**Prepare:** run the check in the [setup](../setup.qmd) · **Computer work:** `08_ask_documents` in Python or R · **New in this course:** `retrieval.py`, `retrieval.R` and 12 simulated reports
 :::
 
 Retrieval means that the program first finds relevant passages and then asks the model to answer from them. The answer can carry a source label, so a reader can check it.
@@ -14,12 +14,12 @@ Retrieval means that the program first finds relevant passages and then asks the
 | Minutes | Part |
 |---|---|
 | 0–40 | Lecture: the five steps of retrieval |
-| 40–80 | Exercise 7.1: follow one question |
+| 40–80 | Exercise 8.1: follow one question |
 | 80–95 | Break |
-| 95–130 | Exercise 7.2: find questions that fail |
-| 130–165 | Exercise 7.3: set the cut-off |
-| 165–200 | Exercise 7.4: use your own documents |
-| 200–210 | Summary |
+| 95–130 | Exercise 8.2: find questions that fail |
+| 130–165 | Exercise 8.3: set the cut-off |
+| 165–185 | Exercise 8.4: use your own documents |
+| 185–210 | Exercise 8.5: searching by meaning |
 
 ## The five steps
 
@@ -42,11 +42,11 @@ All five steps are written out in about 100 lines. Nothing is hidden in a librar
 ::: {.panel-tabset group="language"}
 ## Python
 ```{.bash}
-python code/python/07_ask_documents.py --backend mock
+python code/python/08_ask_documents.py --backend mock
 ```
 ## R
 ```{.bash}
-Rscript code/R/07_ask_documents.R --backend mock
+Rscript code/R/08_ask_documents.R --backend mock
 ```
 :::
 
@@ -54,12 +54,14 @@ With `--backend mock` no language model is used. The program quotes the best pas
 
 ## Words are not meanings
 
-Our search matches words. It finds "fungicide sprays" but not "chemical treatments". Many systems use embeddings instead, which place texts with similar meaning close together. They find more paraphrases, but it is harder to see why a passage was chosen. The test in exercise 7.3 works for both.
+Our search matches words. It finds "fungicide sprays" but not "chemical treatments". Another method groups words that appear in the same paragraphs, so the two can match anyway. Modern systems do this with a neural network, which is what "embeddings" usually means.
+
+Exercise 8.5 runs both methods on the same 17 questions, so you measure the trade instead of being told about it.
 
 ## Exercises
 
 ::: {.callout-tip collapse="false" .exercise}
-## Exercise 7.1: Follow one question (40 min)
+## Exercise 8.1: Follow one question (40 min)
 1. Run the default question and read the three scores.
 2. Open `data/docs/AGR-01.md`. Is the quoted passage the right one?
 3. Find the function that does each of the five steps.
@@ -67,7 +69,7 @@ Our search matches words. It finds "fungicide sprays" but not "chemical treatmen
 :::
 
 ::: {.callout-tip collapse="false" .exercise}
-## Exercise 7.2: Find questions that fail (35 min)
+## Exercise 8.2: Find questions that fail (35 min)
 1. Ask "Why did the blight warnings fail on two occasions?" The answer is in PAT-01, paragraph 3.
 2. Why does the program say that the answer is not in the documents?
 3. Reword the question until it works. Which word made the difference?
@@ -75,26 +77,46 @@ Our search matches words. It finds "fungicide sprays" but not "chemical treatmen
 :::
 
 ::: {.callout-tip collapse="false" .exercise}
-## Exercise 7.3: Set the cut-off (35 min)
+## Exercise 8.3: Set the cut-off (35 min)
 A passage with a score below `MIN_SCORE` is treated as not relevant. The value is 0.15.
 
-1. Change it to 0.05 and run `09_evaluate`. Then try 0.30.
+1. Change it to 0.05 and run `10_evaluate`. Then try 0.30.
 2. Look at the retrieval of paraphrased questions and at the answers to unanswerable ones.
 3. Which value would you choose for a tool that advises farmers? Which for a tool that helps you find papers?
 :::
 
 ::: {.callout-tip collapse="false" .exercise}
-## Exercise 7.4: Use your own documents (35 min)
+## Exercise 8.4: Use your own documents (35 min)
 Copy the course folder. Replace the files in `data/docs/` with three to five open-access texts from your field. Keep the format: a title line, then paragraphs with an empty line between them. Name the files like `ABC-01.md`.
 
 Ask five questions. Note which ones the program answers correctly.
 :::
 
-**Hand in:** your two failing questions with the reason, and your chosen cut-off with an argument.
+::: {.callout-tip collapse="false" .exercise}
+## Exercise 8.5: Searching by meaning (25 min)
+
+::: {.panel-tabset group="language"}
+## Python
+```{.bash}
+python code/python/08_compare_search.py
+```
+## R
+```{.bash}
+Rscript code/R/08_compare_search.R
+```
+:::
+
+1. Which method answers more paraphrased questions, and which is better at saying "not in the documents"?
+2. Look at the four questions where the two methods disagree. For the two unanswerable ones, what score does the meaning method give?
+3. Try `--cut-off 0.8`. Now which method would you ship?
+4. You just chose a cut-off by looking at the same 17 questions you report the result on. What is wrong with that, and what would fix it?
+:::
+
+**Hand in:** your two failing questions with the reason, your chosen cut-off with an argument, and your answer to 8.5 step 4.
 
 ::: {.callout-note collapse="true"}
 ## Teacher notes
-**Results for exercise 7.3** with the 17 supplied questions. "Found" means the right paragraph was among the three passages. "Rejected" means that no passage passed the cut-off.
+**Results for exercise 8.3** with the 17 supplied questions. "Found" means the right paragraph was among the three passages. "Rejected" means that no passage passed the cut-off.
 
 | Cut-off | Direct questions found | Paraphrases found | Unanswerable rejected |
 |---|---|---|---|
@@ -106,5 +128,17 @@ Ask five questions. Note which ones the program answers correctly.
 - There is no value that is good at everything. That is the point of the exercise.
 - Q17 always finds a passage, because the report says that soil carbon could not be assessed. A language model can answer this well; a cut-off cannot.
 - The direct questions share words with the reports, so 10 of 10 is an easy result. Say this openly.
-- In exercise 7.2, adding "forecast", "missed" or "outbreaks" makes the question work.
+- In exercise 8.2, adding "forecast", "missed" or "outbreaks" makes the question work.
+
+**Results for exercise 8.5** with the supplied questions, 16 components:
+
+| Cut-off | Method | Direct | Paraphrase | Unanswerable |
+|---|---|---|---|---|
+| 0.15 | by words | 10 of 10 | 0 of 4 | 2 of 3 |
+| 0.15 | by meaning | 10 of 10 | 4 of 4 | 0 of 3 |
+| 0.80 | by meaning | 10 of 10 | 4 of 4 | 2 of 3 |
+
+- At the same cut-off, the meaning method finds every paraphrase and rejects nothing. It gives an off-topic question about dairy cows a score of 0.75, higher than the word method gives most correct hits. Scores from the two methods are not comparable.
+- At 0.8 the meaning method is better in every column. Step 4 is the point of the exercise: that cut-off was chosen on the questions being reported, which is the leak from session 2 again. The fix is a second set of questions written afterwards.
+- `08_compare_search` needs NumPy in Python. R uses `svd` from base R.
 :::

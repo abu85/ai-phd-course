@@ -1,6 +1,6 @@
 ---
-title: "6. Models for biological sequences"
-subtitle: "Tuesday 12 October 2027 · online · 3.5 hours"
+title: "6. Models for protein sequences"
+subtitle: "Tuesday 5 October 2027 · online · 3.5 hours"
 ---
 
 ::: {.lesson-meta}

@@ -1,6 +1,6 @@
 ---
 title: "4. How language models work"
-subtitle: "Tuesday 28 September 2027 · online · 3.5 hours"
+subtitle: "Tuesday 21 September 2027 · online · 3.5 hours"
 ---
 
 ::: {.lesson-meta}

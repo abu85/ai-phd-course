@@ -5,17 +5,21 @@ subtitle: "Proposed dates, autumn 2027"
 
 | Date | Meeting | Hand-in |
 |---|---|---|
-| 7 Sep | [1. What AI is, and where it helps](sessions/01-what-ai-is.qmd) | Rewritten claim from a paper |
-| 14 Sep | [2. Data, models and fair testing](sessions/02-data-and-fair-testing.qmd) | Split plan for your own data |
-| 21 Sep | [3. Neural networks and image models](sessions/03-neural-networks-and-images.qmd) | Background test |
-| 28 Sep | [4. How language models work](sessions/04-how-llms-work.qmd) | Error log |
-| 5 Oct | [5. Prompting and checking the output](sessions/05-prompting-and-checking.qmd) | Two prompts with scores |
-| 12 Oct | [6. Models for biological sequences](sessions/06-sequence-models.qmd) | Comparison with a baseline |
-| 19 Oct | [7. Answering from your own documents](sessions/07-answers-from-documents.qmd) | Two failing questions |
-| 26 Oct | [8. What an agent is](sessions/08-what-an-agent-is.qmd) | Two plots and a model answer |
-| 2 Nov | [9. Building and testing a small agent](sessions/09-build-and-test-an-agent.qmd) | A tool and ten test questions |
-| 9 Nov | [10. Ethics and project planning](sessions/10-ethics-and-planning.qmd) | Project plan |
-| 16–17 Nov | [Workshop in Uppsala](sessions/11-workshop.qmd) | App and user guide |
-| 30 Nov | [Project presentations](sessions/12-presentations.qmd) | Demonstration and report |
+| 31 Aug | [1. What AI is, and where it helps](sessions/01-what-ai-is.qmd) | Rewritten claim from a paper |
+| 7 Sep | [2. Data, models and fair testing](sessions/02-data-and-fair-testing.qmd) | Split plan for your own data |
+| 14 Sep | [3. Neural networks and image models](sessions/03-neural-networks-and-images.qmd) | Background test |
+| 21 Sep | [4. How language models work](sessions/04-how-llms-work.qmd) | Error log |
+| 28 Sep | [5. Prompting and checking the output](sessions/05-prompting-and-checking.qmd) | Two prompts with scores |
+| 5 Oct | [6. Models for protein sequences](sessions/06-sequence-models.qmd) | Comparison with a baseline |
+| 12 Oct | [7. AI in genetics](sessions/07-ai-in-genetics.qmd) | Variant scores and what they miss |
+| 19 Oct | [8. Answering from your own documents](sessions/08-answers-from-documents.qmd) | Two failing questions |
+| 26 Oct | [9. What an agent is](sessions/09-what-an-agent-is.qmd) | Two plots and a model answer |
+| 2 Nov | [10. Building and testing a small agent](sessions/10-build-and-test-an-agent.qmd) | A tool and ten test questions |
+| 9 Nov | [11. Ethics and project planning](sessions/11-ethics-and-planning.qmd) | Project plan |
+| 16 Nov | [12. AI in genetics research, and where it is heading](sessions/12-where-this-is-heading.qmd) | Checklist for one conjecture |
+| 23–24 Nov | [Workshop in Uppsala](sessions/13-workshop.qmd) | App and user guide |
+| 7 Dec | [Project presentations](sessions/14-presentations.qmd) | Demonstration and report |
 
 Online sessions are on Tuesdays and last 3.5 hours with a break. Hand-ins are due before the next session.
+
+Sessions 1 to 3 cover the ground that students without a machine learning background need. Students who have taken a machine learning course can join from session 4 and submit the hand-in for session 2 only.

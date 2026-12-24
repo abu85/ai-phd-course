@@ -1,6 +1,6 @@
 ---
 title: "2. Data, models and fair testing"
-subtitle: "Tuesday 14 September 2027 · online · 3.5 hours"
+subtitle: "Tuesday 7 September 2027 · online · 3.5 hours"
 ---
 
 ::: {.lesson-meta}

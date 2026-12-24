@@ -11,7 +11,7 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "code" / "python"))
-from phd_tools import Agent, MockBackend, retrieval, species  # noqa: E402
+from phd_tools import Agent, MockBackend, genetics, meaning, retrieval, species  # noqa: E402
 
 QUESTIONS = list(csv.DictReader(open(ROOT / "data" / "docs" / "questions.csv", encoding="utf-8")))
 needs_r = pytest.mark.skipif(shutil.which("Rscript") is None, reason="R is not installed")
@@ -62,9 +62,66 @@ def test_species_live_mode_reads_gbif_answers(monkeypatch):
     assert result["years"][0]["per_1000_records"] == 5.0
 
 
-@pytest.mark.parametrize("script", ["07_ask_documents", "08_species_agent", "09_evaluate"])
+@pytest.mark.parametrize("script", ["08_ask_documents", "09_species_agent", "10_evaluate"])
 def test_python_scripts_run(script):
     subprocess.run([sys.executable, f"code/python/{script}.py", "--backend", "mock"], cwd=ROOT, check=True, capture_output=True)
+
+
+@pytest.mark.parametrize("script", ["07_variant_scores", "08_compare_search"])
+def test_python_genetics_scripts_run(script):
+    subprocess.run([sys.executable, f"code/python/{script}.py"], cwd=ROOT, check=True, capture_output=True)
+
+
+def test_auc_is_rank_based():
+    assert genetics.auc([1.0, 2.0, 3.0, 4.0], [True, True, False, False]) == 1.0
+    assert genetics.auc([1.0, 2.0, 3.0, 4.0], [False, False, True, True]) == 0.0
+    assert genetics.auc([1.0, 1.0, 1.0, 1.0], [True, False, True, False]) == 0.5
+
+
+def test_conservation_beats_the_small_dna_model():
+    """The numbers quoted in the teacher notes of session 7."""
+    sequences, variants = genetics.read_fasta(), genetics.read_variants()
+    focal = sequences["species_00"]
+    model = genetics.DNALanguageModel(order=4).train(
+        [s for name, s in sequences.items() if name != "species_00"])
+    labels = [v["effect"] == "deleterious" for v in variants]
+    model_auc = genetics.auc([model.score_variant(focal, int(v["position"]), v["alternative_base"])
+                              for v in variants], labels)
+    baseline_auc = genetics.auc([-genetics.conservation(sequences, "species_00", int(v["position"]))
+                                 for v in variants], labels)
+    assert round(model_auc, 3) == 0.648
+    assert round(baseline_auc, 3) == 0.785
+
+
+def test_training_on_the_scored_sequence_destroys_the_ranking():
+    """Exercise 7.3: memorising the focal sequence makes the scores useless."""
+    sequences, variants = genetics.read_fasta(), genetics.read_variants()
+    focal = sequences["species_00"]
+    five = [s for name, s in sequences.items() if name != "species_00"][:5]
+    labels = [v["effect"] == "deleterious" for v in variants]
+    scores = {}
+    for name, training in (("honest", five), ("leaky", five + [focal])):
+        model = genetics.DNALanguageModel(order=8).train(training)
+        scores[name] = genetics.auc([model.score_variant(focal, int(v["position"]), v["alternative_base"])
+                                     for v in variants], labels)
+    assert scores["honest"] - scores["leaky"] > 0.05
+
+
+def test_meaning_search_finds_the_paraphrases_words_miss():
+    index = meaning.MeaningIndex()
+    for q in QUESTIONS:
+        if q["type"] == "paraphrase":
+            found = [p.source for p, s in index.search(q["question"], 3) if s >= meaning.MIN_SCORE]
+            assert q["expected_source"] in found, q["id"]
+            assert q["expected_source"] not in [
+                p.source for p, s in retrieval.INDEX.search(q["question"], 3) if s >= retrieval.MIN_SCORE]
+
+
+def test_meaning_search_cannot_reject_an_unanswerable_question():
+    """The trade-off taught in exercise 8.5: it scores an off-topic question high."""
+    index = meaning.MeaningIndex()
+    best = index.search("What was the milk yield of the dairy cows?", 1)[0][1]
+    assert best > 0.5
 
 
 def test_app(monkeypatch, tmp_path):
@@ -72,7 +129,7 @@ def test_app(monkeypatch, tmp_path):
 
     import phd_tools
     monkeypatch.setattr(phd_tools, "OUTPUT_DIR", tmp_path)
-    app = AppTest.from_file(str(ROOT / "code" / "python" / "11_app.py"), default_timeout=30).run()
+    app = AppTest.from_file(str(ROOT / "code" / "python" / "13_app.py"), default_timeout=30).run()
     app.text_input[0].input("How many fungicide sprays did fields that followed the forecast receive?")
     app.button[0].click().run()
     assert not app.exception
@@ -94,14 +151,51 @@ def test_r_gives_the_same_scores():
 
 
 @needs_r
-@pytest.mark.parametrize("script", ["07_ask_documents", "08_species_agent", "09_evaluate"])
+@pytest.mark.parametrize("script", ["08_ask_documents", "09_species_agent", "10_evaluate"])
 def test_r_scripts_run(script):
     subprocess.run(["Rscript", f"code/R/{script}.R", "--backend", "mock"], cwd=ROOT, check=True, capture_output=True)
 
 
 @needs_r
+@pytest.mark.parametrize("script", ["07_variant_scores", "08_compare_search"])
+def test_r_genetics_scripts_run(script):
+    subprocess.run(["Rscript", f"code/R/{script}.R"], cwd=ROOT, check=True, capture_output=True)
+
+
+@needs_r
+def test_r_gives_the_same_variant_scores():
+    code = """source("code/R/agent_core.R"); source("code/R/genetics.R")
+    sequences <- read_fasta(); variants <- read_variants(); focal <- sequences[["species_00"]]
+    model <- dna_language_model(unlist(sequences[names(sequences) != "species_00"]), 4)
+    cat(toJSON(vapply(seq_len(nrow(variants)), function(i)
+      score_variant(model, focal, variants$position[i], variants$alternative_base[i]), 0), digits = 8))"""
+    out = subprocess.run(["Rscript", "-e", code], cwd=ROOT, check=True, capture_output=True, text=True).stdout
+    sequences, variants = genetics.read_fasta(), genetics.read_variants()
+    model = genetics.DNALanguageModel(order=4).train(
+        [s for name, s in sequences.items() if name != "species_00"])
+    mine = [model.score_variant(sequences["species_00"], int(v["position"]), v["alternative_base"])
+            for v in variants]
+    assert mine == pytest.approx(json.loads(out), abs=1e-8)
+
+
+@needs_r
+def test_r_meaning_search_agrees_with_python():
+    code = """source("code/R/agent_core.R"); source("code/R/retrieval.R"); source("code/R/meaning.R")
+    m <- build_meaning_index(INDEX, 16)
+    q <- read.csv("data/docs/questions.csv")$question
+    cat(toJSON(lapply(q, function(x) { h <- search_meaning(m, x); list(source = h$source,
+        score = round(h$score, 6)) }), digits = 6))"""
+    out = subprocess.run(["Rscript", "-e", code], cwd=ROOT, check=True, capture_output=True, text=True).stdout
+    index = meaning.MeaningIndex(16)
+    for q, r in zip(QUESTIONS, json.loads(out), strict=True):
+        hits = index.search(q["question"], 3)
+        assert [p.source for p, _ in hits] == r["source"], q["id"]
+        assert [s for _, s in hits] == pytest.approx(r["score"], abs=2e-6)
+
+
+@needs_r
 def test_r_app():
-    code = """source("code/R/11_app.R"); LOG <- tempfile()
+    code = """source("code/R/13_app.R"); LOG <- tempfile()
     testServer(server, { session$setInputs(question = "How many fungicide sprays did fields that followed the forecast receive?", go = 1)
       stopifnot(grepl("5.4", output$result$html), grepl("PAT-01:2", output$result$html))
       session$setInputs(no = 1); stopifnot(grepl("wrong", paste(readLines(LOG), collapse = ""))) })"""

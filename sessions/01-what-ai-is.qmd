@@ -1,6 +1,6 @@
 ---
 title: "1. What AI is, and where it helps in natural science"
-subtitle: "Tuesday 7 September 2027 · online · 3.5 hours"
+subtitle: "Tuesday 31 August 2027 · online · 3.5 hours"
 ---
 
 ::: {.lesson-meta}
@@ -28,7 +28,7 @@ A model learns a pattern from examples and repeats it on new cases. Most questio
 | Pretrained model | Very large general data, then a little of yours | Leaf disease from photos | Uses the wrong clue, such as the background |
 | Language model | Very large amounts of text | Pulling trait values out of papers | Writes a fluent answer that is wrong |
 
-An agent is a language model that can also use tools, such as a database search. We reach agents in [session 8](08-what-an-agent-is.qmd).
+An agent is a language model that can also use tools, such as a database search. We reach agents in [session 9](09-what-an-agent-is.qmd).
 
 ## When not to use AI
 

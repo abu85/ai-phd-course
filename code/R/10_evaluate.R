@@ -1,6 +1,6 @@
-# Session 9: test the document agent on questions with known answers.
-#   Rscript code/R/09_evaluate.R --backend mock
-#   Rscript code/R/09_evaluate.R --backend ollama --repeats 3
+# Session 10: test the document agent on questions with known answers.
+#   Rscript code/R/10_evaluate.R --backend mock
+#   Rscript code/R/10_evaluate.R --backend ollama --repeats 3
 # retrieved: the right paragraph was among the passages the agent received
 # correct:   the answer contains the expected value, or says the documents do not answer
 # cited:     every source label in the answer was really retrieved

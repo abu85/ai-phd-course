@@ -4,13 +4,14 @@ subtitle: "Session material for a PhD course at SLU"
 toc: false
 ---
 
-This site holds the material for twelve course meetings: ten online sessions, a workshop in Uppsala and the project presentations. Each page has a plan with times, short notes, exercises, a hand-in and teacher notes.
+This site holds the material for fourteen course meetings: twelve online sessions, a workshop in Uppsala and the project presentations. Each page has a plan with times, short notes, exercises, a hand-in and teacher notes.
 
 The dates are proposals for autumn 2027. The syllabus, with credits, learning outcomes and entry requirements, is written separately by the course leader.
 
 - [Schedule](schedule.qmd): all dates on one page
 - [Setup](setup.qmd): what to install before session 2
 - [Teachers](teachers.qmd): preparation and how to change the material
+- [Reading list](reading.qmd): the sources behind the sessions
 
 ## Built on two workshops
 
@@ -18,7 +19,7 @@ The course reuses material from two existing workshops and links to it, so nothi
 
 | Workshop | Used in |
 |---|---|
-| [AI for Agriculturists & Biologists]({{< var w1repo >}}) | Sessions 1 to 6 and 10 |
-| [Agentic AI for Agriculture & Biology]({{< var w2repo >}}) | Sessions 4, 5, 8 and 9 |
+| [AI for Agriculturists & Biologists]({{< var w1repo >}}) | Sessions 1 to 6, 11 and 12 |
+| [Agentic AI for Agriculture & Biology]({{< var w2repo >}}) | Sessions 4, 5, 9 and 10 |
 
-New in this course are the document search, the species-record agent, the test script and the example app.
+New in this course are the DNA language model in [session 7](sessions/07-ai-in-genetics.qmd), the document search, the species-record agent, the test script, the example app, and [session 12](sessions/12-where-this-is-heading.qmd) on where the field is going.

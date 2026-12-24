@@ -1,6 +1,6 @@
 ---
 title: "3. Neural networks and image models"
-subtitle: "Tuesday 21 September 2027 · online · 3.5 hours"
+subtitle: "Tuesday 14 September 2027 · online · 3.5 hours"
 ---
 
 ::: {.lesson-meta}

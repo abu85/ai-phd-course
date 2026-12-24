@@ -1,9 +1,9 @@
 """
-Session 8: an agent that looks up species records and explains recording effort.
+Session 9: an agent that looks up species records and explains recording effort.
 
-    python code/python/08_species_agent.py --backend mock
-    python code/python/08_species_agent.py --backend ollama -q "Has Bombus terrestris become more common?"
-    SPECIES_SOURCE=gbif python code/python/08_species_agent.py --backend mock     (live GBIF counts)
+    python code/python/09_species_agent.py --backend mock
+    python code/python/09_species_agent.py --backend ollama -q "Has Bombus terrestris become more common?"
+    SPECIES_SOURCE=gbif python code/python/09_species_agent.py --backend mock     (live GBIF counts)
 """
 
 import sys

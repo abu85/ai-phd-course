@@ -1,7 +1,7 @@
 # Workshop: the document agent as a small web app.
-#   Rscript code/R/11_app.R
+#   Rscript code/R/13_app.R
 # Without a language model the app quotes the best passage. To use a local model:
-#   APP_BACKEND=ollama Rscript code/R/11_app.R
+#   APP_BACKEND=ollama Rscript code/R/13_app.R
 library(shiny)
 source("code/R/agent_core.R")
 source("code/R/retrieval.R")

@@ -26,12 +26,14 @@ schedule.qmd           dates and hand-ins
 _variables.yml         links to the two workshops
 data/docs/             12 simulated reports and 17 test questions
 data/species/          simulated species records
+data/genetics/         simulated gene family and variants for session 7
 code/python/, code/R/  the same exercises in both languages
 tests/                 checks for both languages
 ```
 
 - **Other reports:** replace the files in `data/docs/` and rewrite `questions.csv`. Keep the title line and the empty lines between paragraphs.
 - **Other species data:** edit and run `tools/simulate_species.py`. It needs NumPy.
+- **Other genetics data:** edit and run `tools/simulate_genetics.py`. Changing `HIDDEN_SHARE` or `ESCAPE_RATE` moves the results in session 7, so rerun the script and update the teacher notes there.
 - **After every change:** run `pytest tests`. One test checks that Python and R give the same scores.
 - **See the site:** install [Quarto](https://quarto.org) and run `quarto preview`.
 
@@ -41,4 +43,5 @@ tests/                 checks for both languages
 
 - The live GBIF mode in session 8 needs internet and has only been tested with stored answers.
 - The exercises have not been run with a real language model yet.
+- Session 12 rests on preprints and company statements from December 2026, not on peer-reviewed work.
 - Try every timing on colleagues. The times are estimates.

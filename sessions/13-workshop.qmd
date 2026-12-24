@@ -1,10 +1,10 @@
 ---
 title: "Workshop: from notebook to small app"
-subtitle: "Tuesday 16 and Wednesday 17 November 2027 · Uppsala · two days"
+subtitle: "Tuesday 23 and Wednesday 24 November 2027 · Uppsala · two days"
 ---
 
 ::: {.lesson-meta}
-**Prepare:** approved project plan, data and test cases · **Computer work:** `11_app` in Python (Streamlit) or R (Shiny) · **New in this course:** the example app
+**Prepare:** approved project plan, data and test cases · **Computer work:** `13_app` in Python (Streamlit) or R (Shiny) · **New in this course:** the example app
 :::
 
 Your tool is deployed when someone outside your group can use it without your help. In two days each group turns its project into a small web app and tests it on another group.
@@ -35,15 +35,15 @@ Your tool is deployed when someone outside your group can use it without your he
 ::: {.panel-tabset group="language"}
 ## Python
 ```{.bash}
-streamlit run code/python/11_app.py
+streamlit run code/python/13_app.py
 ```
 ## R
 ```{.bash}
-Rscript code/R/11_app.R
+Rscript code/R/13_app.R
 ```
 :::
 
-The app answers questions about the 12 simulated reports from [session 7](07-answers-from-documents.qmd). It has five features that your app should have too:
+The app answers questions about the 12 simulated reports from [session 8](08-answers-from-documents.qmd). It has five features that your app should have too:
 
 1. It says what the data are and what the limits are.
 2. It shows the passages behind every answer.
@@ -66,7 +66,7 @@ The example app has no login. Do not open it to a network without help from IT. 
 ## Exercises
 
 ::: {.callout-tip collapse="false" .exercise}
-## Exercise 11.1: Read the example app (60 min)
+## Exercise 13.1: Read the example app (60 min)
 1. Run the app. Ask one question it can answer and one it cannot.
 2. Find the lines that produce each of the five features.
 3. Press "No, wrong" and find the saved row in `outputs/`.
@@ -74,7 +74,7 @@ The example app has no login. Do not open it to a network without help from IT. 
 :::
 
 ::: {.callout-tip collapse="false" .exercise}
-## Exercise 11.2: Test on another group (60 min)
+## Exercise 13.2: Test on another group (60 min)
 Give your laptop and your user guide to another group. Stay silent for 20 minutes and take notes.
 
 - Where did they stop or hesitate?

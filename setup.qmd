@@ -29,24 +29,39 @@ install.packages(c("httr2", "jsonlite", "shiny"))
 ```
 :::
 
+Sessions 7 and 8 use NumPy in Python (it is in `requirements.txt`) and only base R in R.
+
 ## 3. Check
 
 ::: {.panel-tabset group="language"}
 ## Python
 ```{.bash}
-python code/python/07_ask_documents.py --backend mock
+python code/python/08_ask_documents.py --backend mock
 ```
 ## R
 ```{.bash}
-Rscript code/R/07_ask_documents.R --backend mock
+Rscript code/R/08_ask_documents.R --backend mock
 ```
 :::
 
 You should see an answer about oilseed radish that ends with `[AGR-01:2]`.
 
+::: {.panel-tabset group="language"}
+## Python
+```{.bash}
+python code/python/07_variant_scores.py
+```
+## R
+```{.bash}
+Rscript code/R/07_variant_scores.R
+```
+:::
+
+This one prints two AUC values, 0.648 and 0.785.
+
 ## 4. The two workshops
 
-Sessions 2 to 6 use labs from [AI for Agriculturists & Biologists]({{< var w1repo >}}). Sessions 5, 8 and 9 also use [Agentic AI for Agriculture & Biology]({{< var w2repo >}}). Follow the setup page of each.
+Sessions 2 to 6 and 12 use labs and pages from [AI for Agriculturists & Biologists]({{< var w1repo >}}). Sessions 5, 8 and 9 also use [Agentic AI for Agriculture & Biology]({{< var w2repo >}}). Follow the setup page of each.
 
 ## 5. A language model for the agent sessions
 
@@ -59,7 +74,7 @@ If it is approved, install [Ollama](https://ollama.com/download) and download a 
 
 ```{.bash}
 ollama pull qwen3:8b
-python code/python/07_ask_documents.py --backend ollama
+python code/python/08_ask_documents.py --backend ollama
 ```
 
 A smaller model may suit laptops with little memory. Choose it with `--model`, and set `AGENT_MODEL` for the app.

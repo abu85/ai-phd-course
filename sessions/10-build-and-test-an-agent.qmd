@@ -1,10 +1,10 @@
 ---
-title: "9. Building and testing a small agent"
+title: "10. Building and testing a small agent"
 subtitle: "Tuesday 2 November 2027 · online · 3.5 hours"
 ---
 
 ::: {.lesson-meta}
-**Prepare:** finish exercise 8.1 · **Computer work:** `09_evaluate` and your own tool · **Builds on:** [lesson 3]({{< var w2 >}}/lessons/03-tools-and-the-loop.qmd) and [lesson 9]({{< var w2 >}}/lessons/09-safety-and-evaluation.qmd) of the agent workshop
+**Prepare:** finish exercise 9.1 · **Computer work:** `10_evaluate` and your own tool · **Builds on:** [lesson 3]({{< var w2 >}}/lessons/03-tools-and-the-loop.qmd) and [lesson 9]({{< var w2 >}}/lessons/09-safety-and-evaluation.qmd) of the agent workshop
 :::
 
 An agent is ready to use when it has passed a test that you wrote before you built it. Today you add one tool and write ten test questions.
@@ -32,7 +32,7 @@ Test the tool without a model first. If the function is wrong, the agent will be
 
 ## What to measure
 
-`09_evaluate` asks 17 questions with known answers and checks three things:
+`10_evaluate` asks 17 questions with known answers and checks three things:
 
 | Check | Question it answers |
 |---|---|
@@ -45,11 +45,11 @@ Looking at them separately shows where to repair. If the passage was not retriev
 ::: {.panel-tabset group="language"}
 ## Python
 ```{.bash}
-python code/python/09_evaluate.py --backend mock
+python code/python/10_evaluate.py --backend mock
 ```
 ## R
 ```{.bash}
-Rscript code/R/09_evaluate.R --backend mock
+Rscript code/R/10_evaluate.R --backend mock
 ```
 :::
 
@@ -58,7 +58,7 @@ With a real model, add `--repeats 3`, because the answers vary between runs.
 ## Exercises
 
 ::: {.callout-tip collapse="false" .exercise}
-## Exercise 9.1: Add a tool (65 min)
+## Exercise 10.1: Add a tool (65 min)
 Choose one:
 
 - **Documents:** `list_documents()` returns the label and title of every report.
@@ -69,7 +69,7 @@ Call it directly with a normal, an unusual and a wrong input. Then add it to the
 :::
 
 ::: {.callout-tip collapse="false" .exercise}
-## Exercise 9.2: Ten test questions (55 min)
+## Exercise 10.2: Ten test questions (55 min)
 Copy `data/docs/questions.csv` and write ten questions of your own:
 
 - five that use the same words as the text

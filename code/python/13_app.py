@@ -1,10 +1,10 @@
 """
 Workshop: the document agent as a small web app.
 
-    streamlit run code/python/11_app.py
+    streamlit run code/python/13_app.py
 
 Without a language model the app quotes the best passage. To use a local model:
-    APP_BACKEND=ollama streamlit run code/python/11_app.py
+    APP_BACKEND=ollama streamlit run code/python/13_app.py
 """
 
 import csv

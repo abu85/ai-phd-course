@@ -1,6 +1,6 @@
-# Session 7: ask questions about a folder of documents, with sources.
-#   Rscript code/R/07_ask_documents.R --backend mock
-#   Rscript code/R/07_ask_documents.R --backend ollama --question "Why did the blight forecast miss outbreaks?"
+# Session 8: ask questions about a folder of documents, with sources.
+#   Rscript code/R/08_ask_documents.R --backend mock
+#   Rscript code/R/08_ask_documents.R --backend ollama --question "Why did the blight forecast miss outbreaks?"
 # With --backend mock no language model is used: the script quotes the best passage.
 source("code/R/agent_core.R")
 source("code/R/retrieval.R")

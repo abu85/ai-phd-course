@@ -1,0 +1,43 @@
+---
+title: "Reading list"
+subtitle: "Checked in December 2026"
+---
+
+## Fair testing and baselines
+
+- Kusmec, Negus and Yu (2025). [Critical evaluation of feed-forward neural networks for genomic prediction](https://pmc.ncbi.nlm.nih.gov/articles/PMC12958802/). *G3*. Deep learning does not beat genomic BLUP.
+- Montesinos-López and others (2025). [Comparing deep learning and GBLUP across 14 plant datasets](https://research.slu.se/en/publications/artificial-intelligence-meets-genomic-selection-comparing-deep-le/). *Frontiers in Genetics*. With Rodomiro Ortiz at SLU.
+- Noyan (2022). [Uncovering bias in the PlantVillage dataset](https://arxiv.org/abs/2206.04374). Background pixels alone reach 49% accuracy.
+
+## Genomic and protein models
+
+- Avsec and others (2026). [AlphaGenome](https://doi.org/10.1038/s41586-025-10014-0). *Nature*. One million bases of context, human and mouse.
+- Brixi and others (2026). [Evo 2](https://doi.org/10.1038/s41586-026-10176-5). *Nature*. Trained on 9.3 trillion bases.
+- Zhai and others (2025). [PlantCaduceus](https://par.nsf.gov/biblio/10618170). *PNAS*. A plant DNA model trained on 16 genomes.
+- [PlantCAD2](https://www.biorxiv.org/content/10.1101/2025.08.27.672609) (2025 preprint). 65 genomes, and an honest list of what it cannot do.
+- [Evaluating Evo 2 for plant variant effect prediction](https://www.biorxiv.org/content/10.64898/2026.03.24.714098v1) (2026 preprint). A small, careful test on *Arabidopsis*.
+- Lin and others (2023). [ESM-2 and ESMFold](https://www.science.org/doi/10.1126/science.ade2574). *Science*. The protein model used in session 6.
+
+## Agents and AI-assisted discovery
+
+- Anthropic (2026). [Claude Conjectures](https://www.anthropic.com/conjectures) and the [catalogue](https://conjectures.claude.com/genome-gazing).
+- Anthropic (2026). [Scaling agentic discovery reveals anomalous biological phenomena](https://assets.claude.com/2f8597c2309bb90e3d0ff585508583bc4a045f3b.pdf). The funnel numbers and the limitations.
+- Yoon and others (2026). [Autonomous AI agents discover reverse transcriptases with tandem repeat arrays](https://www.biorxiv.org/content/10.64898/2026.10.05.755809v1). The preprint behind case 2 in session 12.
+- MIT Technology Review (2026). [When can we say AI made a scientific discovery?](https://www.technologyreview.com/2026/09/28/1145230/when-can-we-say-ai-made-a-scientific-discovery/)
+
+## Rules and practice at SLU
+
+- SLU. [AI support for PhD students](https://internt.slu.se/en/support-services/education/Pedagogy/ai-in-higher-education/ai-support-for-phd-students/).
+- SLU. [AI tools and what may be entered](https://internt.slu.se/en/support-services/administrative-support/ai/ai-verktyg/).
+- SLU. [Guidance on using AI services at work](https://internt.slu.se/en/support-services/administrative-support/legal-affairs-data-protection-info-management/legal-affairs/using-ai-services/).
+- SLU Educational Development Unit. [AI literacy for doctoral students](https://internt.slu.se/en/calendar-originals/2027/4/ai-literacy-for-doctoral-students-2-day-workshop-online), a two-day workshop worth 1 credit.
+
+## Data
+
+- [GBIF citation guidelines](https://www.gbif.org/citation-guidelines). Searches through the interface give no DOI; downloads do.
+- [PlantVillage via TensorFlow Datasets](https://www.tensorflow.org/datasets/catalog/plant_village). 54,303 leaf images, licence not stated on the page.
+
+## The two workshops this course builds on
+
+- [AI for Agriculturists & Biologists]({{< var w1repo >}})
+- [Agentic AI for Agriculture & Biology]({{< var w2repo >}})

@@ -1,8 +1,8 @@
 """
-Session 9: test the document agent on questions with known answers.
+Session 10: test the document agent on questions with known answers.
 
-    python code/python/09_evaluate.py --backend mock
-    python code/python/09_evaluate.py --backend ollama --repeats 3
+    python code/python/10_evaluate.py --backend mock
+    python code/python/10_evaluate.py --backend ollama --repeats 3
 
 Three things are checked for every question:
     retrieved  the right paragraph was among the passages the agent received

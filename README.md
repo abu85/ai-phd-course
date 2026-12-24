@@ -5,8 +5,10 @@ Session material for a PhD course at SLU, for students in agriculture, ecology, 
 | Meetings | Topic |
 |---|---|
 | 1–3 | AI basics, fair testing, image models |
-| 4–7 | Language models, prompting, sequence models, answers from documents |
-| 8–10 | Agents, testing, ethics and project planning |
+| 4–6 | Language models, prompting, protein models |
+| 7 | AI in genetics: build a DNA language model and compare it with conservation |
+| 8–11 | Answers from documents, agents, testing, ethics and project planning |
+| 12 | AI in genetics research, and where it is heading |
 | Workshop and presentations | A small app, tested by other people |
 
 The dates in the material are proposals for autumn 2027. The formal syllabus is kept separately.
@@ -15,13 +17,15 @@ The dates in the material are proposals for autumn 2027. The formal syllabus is 
 
 ```bash
 pip install -r requirements.txt
-python code/python/07_ask_documents.py --backend mock
-streamlit run code/python/11_app.py
+python code/python/08_ask_documents.py --backend mock
+python code/python/07_variant_scores.py
+streamlit run code/python/13_app.py
 ```
 
 ```bash
-Rscript code/R/07_ask_documents.R --backend mock
-Rscript code/R/11_app.R
+Rscript code/R/08_ask_documents.R --backend mock
+Rscript code/R/07_variant_scores.R
+Rscript code/R/13_app.R
 ```
 
 See [setup.qmd](setup.qmd) for installation and [teachers.qmd](teachers.qmd) for how to change the material.

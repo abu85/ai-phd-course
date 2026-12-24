@@ -1,6 +1,6 @@
 ---
 title: "5. Prompting and checking the output"
-subtitle: "Tuesday 5 October 2027 · online · 3.5 hours"
+subtitle: "Tuesday 28 September 2027 · online · 3.5 hours"
 ---
 
 ::: {.lesson-meta}

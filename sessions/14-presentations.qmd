@@ -1,6 +1,6 @@
 ---
 title: "Project presentations"
-subtitle: "Tuesday 30 November 2027 · online · 3.5 hours"
+subtitle: "Tuesday 7 December 2027 · online · 3.5 hours"
 ---
 
 ::: {.lesson-meta}

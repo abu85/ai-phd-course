@@ -1,7 +1,7 @@
-# Session 8: an agent that looks up species records and explains recording effort.
-#   Rscript code/R/08_species_agent.R --backend mock
-#   Rscript code/R/08_species_agent.R --backend ollama --question "Has Bombus terrestris become more common?"
-#   SPECIES_SOURCE=gbif Rscript code/R/08_species_agent.R --backend mock     (live GBIF counts)
+# Session 9: an agent that looks up species records and explains recording effort.
+#   Rscript code/R/09_species_agent.R --backend mock
+#   Rscript code/R/09_species_agent.R --backend ollama --question "Has Bombus terrestris become more common?"
+#   SPECIES_SOURCE=gbif Rscript code/R/09_species_agent.R --backend mock     (live GBIF counts)
 source("code/R/agent_core.R")
 source("code/R/species.R")
 
