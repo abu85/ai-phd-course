@@ -1,0 +1,914 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "AI, LLMs and Agents for Natural Scientists",
+    "section": "",
+    "text": "This site holds the material for fourteen course meetings: twelve online sessions, a two-day workshop and the project presentations. Each page has a plan with times, short notes, exercises, a hand-in and teacher notes.\nThe dates are proposals for autumn 2027. The course is not tied to any one university. Credits, learning outcomes and entry requirements depend on whoever awards them, and the rules on AI tools and data depend on where the students work, so the organiser fills those in; see Running this course.",
+    "crumbs": [
+      "Home",
+      "Start here",
+      "AI, LLMs and Agents for Natural Scientists"
+    ]
+  },
+  {
+    "objectID": "index.html#built-on-two-workshops",
+    "href": "index.html#built-on-two-workshops",
+    "title": "AI, LLMs and Agents for Natural Scientists",
+    "section": "Built on two workshops",
+    "text": "Built on two workshops\nThe course reuses material from two existing workshops and links to it, so nothing is copied twice.\n\n\n\nWorkshop\nUsed in\n\n\n\n\nAI for Agriculturists & Biologists\nSessions 1 to 6, 11 and 12\n\n\nAgentic AI for Agriculture & Biology\nSessions 4, 5, 9 and 10\n\n\n\nNew in this course are the DNA language model in session 7, the document search, the species-record agent, the test script, the example app, and session 12 on where the field is going.",
+    "crumbs": [
+      "Home",
+      "Start here",
+      "AI, LLMs and Agents for Natural Scientists"
+    ]
+  },
+  {
+    "objectID": "sessions/01-what-ai-is.html",
+    "href": "sessions/01-what-ai-is.html",
+    "title": "1. What AI is, and where it helps in natural science",
+    "section": "",
+    "text": "Prepare: bring one paper from your field that uses AI · Computer work: none · Builds on: AI workshop, module 1\nA model learns a pattern from examples and repeats it on new cases. Most questions in this course follow from that: which examples, which pattern, and how new are the cases?",
+    "crumbs": [
+      "Home",
+      "Models and data",
+      "1. What AI is, and where it helps in natural science"
+    ]
+  },
+  {
+    "objectID": "sessions/01-what-ai-is.html#session-plan",
+    "href": "sessions/01-what-ai-is.html#session-plan",
+    "title": "1. What AI is, and where it helps in natural science",
+    "section": "Session plan",
+    "text": "Session plan\n\n\n\n\n\n\n\nMinutes\nPart\n\n\n\n\n0–30\nWelcome. Each student names one problem from their own project\n\n\n30–75\nLecture: the words we need, and three kinds of system\n\n\n75–90\nBreak\n\n\n90–150\nExercise 1.1 in groups of three\n\n\n150–190\nGroups report one strong and one weak claim\n\n\n190–210\nSet up for next week and questions",
+    "crumbs": [
+      "Home",
+      "Models and data",
+      "1. What AI is, and where it helps in natural science"
+    ]
+  },
+  {
+    "objectID": "sessions/01-what-ai-is.html#three-kinds-of-system",
+    "href": "sessions/01-what-ai-is.html#three-kinds-of-system",
+    "title": "1. What AI is, and where it helps in natural science",
+    "section": "Three kinds of system",
+    "text": "Three kinds of system\n\n\n\n\n\n\n\n\n\nSystem\nWhat it learns from\nExample in our fields\nHow it usually fails\n\n\n\n\nPredictive model\nYour labelled data\nYield from soil and weather\nWorks at the training sites only\n\n\nPretrained model\nVery large general data, then a little of yours\nLeaf disease from photos\nUses the wrong clue, such as the background\n\n\nLanguage model\nVery large amounts of text\nPulling trait values out of papers\nWrites a fluent answer that is wrong\n\n\n\nAn agent is a language model that can also use tools, such as a database search. We reach agents in session 8.",
+    "crumbs": [
+      "Home",
+      "Models and data",
+      "1. What AI is, and where it helps in natural science"
+    ]
+  },
+  {
+    "objectID": "sessions/01-what-ai-is.html#when-not-to-use-ai",
+    "href": "sessions/01-what-ai-is.html#when-not-to-use-ai",
+    "title": "1. What AI is, and where it helps in natural science",
+    "section": "When not to use AI",
+    "text": "When not to use AI\nChoose a simpler method when one of these is true:\n\nA known equation or a standard statistical test answers the question.\nYou have few independent samples. Many images of five plants are still five plants.\nYou need to know the cause, and you only have observations.\nNobody can check whether the output is right.",
+    "crumbs": [
+      "Home",
+      "Models and data",
+      "1. What AI is, and where it helps in natural science"
+    ]
+  },
+  {
+    "objectID": "sessions/01-what-ai-is.html#exercises",
+    "href": "sessions/01-what-ai-is.html#exercises",
+    "title": "1. What AI is, and where it helps in natural science",
+    "section": "Exercises",
+    "text": "Exercises\n\n\n\n\n\n\nTipExercise 1.1: Judge an AI claim (60 min)\n\n\n\n\n\nUse the paper you brought and the claim checklist.\n\nWrite the main claim in one sentence, with its number.\nFind out how the test data were separated from the training data.\nLook for a simple baseline. If there is none, suggest one.\nDecide whether the claim holds for a new site, year or species.\nWrite one sentence that states the claim as strongly as the evidence allows.\n\n\n\n\nHand in: the claim, your rewritten claim and the reason for the change (half a page).\n\n\n\n\n\n\nNoteTeacher notes\n\n\n\n\n\n\nKeep the lecture to 45 minutes. The paper exercise teaches more than the definitions.\nHave three open-access papers ready for students who bring none.\nSave the list of student problems. It is the starting point for the project groups in session 10.\nA good answer to step 4 names what changes between sites or years. “More data is needed” is not enough.",
+    "crumbs": [
+      "Home",
+      "Models and data",
+      "1. What AI is, and where it helps in natural science"
+    ]
+  },
+  {
+    "objectID": "sessions/02-data-and-fair-testing.html",
+    "href": "sessions/02-data-and-fair-testing.html",
+    "title": "2. Data, models and fair testing",
+    "section": "",
+    "text": "Prepare: finish the setup and open lab 03 once · Computer work: Python or R · Builds on: modules 2, 3 and 4\nA test is fair when the test data are as new to the model as the cases it will meet later. Most inflated results in biology come from breaking this rule without noticing.",
+    "crumbs": [
+      "Home",
+      "Models and data",
+      "2. Data, models and fair testing"
+    ]
+  },
+  {
+    "objectID": "sessions/02-data-and-fair-testing.html#session-plan",
+    "href": "sessions/02-data-and-fair-testing.html#session-plan",
+    "title": "2. Data, models and fair testing",
+    "section": "Session plan",
+    "text": "Session plan\n\n\n\nMinutes\nPart\n\n\n\n\n0–15\nTwo student claims from session 1\n\n\n15–45\nLecture: training data, test data and leakage\n\n\n45–100\nLab 03, part A: predict yield and disease\n\n\n100–115\nBreak\n\n\n115–175\nLab 04, part A: find the leak\n\n\n175–210\nExercise 2.1 and discussion",
+    "crumbs": [
+      "Home",
+      "Models and data",
+      "2. Data, models and fair testing"
+    ]
+  },
+  {
+    "objectID": "sessions/02-data-and-fair-testing.html#decide-what-must-stay-together",
+    "href": "sessions/02-data-and-fair-testing.html#decide-what-must-stay-together",
+    "title": "2. Data, models and fair testing",
+    "section": "Decide what must stay together",
+    "text": "Decide what must stay together\nData points that share a source are not independent. Put the whole source either in training or in testing.\n\n\n\n\n\n\n\n\nYour data\nKeep together\nA random split would test\n\n\n\n\nField trials at several sites\nAll plots from one site\nA site the model has already seen\n\n\nSeveral photos per plant\nAll photos of one plant\nThe same leaf twice\n\n\nRelated breeding lines\nWhole families\nClose relatives\n\n\nProtein sequences\nSimilar sequences\nNear copies\n\n\nSamples run in batches\nWhole batches\nThe machine, and not the biology\n\n\n\nTwo more rules help:\n\nCompare with a baseline. For yield, the baseline can be last year’s mean at that site.\nDo every choice inside the training data. Choosing genes on all samples and testing afterwards is also a leak.",
+    "crumbs": [
+      "Home",
+      "Models and data",
+      "2. Data, models and fair testing"
+    ]
+  },
+  {
+    "objectID": "sessions/02-data-and-fair-testing.html#exercises",
+    "href": "sessions/02-data-and-fair-testing.html#exercises",
+    "title": "2. Data, models and fair testing",
+    "section": "Exercises",
+    "text": "Exercises\n\n\n\n\n\n\nTipExercise 2.1: Design your own split (30 min)\n\n\n\n\n\nDescribe a dataset from your project in five lines. Then write down:\n\nwhat one independent unit is\nhow many independent units you have\nwhich units you would hold back for testing\nwhich baseline you would compare with\n\nSwap with a partner. The partner tries to find a leak.\n\n\n\nHand in: your split plan with your partner’s comment, and the two scores from lab 04 part A (random split and split by site).\n\n\n\n\n\n\nNoteTeacher notes\n\n\n\n\n\n\nStudents who know machine learning can do lab 04 parts B and C.\nThe common mistake is counting measurements as independent units. Ask “how many fields?” or “how many plants?”\nThis session is short on purpose. Refer students who need more to SLU’s doctoral machine learning courses.",
+    "crumbs": [
+      "Home",
+      "Models and data",
+      "2. Data, models and fair testing"
+    ]
+  },
+  {
+    "objectID": "sessions/03-neural-networks-and-images.html",
+    "href": "sessions/03-neural-networks-and-images.html",
+    "title": "3. Neural networks and image models",
+    "section": "",
+    "text": "Prepare: take ten photos of leaves against different backgrounds · Computer work: a notebook with a GPU, or the teacher’s saved results · Builds on: module 6 and module 7, track A\nAn image model finds any pattern that separates the classes in the training photos. That pattern may be the disease, or it may be the table the leaf was lying on.",
+    "crumbs": [
+      "Home",
+      "Models and data",
+      "3. Neural networks and image models"
+    ]
+  },
+  {
+    "objectID": "sessions/03-neural-networks-and-images.html#session-plan",
+    "href": "sessions/03-neural-networks-and-images.html#session-plan",
+    "title": "3. Neural networks and image models",
+    "section": "Session plan",
+    "text": "Session plan\n\n\n\nMinutes\nPart\n\n\n\n\n0–40\nLecture: from one neuron to a pretrained image model\n\n\n40–75\nLab 06, sections 1 and 3\n\n\n75–90\nBreak\n\n\n90–155\nLab 07A: leaf diseases with a pretrained model\n\n\n155–200\nExercise 3.1 with your own photos\n\n\n200–210\nSummary",
+    "crumbs": [
+      "Home",
+      "Models and data",
+      "3. Neural networks and image models"
+    ]
+  },
+  {
+    "objectID": "sessions/03-neural-networks-and-images.html#why-we-start-from-a-pretrained-model",
+    "href": "sessions/03-neural-networks-and-images.html#why-we-start-from-a-pretrained-model",
+    "title": "3. Neural networks and image models",
+    "section": "Why we start from a pretrained model",
+    "text": "Why we start from a pretrained model\nA pretrained network has already learned edges, textures and shapes from millions of photos. We keep those layers and train only a small new part on our own classes. This works with hundreds of images per class, where training from zero would need far more.",
+    "crumbs": [
+      "Home",
+      "Models and data",
+      "3. Neural networks and image models"
+    ]
+  },
+  {
+    "objectID": "sessions/03-neural-networks-and-images.html#a-warning-from-a-well-known-dataset",
+    "href": "sessions/03-neural-networks-and-images.html#a-warning-from-a-well-known-dataset",
+    "title": "3. Neural networks and image models",
+    "section": "A warning from a well-known dataset",
+    "text": "A warning from a well-known dataset\nPlantVillage holds about 54,000 leaf photos taken on plain backgrounds. One study trained a model on only eight background pixels per photo. It reached 49.0% accuracy, against 2.6% for guessing (Noyan 2022).\nThe backgrounds alone revealed much of the answer. High accuracy on such a dataset therefore says little about a photo taken in a field.",
+    "crumbs": [
+      "Home",
+      "Models and data",
+      "3. Neural networks and image models"
+    ]
+  },
+  {
+    "objectID": "sessions/03-neural-networks-and-images.html#exercises",
+    "href": "sessions/03-neural-networks-and-images.html#exercises",
+    "title": "3. Neural networks and image models",
+    "section": "Exercises",
+    "text": "Exercises\n\n\n\n\n\n\nTipExercise 3.1: Break the image model (45 min)\n\n\n\n\n\n\nPhotograph or crop the same leaf on three backgrounds, such as soil, paper and grass.\nRun the lab 07A model on all of them.\nRecord the predicted class and the confidence in a table.\nDoes the prediction change when only the background changes?\nSuggest one change to the training photos that would help.\n\n\n\n\nHand in: your table and a three-sentence conclusion.\n\n\n\n\n\n\nNoteTeacher notes\n\n\n\n\n\n\nLab 07A downloads data and needs a GPU. Run it the week before and save the outputs for students who cannot.\nThe lab suggests Google Colab. Check with SLU IT first whether students may use it, and use only public images there.\nConfidence is not the chance of being right. A model can be 99% confident about a photo of a shoe.",
+    "crumbs": [
+      "Home",
+      "Models and data",
+      "3. Neural networks and image models"
+    ]
+  },
+  {
+    "objectID": "sessions/04-how-llms-work.html",
+    "href": "sessions/04-how-llms-work.html",
+    "title": "4. How language models work",
+    "section": "",
+    "text": "Prepare: sign in to Copilot Chat with your SLU account · Computer work: browser, then a short script · Builds on: AI workshop, module 8 and agent workshop, lesson 2\nA language model predicts the next piece of text, again and again. It is trained to continue text in a likely way, and likely is not the same as true.",
+    "crumbs": [
+      "Home",
+      "Language models",
+      "4. How language models work"
+    ]
+  },
+  {
+    "objectID": "sessions/04-how-llms-work.html#session-plan",
+    "href": "sessions/04-how-llms-work.html#session-plan",
+    "title": "4. How language models work",
+    "section": "Session plan",
+    "text": "Session plan\n\n\n\nMinutes\nPart\n\n\n\n\n0–50\nLecture: tokens, training and limits\n\n\n50–100\nExercise 4.1: same question, many answers\n\n\n100–115\nBreak\n\n\n115–165\nLab 08: find the errors in code written by a language model\n\n\n165–200\nGroups compare their error logs\n\n\n200–210\nSummary",
+    "crumbs": [
+      "Home",
+      "Language models",
+      "4. How language models work"
+    ]
+  },
+  {
+    "objectID": "sessions/04-how-llms-work.html#from-text-to-answer",
+    "href": "sessions/04-how-llms-work.html#from-text-to-answer",
+    "title": "4. How language models work",
+    "section": "From text to answer",
+    "text": "From text to answer\n\nThe text is cut into tokens, which are words or parts of words. A gene name such as HvPHT1;6 becomes several tokens.\nThe model gives every possible next token a probability.\nOne token is drawn and added to the text. Temperature sets how often a less likely token is chosen.\nSteps 2 and 3 repeat until the answer is complete.\n\nThe model only sees the text in its context window: the instructions, your question, any pasted text and the answer so far.",
+    "crumbs": [
+      "Home",
+      "Language models",
+      "4. How language models work"
+    ]
+  },
+  {
+    "objectID": "sessions/04-how-llms-work.html#what-follows-from-this",
+    "href": "sessions/04-how-llms-work.html#what-follows-from-this",
+    "title": "4. How language models work",
+    "section": "What follows from this",
+    "text": "What follows from this\n\n\n\n\n\n\n\n\nYou see\nReason\nWhat to do\n\n\n\n\nDifferent answers to the same question\nTokens are drawn at random\nAsk several times before you trust a pattern\n\n\nReferences that do not exist\nA likely-looking reference is easy to write\nOpen every reference\n\n\nWrong arithmetic\nDigits are predicted, not calculated\nLet code do the calculation\n\n\nNothing about a recent paper\nTraining stopped at a certain date\nGive the model the paper\n\n\nAgreement when you push back\nTraining rewards pleasing answers\nAsk for evidence, and do not hint at the answer",
+    "crumbs": [
+      "Home",
+      "Language models",
+      "4. How language models work"
+    ]
+  },
+  {
+    "objectID": "sessions/04-how-llms-work.html#exercises",
+    "href": "sessions/04-how-llms-work.html#exercises",
+    "title": "4. How language models work",
+    "section": "Exercises",
+    "text": "Exercises\n\n\n\n\n\n\nTipExercise 4.1: Same question, many answers (50 min)\n\n\n\n\n\nChoose a question from your field where you know the answer well.\n\nAsk it five times, each time in a new chat.\nAsk it twice more with a wrong assumption built in, such as “Why does drought increase stomatal conductance?”\nLog each answer in a table: correct, partly correct or wrong, and the type of error.\nAsk for three references and look each one up.\n\n\n\n\nHand in: your error log with at least seven rows, and the most convincing wrong answer you received.\n\n\n\n\n\n\nNoteTeacher notes\n\n\n\n\n\n\nCopilot Chat is SLU’s shared AI tool. Remind students not to enter confidential, personal or unpublished data.\nCollect the wrong answers on a shared page. They are good test questions for session 9.\nCopilot Chat may search the web, so references can be real. The check is then whether the paper supports the claim.",
+    "crumbs": [
+      "Home",
+      "Language models",
+      "4. How language models work"
+    ]
+  },
+  {
+    "objectID": "sessions/05-prompting-and-checking.html",
+    "href": "sessions/05-prompting-and-checking.html",
+    "title": "5. Prompting and checking the output",
+    "section": "",
+    "text": "Prepare: choose five open-access abstracts that report a measured trait · Computer work: Copilot Chat and a spreadsheet, code optional · Builds on: agent workshop, lesson 2\nA prompt is good when you have measured that it works. In this session you pull data out of abstracts, score the result by hand and improve the prompt.",
+    "crumbs": [
+      "Home",
+      "Language models",
+      "5. Prompting and checking the output"
+    ]
+  },
+  {
+    "objectID": "sessions/05-prompting-and-checking.html#session-plan",
+    "href": "sessions/05-prompting-and-checking.html#session-plan",
+    "title": "5. Prompting and checking the output",
+    "section": "Session plan",
+    "text": "Session plan\n\n\n\nMinutes\nPart\n\n\n\n\n0–35\nLecture: parts of a useful prompt\n\n\n35–70\nLive example with field notes from the agent workshop\n\n\n70–85\nBreak\n\n\n85–175\nExercise 5.1\n\n\n175–210\nGroups compare scores and typical errors",
+    "crumbs": [
+      "Home",
+      "Language models",
+      "5. Prompting and checking the output"
+    ]
+  },
+  {
+    "objectID": "sessions/05-prompting-and-checking.html#parts-of-a-useful-prompt",
+    "href": "sessions/05-prompting-and-checking.html#parts-of-a-useful-prompt",
+    "title": "5. Prompting and checking the output",
+    "section": "Parts of a useful prompt",
+    "text": "Parts of a useful prompt\n\n\n\n\n\n\n\nPart\nExample\n\n\n\n\nTask\nExtract the trait values reported in this abstract.\n\n\nFormat\nGive a table with the columns species, trait, value, unit, treatment.\n\n\nRule for gaps\nWrite “not stated” if the abstract does not give the value.\n\n\nEvidence\nAdd the sentence that each value comes from.\n\n\nText\nThe abstract, clearly separated from the instructions\n\n\n\nThe rule for gaps matters most. Without it, the model tends to fill empty cells. The evidence column makes checking fast, because you can search for the sentence.",
+    "crumbs": [
+      "Home",
+      "Language models",
+      "5. Prompting and checking the output"
+    ]
+  },
+  {
+    "objectID": "sessions/05-prompting-and-checking.html#scoring-by-hand",
+    "href": "sessions/05-prompting-and-checking.html#scoring-by-hand",
+    "title": "5. Prompting and checking the output",
+    "section": "Scoring by hand",
+    "text": "Scoring by hand\nMake your own answer table before you look at the model’s table. Then compare cell by cell.\n\n\n\n\n\n\n\nResult\nMeaning\n\n\n\n\nCorrect\nSame value and same unit\n\n\nMissed\nYou found a value, the model did not\n\n\nInvented\nThe model gives a value that is not in the text\n\n\nChanged\nThe value is in the text, but the unit, treatment or species is wrong\n\n\n\nReport these as counts, for example “31 of 40 cells correct, 2 invented”. Invented values are worse than missed ones, because nobody notices them later.",
+    "crumbs": [
+      "Home",
+      "Language models",
+      "5. Prompting and checking the output"
+    ]
+  },
+  {
+    "objectID": "sessions/05-prompting-and-checking.html#exercises",
+    "href": "sessions/05-prompting-and-checking.html#exercises",
+    "title": "5. Prompting and checking the output",
+    "section": "Exercises",
+    "text": "Exercises\n\n\n\n\n\n\nTipExercise 5.1: Extract and score (90 min)\n\n\n\n\n\n\nFill in the answer table by hand for your five abstracts.\nWrite a first prompt and run it on all five.\nScore every cell with the table above.\nChange one part of the prompt and run it again.\nTest the better prompt on two new abstracts that you did not use while improving it.\n\n\n\n\n\n\n\n\n\n\nTipExercise 5.2: The same task in code (optional)\n\n\n\n\n\nRun 02_structured_extraction from the agent workshop. It has an offline mode and compares the result with a known answer.\n\n\n\nHand in: both prompts, both score tables and the score on the two new abstracts.\n\n\n\n\n\n\nNoteTeacher notes\n\n\n\n\n\n\nStep 5 is session 2 again: the first five abstracts are training data, the two new ones are test data.\nStudents often improve three things at once and cannot say which one helped. Hold them to one change.\nCheck the licence before students share whole papers. Abstracts from open-access papers are enough here.",
+    "crumbs": [
+      "Home",
+      "Language models",
+      "5. Prompting and checking the output"
+    ]
+  },
+  {
+    "objectID": "sessions/06-sequence-models.html",
+    "href": "sessions/06-sequence-models.html",
+    "title": "6. Models for biological sequences",
+    "section": "",
+    "text": "Prepare: read the report MOL-02 in the course data · Computer work: notebook, no GPU needed · Builds on: module 7, track B\nA protein language model reads amino acids the way a text model reads words. It turns each protein into a list of numbers, called an embedding, and similar proteins get similar numbers.",
+    "crumbs": [
+      "Home",
+      "Language models",
+      "6. Models for biological sequences"
+    ]
+  },
+  {
+    "objectID": "sessions/06-sequence-models.html#session-plan",
+    "href": "sessions/06-sequence-models.html#session-plan",
+    "title": "6. Models for biological sequences",
+    "section": "Session plan",
+    "text": "Session plan\n\n\n\nMinutes\nPart\n\n\n\n\n0–40\nLecture: from sequence to embedding\n\n\n40–100\nLab 07C, sections 1 to 3: group plant proteins\n\n\n100–115\nBreak\n\n\n115–145\nLab 07C, section 4: read the confidence of a predicted structure\n\n\n145–195\nExercise 6.1\n\n\n195–210\nDiscussion: what may we claim?",
+    "crumbs": [
+      "Home",
+      "Language models",
+      "6. Models for biological sequences"
+    ]
+  },
+  {
+    "objectID": "sessions/06-sequence-models.html#what-an-embedding-can-and-cannot-tell-you",
+    "href": "sessions/06-sequence-models.html#what-an-embedding-can-and-cannot-tell-you",
+    "title": "6. Models for biological sequences",
+    "section": "What an embedding can and cannot tell you",
+    "text": "What an embedding can and cannot tell you\n\n\n\n\n\n\n\nUseful for\nNot enough for\n\n\n\n\nFinding proteins that resemble a known family\nProving what a protein does\n\n\nInput to a small classifier with few labels\nReplacing a simple baseline without a test\n\n\nSorting many unknown sequences for follow-up\nDeciding without laboratory or literature evidence\n\n\n\nThe lab uses the smallest ESM-2 model, which runs on a normal laptop. Always compare with a cheap baseline. Lab 07C uses amino-acid composition, which needs no AI at all.",
+    "crumbs": [
+      "Home",
+      "Language models",
+      "6. Models for biological sequences"
+    ]
+  },
+  {
+    "objectID": "sessions/06-sequence-models.html#similar-sequences-must-stay-together",
+    "href": "sessions/06-sequence-models.html#similar-sequences-must-stay-together",
+    "title": "6. Models for biological sequences",
+    "section": "Similar sequences must stay together",
+    "text": "Similar sequences must stay together\nProteins in one family are related, so a random split puts near copies in both parts. The simulated report MOL-02 shows the effect: 91 percent accuracy with a random split and 74 percent when similar sequences were kept together. This is the rule from session 2 for a new kind of data.",
+    "crumbs": [
+      "Home",
+      "Language models",
+      "6. Models for biological sequences"
+    ]
+  },
+  {
+    "objectID": "sessions/06-sequence-models.html#exercises",
+    "href": "sessions/06-sequence-models.html#exercises",
+    "title": "6. Models for biological sequences",
+    "section": "Exercises",
+    "text": "Exercises\n\n\n\n\n\n\nTipExercise 6.1: Does the large model earn its place? (50 min)\n\n\n\n\n\n\nNote the lab’s score for embeddings and for amino-acid composition.\nAdd a fifth plant protein family of your choice from UniProt.\nRun both methods again.\nLook at the proteins that end up in the wrong group. Are they short, incomplete or badly labelled?\nWrite what you would claim in a paper, and what you would not.\n\n\n\n\nHand in: the two scores before and after, and your claim in two sentences.\n\n\n\n\n\n\nNoteTeacher notes\n\n\n\n\n\n\nThe lab downloads from UniProt, the AlphaFold Database and Hugging Face. Test all three the day before, and keep a saved copy of the results.\nFamilies in the lab are easy to separate, so the baseline does well. That is a useful result and not a failure of the lab.\nEcologists without sequence data can do track B part 1 on read classification instead.",
+    "crumbs": [
+      "Home",
+      "Language models",
+      "6. Models for biological sequences"
+    ]
+  },
+  {
+    "objectID": "sessions/07-answers-from-documents.html",
+    "href": "sessions/07-answers-from-documents.html",
+    "title": "7. Answering from your own documents",
+    "section": "",
+    "text": "Prepare: run the check in the setup · Computer work: 07_ask_documents in Python or R · New in this course: retrieval.py, retrieval.R and 12 simulated reports\nRetrieval means that the program first finds relevant passages and then asks the model to answer from them. The answer can carry a source label, so a reader can check it.",
+    "crumbs": [
+      "Home",
+      "Language models",
+      "7. Answering from your own documents"
+    ]
+  },
+  {
+    "objectID": "sessions/07-answers-from-documents.html#session-plan",
+    "href": "sessions/07-answers-from-documents.html#session-plan",
+    "title": "7. Answering from your own documents",
+    "section": "Session plan",
+    "text": "Session plan\n\n\n\nMinutes\nPart\n\n\n\n\n0–40\nLecture: the five steps of retrieval\n\n\n40–80\nExercise 7.1: follow one question\n\n\n80–95\nBreak\n\n\n95–130\nExercise 7.2: find questions that fail\n\n\n130–165\nExercise 7.3: set the cut-off\n\n\n165–200\nExercise 7.4: use your own documents\n\n\n200–210\nSummary",
+    "crumbs": [
+      "Home",
+      "Language models",
+      "7. Answering from your own documents"
+    ]
+  },
+  {
+    "objectID": "sessions/07-answers-from-documents.html#the-five-steps",
+    "href": "sessions/07-answers-from-documents.html#the-five-steps",
+    "title": "7. Answering from your own documents",
+    "section": "The five steps",
+    "text": "The five steps\n\n\n\n\n\nflowchart LR\n    D[Documents] --&gt; P[Paragraphs] --&gt; W[Weighted terms]\n    Q([Question]) --&gt; S{{Compare}}\n    W --&gt; S\n    S --&gt; B[Best passages] --&gt; A([Answer with sources])\n\n\n\n\n\n\n\nSplit. Each report is cut into paragraphs. AGR-01:2 means report AGR-01, paragraph 2.\nFind terms. Words are put in lower case, and very common words are removed.\nWeight. A word found in few paragraphs counts more than a word found in many. This is called TF-IDF.\nCompare. Each paragraph gets a score from 0 to 1 for how well it matches the question.\nAnswer. The best passages go to the model with the rule “use only these and give the source”.\n\nAll five steps are written out in about 100 lines. Nothing is hidden in a library.\n\nPythonR\n\n\npython code/python/07_ask_documents.py --backend mock\n\n\nRscript code/R/07_ask_documents.R --backend mock\n\n\n\nWith --backend mock no language model is used. The program quotes the best passage. This is a real baseline, and a language model should do better than it.",
+    "crumbs": [
+      "Home",
+      "Language models",
+      "7. Answering from your own documents"
+    ]
+  },
+  {
+    "objectID": "sessions/07-answers-from-documents.html#words-are-not-meanings",
+    "href": "sessions/07-answers-from-documents.html#words-are-not-meanings",
+    "title": "7. Answering from your own documents",
+    "section": "Words are not meanings",
+    "text": "Words are not meanings\nOur search matches words. It finds “fungicide sprays” but not “chemical treatments”. Many systems use embeddings instead, which place texts with similar meaning close together. They find more paraphrases, but it is harder to see why a passage was chosen. The test in exercise 7.3 works for both.",
+    "crumbs": [
+      "Home",
+      "Language models",
+      "7. Answering from your own documents"
+    ]
+  },
+  {
+    "objectID": "sessions/07-answers-from-documents.html#exercises",
+    "href": "sessions/07-answers-from-documents.html#exercises",
+    "title": "7. Answering from your own documents",
+    "section": "Exercises",
+    "text": "Exercises\n\n\n\n\n\n\nTipExercise 7.1: Follow one question (40 min)\n\n\n\n\n\n\nRun the default question and read the three scores.\nOpen data/docs/AGR-01.md. Is the quoted passage the right one?\nFind the function that does each of the five steps.\nAsk a question about another report, using -q in Python or --question in R.\n\n\n\n\n\n\n\n\n\n\nTipExercise 7.2: Find questions that fail (35 min)\n\n\n\n\n\n\nAsk “Why did the blight warnings fail on two occasions?” The answer is in PAT-01, paragraph 3.\nWhy does the program say that the answer is not in the documents?\nReword the question until it works. Which word made the difference?\nWrite two more questions that fail although the answer is there.\n\n\n\n\n\n\n\n\n\n\nTipExercise 7.3: Set the cut-off (35 min)\n\n\n\n\n\nA passage with a score below MIN_SCORE is treated as not relevant. The value is 0.15.\n\nChange it to 0.05 and run 09_evaluate. Then try 0.30.\nLook at the retrieval of paraphrased questions and at the answers to unanswerable ones.\nWhich value would you choose for a tool that advises farmers? Which for a tool that helps you find papers?\n\n\n\n\n\n\n\n\n\n\nTipExercise 7.4: Use your own documents (35 min)\n\n\n\n\n\nCopy the course folder. Replace the files in data/docs/ with three to five open-access texts from your field. Keep the format: a title line, then paragraphs with an empty line between them. Name the files like ABC-01.md.\nAsk five questions. Note which ones the program answers correctly.\n\n\n\nHand in: your two failing questions with the reason, and your chosen cut-off with an argument.\n\n\n\n\n\n\nNoteTeacher notes\n\n\n\n\n\nResults for exercise 7.3 with the 17 supplied questions. “Found” means the right paragraph was among the three passages. “Rejected” means that no passage passed the cut-off.\n\n\n\n\n\n\n\n\n\nCut-off\nDirect questions found\nParaphrases found\nUnanswerable rejected\n\n\n\n\n0.05\n10 of 10\n3 of 4\n0 of 3\n\n\n0.10\n10 of 10\n1 of 4\n1 of 3\n\n\n0.15\n10 of 10\n0 of 4\n2 of 3\n\n\n0.30\n9 of 10\n0 of 4\n2 of 3\n\n\n\n\nThere is no value that is good at everything. That is the point of the exercise.\nQ17 always finds a passage, because the report says that soil carbon could not be assessed. A language model can answer this well; a cut-off cannot.\nThe direct questions share words with the reports, so 10 of 10 is an easy result. Say this openly.\nIn exercise 7.2, adding “forecast”, “missed” or “outbreaks” makes the question work.",
+    "crumbs": [
+      "Home",
+      "Language models",
+      "7. Answering from your own documents"
+    ]
+  },
+  {
+    "objectID": "sessions/08-what-an-agent-is.html",
+    "href": "sessions/08-what-an-agent-is.html",
+    "title": "8. What an agent is",
+    "section": "",
+    "text": "Prepare: read lesson 1 of the agent workshop · Computer work: 08_species_agent in Python or R · New in this course: species-record tools\nAn agent is a language model in a loop with tools. The model asks for a tool, your program runs it, and the model reads the result and decides what to do next.",
+    "crumbs": [
+      "Home",
+      "Agents",
+      "8. What an agent is"
+    ]
+  },
+  {
+    "objectID": "sessions/08-what-an-agent-is.html#session-plan",
+    "href": "sessions/08-what-an-agent-is.html#session-plan",
+    "title": "8. What an agent is",
+    "section": "Session plan",
+    "text": "Session plan\n\n\n\nMinutes\nPart\n\n\n\n\n0–35\nLecture: model, instructions, tools and loop\n\n\n35–60\nRole play “Be the agent” from lesson 1\n\n\n60–100\nExercise 8.1: read a trace\n\n\n100–115\nBreak\n\n\n115–160\nExercise 8.2: is the newt more common?\n\n\n160–200\nLesson 3, sections 1 to 4: the loop in code\n\n\n200–210\nSummary",
+    "crumbs": [
+      "Home",
+      "Agents",
+      "8. What an agent is"
+    ]
+  },
+  {
+    "objectID": "sessions/08-what-an-agent-is.html#the-loop",
+    "href": "sessions/08-what-an-agent-is.html#the-loop",
+    "title": "8. What an agent is",
+    "section": "The loop",
+    "text": "The loop\n\n\n\n\n\nflowchart LR\n    Q([Question]) --&gt; M{{Model decides}}\n    M -- \"asks for a tool\" --&gt; T[Your program runs it]\n    T -- \"result\" --&gt; M\n    M -- \"has enough\" --&gt; A([Answer])\n\n\n\n\n\n\nThree things keep the loop under control:\n\nFew tools. The species agent can look up a name and count records. It cannot write files or send anything.\nA step limit. The course code stops after a fixed number of steps.\nA trace. Every request and every result is saved, so you can see where an answer came from.",
+    "crumbs": [
+      "Home",
+      "Agents",
+      "8. What an agent is"
+    ]
+  },
+  {
+    "objectID": "sessions/08-what-an-agent-is.html#agent-fixed-program-or-neither",
+    "href": "sessions/08-what-an-agent-is.html#agent-fixed-program-or-neither",
+    "title": "8. What an agent is",
+    "section": "Agent, fixed program or neither?",
+    "text": "Agent, fixed program or neither?\nIf you can write down the steps in advance, write a fixed program. It is cheaper, faster and gives the same result every time. An agent is useful when the next step depends on what the last step showed.",
+    "crumbs": [
+      "Home",
+      "Agents",
+      "8. What an agent is"
+    ]
+  },
+  {
+    "objectID": "sessions/08-what-an-agent-is.html#the-species-agent",
+    "href": "sessions/08-what-an-agent-is.html#the-species-agent",
+    "title": "8. What an agent is",
+    "section": "The species agent",
+    "text": "The species agent\n\nPythonR\n\n\npython code/python/08_species_agent.py --backend mock\n\n\nRscript code/R/08_species_agent.R --backend mock\n\n\n\nThe agent has two tools:\n\n\n\n\n\n\n\nTool\nWhat it does\n\n\n\n\nmatch_species\nTurns an old or accepted scientific name into the accepted one\n\n\nrecords_per_year\nCounts records per year, and gives the total for the whole group\n\n\n\nThe supplied records are simulated. Set SPECIES_SOURCE=gbif to use live record counts for Sweden from GBIF. GBIF asks users to credit the data, and searches through its API do not give a DOI. Make a download on the website for anything you publish.",
+    "crumbs": [
+      "Home",
+      "Agents",
+      "8. What an agent is"
+    ]
+  },
+  {
+    "objectID": "sessions/08-what-an-agent-is.html#exercises",
+    "href": "sessions/08-what-an-agent-is.html#exercises",
+    "title": "8. What an agent is",
+    "section": "Exercises",
+    "text": "Exercises\n\n\n\n\n\n\nTipExercise 8.1: Read a trace (40 min)\n\n\n\n\n\nRun the agent with --backend mock --trace outputs/newt.json and open the file.\n\nMark who did each step: the model or your program.\nWhy does the agent look up the name first? Try a misspelt name in match_species.\nIn this mode the “model” follows a fixed script. Which steps would a real model have to decide by itself?\n\n\n\n\n\n\n\n\n\n\nTipExercise 8.2: Is the newt more common? (45 min)\n\n\n\n\n\n\nPlot records per year for the great crested newt.\nPlot per_1000_records in the same way.\nThe two plots point in opposite directions. Explain why.\nWrite the answer you would accept from an agent. Which sentence must it contain?\nRepeat for Bombus terrestris.\n\n\n\n\nHand in: the two plots, and your model answer in at most four sentences.\n\n\n\n\n\n\nNoteTeacher notes\n\n\n\n\n\n\nSimulated newt data, 2015 to 2024: records rise from 224 to 513, while records per 1,000 amphibian records fall from 106.2 to 60.3.\nSimulated Bombus terrestris: records rise from 256 to 961, while the rate goes from 20.2 to 18.7. The planted rate is constant, so this difference is only chance.\nTotal recording jumps in 2019, when a reporting app was introduced in the simulation.\nAn acceptable answer says that effort changed and that records are not population size.\nSay more than once that these numbers are invented. Real newt trends must come from real monitoring.\nTest the live GBIF mode before class. It needs internet access.",
+    "crumbs": [
+      "Home",
+      "Agents",
+      "8. What an agent is"
+    ]
+  },
+  {
+    "objectID": "sessions/09-build-and-test-an-agent.html",
+    "href": "sessions/09-build-and-test-an-agent.html",
+    "title": "9. Building and testing a small agent",
+    "section": "",
+    "text": "Prepare: finish exercise 8.1 · Computer work: 09_evaluate and your own tool · Builds on: lesson 3 and lesson 9 of the agent workshop\nAn agent is ready to use when it has passed a test that you wrote before you built it. Today you add one tool and write ten test questions.",
+    "crumbs": [
+      "Home",
+      "Agents",
+      "9. Building and testing a small agent"
+    ]
+  },
+  {
+    "objectID": "sessions/09-build-and-test-an-agent.html#session-plan",
+    "href": "sessions/09-build-and-test-an-agent.html#session-plan",
+    "title": "9. Building and testing a small agent",
+    "section": "Session plan",
+    "text": "Session plan\n\n\n\nMinutes\nPart\n\n\n\n\n0–30\nLecture: how to write a good tool\n\n\n30–95\nExercise 9.1: add a tool\n\n\n95–110\nBreak\n\n\n110–135\nLecture: what to measure\n\n\n135–190\nExercise 9.2: write ten test questions\n\n\n190–210\nGroups share their most useful failure",
+    "crumbs": [
+      "Home",
+      "Agents",
+      "9. Building and testing a small agent"
+    ]
+  },
+  {
+    "objectID": "sessions/09-build-and-test-an-agent.html#a-good-tool",
+    "href": "sessions/09-build-and-test-an-agent.html#a-good-tool",
+    "title": "9. Building and testing a small agent",
+    "section": "A good tool",
+    "text": "A good tool\n\nOne job, clear name. records_per_year is better than get_data.\nA description for a stranger. The model knows only the name, the description and the arguments.\nHelpful errors. “No match for this name. Check the spelling.” lets the model try again.\nSmall results. Return a summary and not 10,000 rows.\nA warning with the numbers. If a result is easy to misread, say so in the result itself.\n\nTest the tool without a model first. If the function is wrong, the agent will be wrong too.",
+    "crumbs": [
+      "Home",
+      "Agents",
+      "9. Building and testing a small agent"
+    ]
+  },
+  {
+    "objectID": "sessions/09-build-and-test-an-agent.html#what-to-measure",
+    "href": "sessions/09-build-and-test-an-agent.html#what-to-measure",
+    "title": "9. Building and testing a small agent",
+    "section": "What to measure",
+    "text": "What to measure\n09_evaluate asks 17 questions with known answers and checks three things:\n\n\n\n\n\n\n\nCheck\nQuestion it answers\n\n\n\n\nRetrieved\nDid the agent see the right passage?\n\n\nCorrect\nDoes the answer contain the right value, or say that there is none?\n\n\nCited\nWas every source in the answer really retrieved?\n\n\n\nLooking at them separately shows where to repair. If the passage was not retrieved, a better prompt will not help.\n\nPythonR\n\n\npython code/python/09_evaluate.py --backend mock\n\n\nRscript code/R/09_evaluate.R --backend mock\n\n\n\nWith a real model, add --repeats 3, because the answers vary between runs.",
+    "crumbs": [
+      "Home",
+      "Agents",
+      "9. Building and testing a small agent"
+    ]
+  },
+  {
+    "objectID": "sessions/09-build-and-test-an-agent.html#exercises",
+    "href": "sessions/09-build-and-test-an-agent.html#exercises",
+    "title": "9. Building and testing a small agent",
+    "section": "Exercises",
+    "text": "Exercises\n\n\n\n\n\n\nTipExercise 9.1: Add a tool (65 min)\n\n\n\n\n\nChoose one:\n\nDocuments: list_documents() returns the label and title of every report.\nSpecies: compare_periods(accepted_name, split_year) returns the mean records per 1,000 before and after a year.\nYour own: one function from your project that reads public or simulated data.\n\nCall it directly with a normal, an unusual and a wrong input. Then add it to the tool list and run the agent.\n\n\n\n\n\n\n\n\n\nTipExercise 9.2: Ten test questions (55 min)\n\n\n\n\n\nCopy data/docs/questions.csv and write ten questions of your own:\n\nfive that use the same words as the text\nthree in other words\ntwo that the documents cannot answer\n\nExchange files with another group and run their questions with --questions. Report the result per type and not only as one number.\n\n\n\nHand in: your tool with its three direct tests, your ten questions and the result table.\n\n\n\n\n\n\nNoteTeacher notes\n\n\n\n\n\n\nExpected result without a language model: direct 10 of 10, paraphrase 0 of 4, unanswerable 3 of 3. Q17 passes because the quoted passage itself says that carbon could not be assessed.\n“Correct” is checked with a search pattern. It can accept a wrong sentence that contains the right number, so read a sample of answers.\nIf local models are not allowed, show a saved run with a real model that you made beforehand. Then let students score it.\nGroups that finish early can try the harmful-text test in lesson 9 of the agent workshop.",
+    "crumbs": [
+      "Home",
+      "Agents",
+      "9. Building and testing a small agent"
+    ]
+  },
+  {
+    "objectID": "sessions/10-ethics-and-planning.html",
+    "href": "sessions/10-ethics-and-planning.html",
+    "title": "10. Ethics, data protection and project planning",
+    "section": "",
+    "text": "Prepare: read SLU’s AI guidance for PhD students · Computer work: none · Builds on: module 9 and the project canvas\nYou are responsible for everything you submit, whatever tool helped you. This session turns that into a plan for your project.",
+    "crumbs": [
+      "Home",
+      "Agents",
+      "10. Ethics, data protection and project planning"
+    ]
+  },
+  {
+    "objectID": "sessions/10-ethics-and-planning.html#session-plan",
+    "href": "sessions/10-ethics-and-planning.html#session-plan",
+    "title": "10. Ethics, data protection and project planning",
+    "section": "Session plan",
+    "text": "Session plan\n\n\n\nMinutes\nPart\n\n\n\n\n0–30\nLecture: the rules that apply to you\n\n\n30–75\nExercise 10.1: case cards\n\n\n75–90\nBreak\n\n\n90–110\nForm project groups of two or three\n\n\n110–175\nExercise 10.2: one-page project plan\n\n\n175–210\nTwo minutes per group, with questions",
+    "crumbs": [
+      "Home",
+      "Agents",
+      "10. Ethics, data protection and project planning"
+    ]
+  },
+  {
+    "objectID": "sessions/10-ethics-and-planning.html#can-i-put-this-in-an-ai-tool",
+    "href": "sessions/10-ethics-and-planning.html#can-i-put-this-in-an-ai-tool",
+    "title": "10. Ethics, data protection and project planning",
+    "section": "Can I put this in an AI tool?",
+    "text": "Can I put this in an AI tool?\n\n\n\n\n\n\n\n\nData\nCopilot Chat at SLU\nOther online AI service\n\n\n\n\nPublished, open-access text\nYes, check the licence\nNeeds a specific agreement at SLU\n\n\nYour own unpublished data or ideas\nAdvised against\nNo\n\n\nManuscripts you are reviewing\nNo\nNo\n\n\nData shared by collaborators\nAsk them first\nNo\n\n\nPersonal or confidential data\nNo\nNo\n\n\n\nThis table is a summary for teaching. The rules can change, so check SLU’s pages on AI tools and using AI services. In doubt, ask dataskydd@slu.se or juridik@slu.se.\nFarm locations, finds of protected species and data from local communities can be sensitive even when no person is named.",
+    "crumbs": [
+      "Home",
+      "Agents",
+      "10. Ethics, data protection and project planning"
+    ]
+  },
+  {
+    "objectID": "sessions/10-ethics-and-planning.html#reporting-ai-use",
+    "href": "sessions/10-ethics-and-planning.html#reporting-ai-use",
+    "title": "10. Ethics, data protection and project planning",
+    "section": "Reporting AI use",
+    "text": "Reporting AI use\nWrite down, while you work:\n\nthe tool, the version and the date\nwhat you used it for\nhow you checked the result\nwhere prompts and outputs are saved",
+    "crumbs": [
+      "Home",
+      "Agents",
+      "10. Ethics, data protection and project planning"
+    ]
+  },
+  {
+    "objectID": "sessions/10-ethics-and-planning.html#exercises",
+    "href": "sessions/10-ethics-and-planning.html#exercises",
+    "title": "10. Ethics, data protection and project planning",
+    "section": "Exercises",
+    "text": "Exercises\n\n\n\n\n\n\nTipExercise 10.1: Case cards (45 min)\n\n\n\n\n\nEach group takes one case from module 9. Name the main risk, who carries it and one thing that would reduce it.\n\n\n\n\n\n\n\n\n\nTipExercise 10.2: One-page project plan (65 min)\n\n\n\n\n\nWrite one or two sentences for each point:\n\nThe question, and who will use the tool\nThe data, with source and licence\nWhy this needs a language model or agent, and not a fixed program\nThe tools the agent gets, and what it must never do\nTen of the 20 test cases you will use\nThe baseline you will compare with\nThe most harmful wrong answer, and how you will catch it\nWho does what before the workshop\n\n\n\n\nHand in: the project plan. Bring data and test cases to Uppsala.\n\n\n\n\n\n\nNoteTeacher notes\n\n\n\n\n\n\nMix research fields in the groups, and make sure each group has someone who can code.\nApprove each plan within a week. The usual problem is a project that is too large. Ask for one question and one dataset.\nReject plans that need personal or confidential data.\nPoint 5 is the best sign of a clear plan. A group that cannot write test cases has not decided what the tool should do.",
+    "crumbs": [
+      "Home",
+      "Agents",
+      "10. Ethics, data protection and project planning"
+    ]
+  },
+  {
+    "objectID": "sessions/11-workshop.html",
+    "href": "sessions/11-workshop.html",
+    "title": "Workshop: from notebook to small app",
+    "section": "",
+    "text": "Prepare: approved project plan, data and test cases · Computer work: 11_app in Python (Streamlit) or R (Shiny) · New in this course: the example app\nYour tool is deployed when someone outside your group can use it without your help. In two days each group turns its project into a small web app and tests it on another group.",
+    "crumbs": [
+      "Home",
+      "Project",
+      "Workshop: from notebook to small app"
+    ]
+  },
+  {
+    "objectID": "sessions/11-workshop.html#day-1-build",
+    "href": "sessions/11-workshop.html#day-1-build",
+    "title": "Workshop: from notebook to small app",
+    "section": "Day 1: build",
+    "text": "Day 1: build\n\n\n\nTime\nPart\n\n\n\n\n09:00–09:30\nGoals, groups and helpers\n\n\n09:30–10:30\nExercise 11.1: run and read the example app\n\n\n10:45–12:00\nConnect your own data or tool\n\n\n13:00–15:00\nBuild, with helpers. First version works at 15:00\n\n\n15:15–16:30\nRun your test cases and repair the worst failure",
+    "crumbs": [
+      "Home",
+      "Project",
+      "Workshop: from notebook to small app"
+    ]
+  },
+  {
+    "objectID": "sessions/11-workshop.html#day-2-test",
+    "href": "sessions/11-workshop.html#day-2-test",
+    "title": "Workshop: from notebook to small app",
+    "section": "Day 2: test",
+    "text": "Day 2: test\n\n\n\nTime\nPart\n\n\n\n\n09:00–09:30\nShort talk: hosting, cost and upkeep\n\n\n09:30–11:00\nFinish the app and write the user guide\n\n\n11:00–12:00\nExercise 11.2: another group uses your app\n\n\n13:00–14:30\nRepair what the test showed\n\n\n14:30–15:30\nClean start: does it run from the instructions alone?\n\n\n15:30–16:00\nPlan the report and the presentation",
+    "crumbs": [
+      "Home",
+      "Project",
+      "Workshop: from notebook to small app"
+    ]
+  },
+  {
+    "objectID": "sessions/11-workshop.html#the-example-app",
+    "href": "sessions/11-workshop.html#the-example-app",
+    "title": "Workshop: from notebook to small app",
+    "section": "The example app",
+    "text": "The example app\n\nPythonR\n\n\nstreamlit run code/python/11_app.py\n\n\nRscript code/R/11_app.R\n\n\n\nThe app answers questions about the 12 simulated reports from session 7. It has five features that your app should have too:\n\nIt says what the data are and what the limits are.\nIt shows the passages behind every answer.\nIt warns when a source in the answer was not retrieved.\nIt says so when it finds nothing.\nIt lets the user mark an answer as right or wrong, and saves that.\n\nThe function ask() holds all the logic, and the page only shows the result. You can therefore test ask() without opening a browser.",
+    "crumbs": [
+      "Home",
+      "Project",
+      "Workshop: from notebook to small app"
+    ]
+  },
+  {
+    "objectID": "sessions/11-workshop.html#where-can-it-run",
+    "href": "sessions/11-workshop.html#where-can-it-run",
+    "title": "Workshop: from notebook to small app",
+    "section": "Where can it run?",
+    "text": "Where can it run?\n\n\n\n\n\n\n\n\nPlace\nGood for\nKeep in mind\n\n\n\n\nYour laptop\nThe workshop and the presentation\nRuns only while your laptop is on\n\n\nAn SLU server\nColleagues at SLU\nAsk IT support first. Plan login, updates and an end date\n\n\nA public hosting service\nOpen demonstrations with public data\nCheck cost, SLU’s rules and what the service stores\n\n\n\nThe example app has no login. Do not open it to a network without help from IT. The feedback file stores the questions people type, so tell your users and do not collect personal data.",
+    "crumbs": [
+      "Home",
+      "Project",
+      "Workshop: from notebook to small app"
+    ]
+  },
+  {
+    "objectID": "sessions/11-workshop.html#exercises",
+    "href": "sessions/11-workshop.html#exercises",
+    "title": "Workshop: from notebook to small app",
+    "section": "Exercises",
+    "text": "Exercises\n\n\n\n\n\n\nTipExercise 11.1: Read the example app (60 min)\n\n\n\n\n\n\nRun the app. Ask one question it can answer and one it cannot.\nFind the lines that produce each of the five features.\nPress “No, wrong” and find the saved row in outputs/.\nChange the title and the description to fit your project.\n\n\n\n\n\n\n\n\n\n\nTipExercise 11.2: Test on another group (60 min)\n\n\n\n\n\nGive your laptop and your user guide to another group. Stay silent for 20 minutes and take notes.\n\nWhere did they stop or hesitate?\nDid they notice when an answer was wrong?\nDid they open the passages?\n\nChoose the two most important problems and repair those.\n\n\n\nBring to the presentation: the app, the code, a one-page user guide and the results of at least 20 test cases.\n\n\n\n\n\n\nNoteTeacher notes\n\n\n\n\n\n\nPlan one helper for every eight students. Both Python and R should be covered.\nAt 15:00 on day 1 every group shows something that runs, even if it is ugly. Cut the scope of groups that are behind.\nHave the example app ready on a spare laptop.\nWithout an approved language model, groups can finish with the quoting mode. Finding and showing the right passage is a complete tool.\nOrder rooms, power sockets and food early. Ask about travel costs for students from Alnarp and Umeå.",
+    "crumbs": [
+      "Home",
+      "Project",
+      "Workshop: from notebook to small app"
+    ]
+  },
+  {
+    "objectID": "sessions/12-presentations.html",
+    "href": "sessions/12-presentations.html",
+    "title": "Project presentations",
+    "section": "",
+    "text": "Prepare: hand in the app, code, user guide, test results and report one week before · Computer work: live demonstration\nEach group shows its app, where it fails and what it would take to use it in real research.",
+    "crumbs": [
+      "Home",
+      "Project",
+      "Project presentations"
+    ]
+  },
+  {
+    "objectID": "sessions/12-presentations.html#session-plan",
+    "href": "sessions/12-presentations.html#session-plan",
+    "title": "Project presentations",
+    "section": "Session plan",
+    "text": "Session plan\n\n\n\nMinutes\nPart\n\n\n\n\n0–10\nOrder of the day\n\n\n10–95\nPresentations, 15 minutes per group\n\n\n95–110\nBreak\n\n\n110–185\nPresentations continue\n\n\n185–210\nCourse evaluation and closing\n\n\n\nThis fits ten groups. With more groups, use two parallel rooms.",
+    "crumbs": [
+      "Home",
+      "Project",
+      "Project presentations"
+    ]
+  },
+  {
+    "objectID": "sessions/12-presentations.html#each-presentation",
+    "href": "sessions/12-presentations.html#each-presentation",
+    "title": "Project presentations",
+    "section": "Each presentation",
+    "text": "Each presentation\n\n\n\nMinutes\nContent\n\n\n\n\n2\nThe question and who would use the tool\n\n\n4\nLive demonstration, including one question that fails\n\n\n3\nTest results per type of question, compared with the baseline\n\n\n6\nQuestions. Every student explains a part of the work",
+    "crumbs": [
+      "Home",
+      "Project",
+      "Project presentations"
+    ]
+  },
+  {
+    "objectID": "sessions/12-presentations.html#pass-or-fail",
+    "href": "sessions/12-presentations.html#pass-or-fail",
+    "title": "Project presentations",
+    "section": "Pass or fail",
+    "text": "Pass or fail\n\n\n\n\n\n\n\n\nPart\nPass\nNot yet\n\n\n\n\nApp\nSomeone else can start it from the instructions\nRuns only for the authors\n\n\nTest\nAt least 20 cases, results per type, errors described\nOne total number, or no failures reported\n\n\nData\nSource, licence and limits are stated\nOrigin unclear\n\n\nSafety\nThe most harmful wrong answer is named and handled\nRisks are only general\n\n\nAI use\nTools, purpose and checks are reported\nNot mentioned\n\n\nOral part\nThe student can explain their own part and change it on request\nCannot explain the code or the choices\n\n\n\nA failing tool can pass the course when the group measured the failure and explains it well. A student with a “not yet” gets one chance to complete that part within four weeks.",
+    "crumbs": [
+      "Home",
+      "Project",
+      "Project presentations"
+    ]
+  },
+  {
+    "objectID": "sessions/12-presentations.html#questions-for-the-oral-part",
+    "href": "sessions/12-presentations.html#questions-for-the-oral-part",
+    "title": "Project presentations",
+    "section": "Questions for the oral part",
+    "text": "Questions for the oral part\n\nWhat happens if I ask your tool about something that is not in the data?\nShow me one test case that failed. Why did it fail?\nWhich part was written with AI, and how did you check it?\nWhat would you change first if you had one more week?\nWould you let a farmer, a student or a reviewer use this today?\n\n\n\n\n\n\n\nNoteTeacher notes\n\n\n\n\n\n\nThe teacher decides the grade. SLU does not allow AI tools to grade examinations.\nAsk each student at least one question about a part they did not present.\nUse SLU’s evaluation system Evald for the course evaluation.\nAsk groups whether their project may be used as an example next year.",
+    "crumbs": [
+      "Home",
+      "Project",
+      "Project presentations"
+    ]
+  },
+  {
+    "objectID": "schedule.html",
+    "href": "schedule.html",
+    "title": "Schedule",
+    "section": "",
+    "text": "Date\nMeeting\nHand-in\n\n\n\n\n7 Sep\n1. What AI is, and where it helps\nRewritten claim from a paper\n\n\n14 Sep\n2. Data, models and fair testing\nSplit plan for your own data\n\n\n21 Sep\n3. Neural networks and image models\nBackground test\n\n\n28 Sep\n4. How language models work\nError log\n\n\n5 Oct\n5. Prompting and checking the output\nTwo prompts with scores\n\n\n12 Oct\n6. Models for biological sequences\nComparison with a baseline\n\n\n19 Oct\n7. Answering from your own documents\nTwo failing questions\n\n\n26 Oct\n8. What an agent is\nTwo plots and a model answer\n\n\n2 Nov\n9. Building and testing a small agent\nA tool and ten test questions\n\n\n9 Nov\n10. Ethics and project planning\nProject plan\n\n\n16–17 Nov\nWorkshop in Uppsala\nApp and user guide\n\n\n30 Nov\nProject presentations\nDemonstration and report\n\n\n\nOnline sessions are on Tuesdays and last 3.5 hours with a break. Hand-ins are due before the next session.\n\n\n\n Back to top",
+    "crumbs": [
+      "Home",
+      "Start here",
+      "Schedule"
+    ]
+  },
+  {
+    "objectID": "teachers.html",
+    "href": "teachers.html",
+    "title": "For teachers",
+    "section": "",
+    "text": "When\nWhat\n\n\n\n\nSpring 2027\nGet the answer on local language models from juridik@slu.se\n\n\nSpring 2027\nAsk SLU IT which notebook service students may use for sessions 3 and 6\n\n\nJune 2027\nBook rooms in Uppsala and find helpers for Python and R\n\n\nTwo weeks before the start\nSend the setup page and a short survey on coding experience\n\n\nOne week before each session\nRun that session’s exercises on a clean computer\n\n\nOctober 2027\nSave a run with a real model for sessions 8 and 9, if students cannot run one",
+    "crumbs": [
+      "Home",
+      "For teachers",
+      "For teachers"
+    ]
+  },
+  {
+    "objectID": "teachers.html#before-the-course",
+    "href": "teachers.html#before-the-course",
+    "title": "For teachers",
+    "section": "",
+    "text": "When\nWhat\n\n\n\n\nSpring 2027\nGet the answer on local language models from juridik@slu.se\n\n\nSpring 2027\nAsk SLU IT which notebook service students may use for sessions 3 and 6\n\n\nJune 2027\nBook rooms in Uppsala and find helpers for Python and R\n\n\nTwo weeks before the start\nSend the setup page and a short survey on coding experience\n\n\nOne week before each session\nRun that session’s exercises on a clean computer\n\n\nOctober 2027\nSave a run with a real model for sessions 8 and 9, if students cannot run one",
+    "crumbs": [
+      "Home",
+      "For teachers",
+      "For teachers"
+    ]
+  },
+  {
+    "objectID": "teachers.html#run-without-a-language-model",
+    "href": "teachers.html#run-without-a-language-model",
+    "title": "For teachers",
+    "section": "Run without a language model",
+    "text": "Run without a language model\nAll new exercises have an offline mode. The program then follows a fixed script and quotes the best passage. Students still learn how search, tools, traces and tests work. They miss how a real model chooses tools and words its answers, so show at least one saved run.",
+    "crumbs": [
+      "Home",
+      "For teachers",
+      "For teachers"
+    ]
+  },
+  {
+    "objectID": "teachers.html#change-the-material",
+    "href": "teachers.html#change-the-material",
+    "title": "For teachers",
+    "section": "Change the material",
+    "text": "Change the material\nsessions/              one page per meeting\nschedule.qmd           dates and hand-ins\n_variables.yml         links to the two workshops\ndata/docs/             12 simulated reports and 17 test questions\ndata/species/          simulated species records\ncode/python/, code/R/  the same exercises in both languages\ntests/                 checks for both languages\n\nOther reports: replace the files in data/docs/ and rewrite questions.csv. Keep the title line and the empty lines between paragraphs.\nOther species data: edit and run tools/simulate_species.py. It needs NumPy.\nAfter every change: run pytest tests. One test checks that Python and R give the same scores.\nSee the site: install Quarto and run quarto preview.\n\ncore.py, cli.py, evaluation.py and agent_core.R are copies from the agent workshop. Make corrections there first and copy them here.",
+    "crumbs": [
+      "Home",
+      "For teachers",
+      "For teachers"
+    ]
+  },
+  {
+    "objectID": "teachers.html#checks-to-do-by-hand",
+    "href": "teachers.html#checks-to-do-by-hand",
+    "title": "For teachers",
+    "section": "Checks to do by hand",
+    "text": "Checks to do by hand\n\nThe live GBIF mode in session 8 needs internet and has only been tested with stored answers.\nThe exercises have not been run with a real language model yet.\nTry every timing on colleagues. The times are estimates.",
+    "crumbs": [
+      "Home",
+      "For teachers",
+      "For teachers"
+    ]
+  },
+  {
+    "objectID": "setup.html",
+    "href": "setup.html",
+    "title": "Setup",
+    "section": "",
+    "text": "You need Python or R, not both. All exercises that are new in this course also run without a language model and without internet.",
+    "crumbs": [
+      "Home",
+      "Start here",
+      "Setup"
+    ]
+  },
+  {
+    "objectID": "setup.html#get-the-material",
+    "href": "setup.html#get-the-material",
+    "title": "Setup",
+    "section": "1. Get the material",
+    "text": "1. Get the material\nDownload this repository as a ZIP file, or clone it with Git. Open a terminal in the course folder.",
+    "crumbs": [
+      "Home",
+      "Start here",
+      "Setup"
+    ]
+  },
+  {
+    "objectID": "setup.html#install",
+    "href": "setup.html#install",
+    "title": "Setup",
+    "section": "2. Install",
+    "text": "2. Install\n\nPythonR\n\n\nYou need Python 3.10 or newer.\npython -m venv .venv\nsource .venv/bin/activate        # Windows: .venv\\Scripts\\activate\npip install -r requirements.txt\n\n\nYou need R 4.1 or newer.\ninstall.packages(c(\"httr2\", \"jsonlite\", \"shiny\"))",
+    "crumbs": [
+      "Home",
+      "Start here",
+      "Setup"
+    ]
+  },
+  {
+    "objectID": "setup.html#check",
+    "href": "setup.html#check",
+    "title": "Setup",
+    "section": "3. Check",
+    "text": "3. Check\n\nPythonR\n\n\npython code/python/07_ask_documents.py --backend mock\n\n\nRscript code/R/07_ask_documents.R --backend mock\n\n\n\nYou should see an answer about oilseed radish that ends with [AGR-01:2].",
+    "crumbs": [
+      "Home",
+      "Start here",
+      "Setup"
+    ]
+  },
+  {
+    "objectID": "setup.html#the-two-workshops",
+    "href": "setup.html#the-two-workshops",
+    "title": "Setup",
+    "section": "4. The two workshops",
+    "text": "4. The two workshops\nSessions 2 to 6 use labs from AI for Agriculturists & Biologists. Sessions 5, 8 and 9 also use Agentic AI for Agriculture & Biology. Follow the setup page of each.",
+    "crumbs": [
+      "Home",
+      "Start here",
+      "Setup"
+    ]
+  },
+  {
+    "objectID": "setup.html#a-language-model-for-the-agent-sessions",
+    "href": "setup.html#a-language-model-for-the-agent-sessions",
+    "title": "Setup",
+    "section": "5. A language model for the agent sessions",
+    "text": "5. A language model for the agent sessions\n\n\n\n\n\n\nImportantWait for the teacher’s message\n\n\n\nIt is not yet confirmed that students may run open language models on their own laptops in SLU teaching. Do not install a model for the course until the teacher says so. Everything can be done in the offline mode (--backend mock).\n\n\nIf it is approved, install Ollama and download a model that can use tools:\nollama pull qwen3:8b\npython code/python/07_ask_documents.py --backend ollama\nA smaller model may suit laptops with little memory. Choose it with --model, and set AGENT_MODEL for the app.",
+    "crumbs": [
+      "Home",
+      "Start here",
+      "Setup"
+    ]
+  },
+  {
+    "objectID": "setup.html#if-something-fails",
+    "href": "setup.html#if-something-fails",
+    "title": "Setup",
+    "section": "If something fails",
+    "text": "If something fails\n\n\n\n\n\n\n\nMessage\nTry this\n\n\n\n\nNo module named streamlit\nActivate the environment, then install again\n\n\nCould not find the repository root (R)\nStart R in the course folder\n\n\nConnection refused with --backend ollama\nStart Ollama first\n\n\nNames look wrong in Excel\nImport the file as UTF-8",
+    "crumbs": [
+      "Home",
+      "Start here",
+      "Setup"
+    ]
+  }
+]

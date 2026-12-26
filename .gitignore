@@ -5,6 +5,7 @@
 outputs/*
 !outputs/.gitkeep
 # Quarto
+.sites/
 .quarto/
 *_files/
 # Python
