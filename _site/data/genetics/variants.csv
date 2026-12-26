@@ -1,0 +1,151 @@
+variant_id,position,reference_base,alternative_base,codon,reference_aa,alternative_aa,effect,reason
+v001,186,C,T,62,S,S,benign,synonymous
+v002,484,T,G,162,S,A,benign,amino acid change at a variable codon
+v003,22,T,C,8,S,P,benign,amino acid change at a variable codon
+v004,283,C,A,95,P,T,benign,amino acid change at a variable codon
+v005,324,A,C,108,Q,H,deleterious,amino acid change at a conserved codon
+v006,405,C,G,135,R,R,benign,synonymous
+v007,259,A,T,87,N,Y,deleterious,amino acid change at a conserved codon
+v008,506,C,T,169,P,L,benign,amino acid change at a variable codon
+v009,218,G,C,73,R,P,deleterious,amino acid change at a conserved codon
+v010,212,A,C,71,D,A,deleterious,amino acid change at a conserved codon
+v011,541,A,C,181,T,P,benign,amino acid change at a variable codon
+v012,185,C,A,62,S,Y,benign,amino acid change at a variable codon
+v013,462,A,C,154,V,V,benign,synonymous
+v014,45,A,T,15,L,L,benign,synonymous
+v015,457,C,G,153,L,V,deleterious,amino acid change at a conserved codon
+v016,85,C,T,29,Q,*,deleterious,stop gained
+v017,594,G,A,198,M,I,deleterious,amino acid change at a conserved codon
+v018,401,C,G,134,P,R,benign,amino acid change at a variable codon
+v019,598,T,A,200,S,T,deleterious,amino acid change at a conserved codon
+v020,106,G,A,36,D,N,deleterious,amino acid change at a conserved codon
+v021,87,A,T,29,Q,H,benign,amino acid change at a variable codon
+v022,100,T,G,34,F,V,deleterious,amino acid change at a conserved codon
+v023,349,A,G,117,R,G,benign,amino acid change at a variable codon
+v024,504,C,T,168,C,C,benign,synonymous
+v025,56,A,T,19,Y,F,benign,amino acid change at a variable codon
+v026,357,C,T,119,A,A,benign,synonymous
+v027,588,C,A,196,P,P,benign,synonymous
+v028,204,C,T,68,T,T,benign,synonymous
+v029,93,A,G,31,L,L,benign,synonymous
+v030,198,G,T,66,R,S,benign,amino acid change at a variable codon
+v031,108,T,C,36,D,D,benign,synonymous
+v032,524,A,C,175,Q,P,deleterious,amino acid change at a conserved codon
+v033,520,C,T,174,P,S,deleterious,amino acid change at a conserved codon
+v034,36,C,G,12,R,R,benign,synonymous
+v035,58,G,C,20,V,L,benign,amino acid change at a variable codon
+v036,327,A,G,109,I,M,deleterious,amino acid change at a hidden functional site
+v037,103,A,G,35,T,A,benign,amino acid change at a variable codon
+v038,234,T,C,78,C,C,benign,synonymous
+v039,104,C,G,35,T,R,benign,amino acid change at a variable codon
+v040,515,G,T,172,R,M,benign,amino acid change at a variable codon
+v041,382,A,G,128,I,V,deleterious,amino acid change at a conserved codon
+v042,301,C,T,101,P,S,deleterious,amino acid change at a conserved codon
+v043,32,T,A,11,F,Y,deleterious,amino acid change at a conserved codon
+v044,285,C,T,95,P,P,benign,synonymous
+v045,550,G,A,184,V,I,benign,amino acid change at a variable codon
+v046,249,C,G,83,Y,*,deleterious,stop gained
+v047,437,C,G,146,T,S,deleterious,amino acid change at a conserved codon
+v048,447,A,C,149,Q,H,deleterious,amino acid change at a conserved codon
+v049,145,T,A,49,S,T,deleterious,amino acid change at a conserved codon
+v050,349,A,C,117,R,R,benign,synonymous
+v051,420,G,T,140,W,C,deleterious,amino acid change at a conserved codon
+v052,169,G,A,57,G,R,benign,amino acid change at a variable codon
+v053,307,C,T,103,H,Y,deleterious,amino acid change at a conserved codon
+v054,189,T,G,63,F,L,benign,amino acid change at a variable codon
+v055,19,A,C,7,S,R,deleterious,amino acid change at a conserved codon
+v056,120,A,G,40,I,M,deleterious,amino acid change at a conserved codon
+v057,157,C,T,53,L,L,benign,synonymous
+v058,444,G,C,148,L,F,benign,amino acid change at a variable codon
+v059,523,C,T,175,Q,*,deleterious,stop gained
+v060,61,A,G,21,K,E,benign,amino acid change at a variable codon
+v061,246,C,A,82,A,A,benign,synonymous
+v062,67,G,T,23,E,*,deleterious,stop gained
+v063,212,A,T,71,D,V,deleterious,amino acid change at a conserved codon
+v064,557,G,A,186,R,K,deleterious,amino acid change at a hidden functional site
+v065,486,C,G,162,S,S,benign,synonymous
+v066,399,A,C,133,V,V,benign,synonymous
+v067,262,G,T,88,G,C,benign,amino acid change at a variable codon
+v068,553,G,A,185,G,R,deleterious,amino acid change at a conserved codon
+v069,339,A,G,113,L,L,benign,synonymous
+v070,235,C,T,79,L,L,benign,synonymous
+v071,571,A,T,191,M,L,benign,amino acid change at a variable codon
+v072,463,C,G,155,L,V,benign,amino acid change at a variable codon
+v073,405,C,T,135,R,R,benign,synonymous
+v074,480,G,T,160,V,V,benign,synonymous
+v075,516,G,A,172,R,R,benign,synonymous
+v076,287,T,G,96,M,R,benign,amino acid change at a variable codon
+v077,502,T,A,168,C,S,deleterious,amino acid change at a hidden functional site
+v078,358,A,G,120,T,A,deleterious,amino acid change at a conserved codon
+v079,22,T,A,8,S,T,benign,amino acid change at a variable codon
+v080,29,T,C,10,L,P,deleterious,amino acid change at a conserved codon
+v081,369,T,A,123,C,*,deleterious,stop gained
+v082,170,G,C,57,G,A,benign,amino acid change at a variable codon
+v083,530,T,G,177,I,R,deleterious,amino acid change at a hidden functional site
+v084,62,A,T,21,K,M,benign,amino acid change at a variable codon
+v085,353,C,G,118,P,R,deleterious,amino acid change at a conserved codon
+v086,362,C,T,121,S,F,benign,amino acid change at a variable codon
+v087,410,T,A,137,L,Q,deleterious,amino acid change at a conserved codon
+v088,136,T,A,46,C,S,deleterious,amino acid change at a hidden functional site
+v089,12,C,A,4,H,Q,deleterious,amino acid change at a hidden functional site
+v090,600,G,T,200,S,S,benign,synonymous
+v091,463,C,T,155,L,F,benign,amino acid change at a variable codon
+v092,569,T,G,190,I,S,benign,amino acid change at a variable codon
+v093,172,C,T,58,H,Y,deleterious,amino acid change at a hidden functional site
+v094,322,C,G,108,Q,E,deleterious,amino acid change at a conserved codon
+v095,401,C,A,134,P,H,benign,amino acid change at a variable codon
+v096,185,C,G,62,S,C,benign,amino acid change at a variable codon
+v097,544,C,A,182,L,M,benign,amino acid change at a variable codon
+v098,590,C,T,197,P,L,deleterious,amino acid change at a conserved codon
+v099,62,A,G,21,K,R,benign,amino acid change at a variable codon
+v100,507,C,G,169,P,P,benign,synonymous
+v101,39,C,G,13,G,G,benign,synonymous
+v102,379,A,G,127,R,G,deleterious,amino acid change at a conserved codon
+v103,346,G,A,116,E,K,benign,amino acid change at a variable codon
+v104,230,C,G,77,A,G,deleterious,amino acid change at a hidden functional site
+v105,541,A,T,181,T,S,benign,amino acid change at a variable codon
+v106,363,T,G,121,S,S,benign,synonymous
+v107,84,C,G,28,R,R,benign,synonymous
+v108,294,C,A,98,G,G,benign,synonymous
+v109,137,G,A,46,C,Y,deleterious,amino acid change at a hidden functional site
+v110,446,A,T,149,Q,L,deleterious,amino acid change at a conserved codon
+v111,441,T,A,147,F,L,deleterious,amino acid change at a hidden functional site
+v112,279,T,A,93,Y,*,deleterious,stop gained
+v113,403,C,T,135,R,C,deleterious,amino acid change at a conserved codon
+v114,317,G,C,106,R,P,deleterious,amino acid change at a conserved codon
+v115,597,T,G,199,C,W,benign,amino acid change at a variable codon
+v116,337,T,A,113,L,I,deleterious,amino acid change at a conserved codon
+v117,323,A,C,108,Q,P,deleterious,amino acid change at a conserved codon
+v118,236,T,G,79,L,R,deleterious,amino acid change at a conserved codon
+v119,56,A,G,19,Y,C,benign,amino acid change at a variable codon
+v120,458,T,G,153,L,R,deleterious,amino acid change at a conserved codon
+v121,459,G,T,153,L,L,benign,synonymous
+v122,411,G,T,137,L,L,benign,synonymous
+v123,478,G,C,160,V,L,benign,amino acid change at a variable codon
+v124,2,C,G,1,P,R,deleterious,amino acid change at a conserved codon
+v125,179,C,G,60,P,R,deleterious,amino acid change at a conserved codon
+v126,483,T,A,161,C,*,deleterious,stop gained
+v127,78,T,G,26,C,W,deleterious,amino acid change at a conserved codon
+v128,4,A,T,2,T,S,deleterious,amino acid change at a conserved codon
+v129,69,G,A,23,E,E,benign,synonymous
+v130,476,C,T,159,A,V,deleterious,amino acid change at a conserved codon
+v131,53,C,A,18,P,Q,deleterious,amino acid change at a conserved codon
+v132,570,C,T,190,I,I,benign,synonymous
+v133,89,T,C,30,M,T,deleterious,amino acid change at a conserved codon
+v134,248,A,C,83,Y,S,deleterious,amino acid change at a conserved codon
+v135,306,C,T,102,N,N,benign,synonymous
+v136,267,G,C,89,A,A,benign,synonymous
+v137,42,T,A,14,N,K,deleterious,amino acid change at a conserved codon
+v138,577,G,A,193,G,S,deleterious,amino acid change at a conserved codon
+v139,522,T,G,174,P,P,benign,synonymous
+v140,132,T,G,44,D,E,benign,amino acid change at a variable codon
+v141,131,A,C,44,D,A,benign,amino acid change at a variable codon
+v142,394,T,G,132,S,A,benign,amino acid change at a variable codon
+v143,416,C,T,139,T,I,benign,amino acid change at a variable codon
+v144,411,G,A,137,L,L,benign,synonymous
+v145,506,C,A,169,P,H,benign,amino acid change at a variable codon
+v146,460,G,C,154,V,L,benign,amino acid change at a variable codon
+v147,285,C,G,95,P,P,benign,synonymous
+v148,399,A,T,133,V,V,benign,synonymous
+v149,249,C,T,83,Y,Y,benign,synonymous
+v150,157,C,A,53,L,M,benign,amino acid change at a variable codon

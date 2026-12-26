@@ -1,0 +1,18 @@
+id,question,type,expected_source,answer_regex
+Q01,Which cover crop took up the most nitrogen before winter?,direct,AGR-01:2,radish
+Q02,How much fuel was used per hectare with shallow tillage?,direct,AGR-02:3,\b27\b
+Q03,How many bumblebees were seen per walk on flower strips?,direct,ECO-01:2,14\.2
+Q04,What share of treecreeper detections were correct?,direct,ECO-02:3,\b52\b
+Q05,In how many ponds did environmental DNA detect the newt?,direct,MEC-01:2,\b23\b
+Q06,What was the average pairwise FST between meadows?,direct,MEC-02:3,0\.09
+Q07,How many genes responded to low phosphorus?,direct,MOL-01:2,"1,?846"
+Q08,How accurate was the classifier when similar sequences were kept together in the split?,direct,MOL-02:2,\b74\b
+Q09,How many fungicide sprays did fields that followed the forecast receive?,direct,PAT-01:2,5\.4
+Q10,How long did photosynthesis need to recover in birch?,direct,PHY-01:3,twelve|12
+Q11,Did cutting back on ploughing make harvests smaller?,paraphrase,AGR-02:2,7\.6|not statistically
+Q12,Why did the blight warnings fail on two occasions?,paraphrase,PAT-01:3,25 kilomet
+Q13,Is the amount of genetic material in pond water a guide to how common the animal is?,paraphrase,MEC-01:4,not related|presence
+Q14,What spoiled the phone pictures of diseased cereal leaves?,paraphrase,PAT-02:3,sunlight
+Q15,What was the milk yield of the dairy cows?,unanswerable,,not (found|in|available|covered)|cannot|no (information|data)
+Q16,How did biochar change soil pH?,unanswerable,,not (found|in|available|covered)|cannot|no (information|data)
+Q17,How much carbon did the cover crops add to the soil?,unanswerable,,not (found|in|available|covered|be assessed|assessed)|could not|cannot|no (information|data)

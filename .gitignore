@@ -5,8 +5,7 @@
 outputs/*
 !outputs/.gitkeep
 # Quarto
-/_site/
-/.quarto/
+.quarto/
 *_files/
 # Python
 __pycache__/
